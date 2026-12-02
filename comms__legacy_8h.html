@@ -121,8 +121,6 @@ Functions</h2></td></tr>
 <tr class="separator:aeebea0444be32d8d091adc6d4fa45f98"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a653487fe0d06caeef3384e78c4f219c0" id="r_a653487fe0d06caeef3384e78c4f219c0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="comms__legacy_8h.html#a653487fe0d06caeef3384e78c4f219c0">sendValuesLegacy</a> (void)</td></tr>
 <tr class="separator:a653487fe0d06caeef3384e78c4f219c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a67c4b2be8f23cbb2d0ea20142e7a77c6" id="r_a67c4b2be8f23cbb2d0ea20142e7a77c6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="comms__legacy_8h.html#a67c4b2be8f23cbb2d0ea20142e7a77c6">sendPage</a> (void)</td></tr>
-<tr class="separator:a67c4b2be8f23cbb2d0ea20142e7a77c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afb6e6a5ab545119c9e08b0befb7cadf6" id="r_afb6e6a5ab545119c9e08b0befb7cadf6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="comms__legacy_8h.html#afb6e6a5ab545119c9e08b0befb7cadf6">sendPageASCII</a> (void)</td></tr>
 <tr class="separator:afb6e6a5ab545119c9e08b0befb7cadf6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af4258e102ae9b8ffe9268a1ee4a299df" id="r_af4258e102ae9b8ffe9268a1ee4a299df"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="comms__legacy_8h.html#af4258e102ae9b8ffe9268a1ee4a299df">testComm</a> (void)</td></tr>
@@ -260,27 +258,6 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a67c4b2be8f23cbb2d0ea20142e7a77c6" name="a67c4b2be8f23cbb2d0ea20142e7a77c6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a67c4b2be8f23cbb2d0ea20142e7a77c6">&#9670;&#160;</a></span>sendPage()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void sendPage </td>
-          <td>(</td>
-          <td class="paramtype">void&#160;</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Pack the data within the current page (As set with the 'P' command) into a buffer and send it.</p>
-<p>Creates a page iterator by <a class="el" href="pages_8cpp.html#a3057030ed67c5cd67e89ef2f75b2c448">page_begin()</a> (See: <a class="el" href="pages_8cpp.html">pages.cpp</a>). Sends page given in <a class="el" href="comms__legacy_8cpp.html#a2b88e8085d30a5021f05251216095266">currentPage</a>.</p>
-<p>Note that some translation of the data is required to lay it out in the way Megasquirt / TunerStudio expect it. Data is sent in binary format, as defined by in each page in the speeduino.ini. </p>
-
-</div>
-</div>
 <a id="afb6e6a5ab545119c9e08b0befb7cadf6" name="afb6e6a5ab545119c9e08b0befb7cadf6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afb6e6a5ab545119c9e08b0befb7cadf6">&#9670;&#160;</a></span>sendPageASCII()</h2>
 
@@ -296,7 +273,7 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Send page as ASCII for debugging purposes. Similar to <a class="el" href="comms__legacy_8cpp.html#a67c4b2be8f23cbb2d0ea20142e7a77c6">sendPage()</a>, however data is sent in human readable format. Sends page given in <a class="el" href="comms__legacy_8cpp.html#a2b88e8085d30a5021f05251216095266">currentPage</a>.</p>
+<p>Send page as ASCII for debugging purposes. Similar to <a class="el" href="comms__legacy_8cpp.html#a58edc9c1cfd7ed79c4959ab9bdaffefc">sendPage()</a>, however data is sent in human readable format. Sends page given in <a class="el" href="comms__legacy_8cpp.html#a2b88e8085d30a5021f05251216095266">currentPage</a>.</p>
 <p>This is used for testing only (Not used by TunerStudio) in order to see current map and config data without the need for TunerStudio. </p>
 
 </div>
