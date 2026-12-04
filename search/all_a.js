@@ -17,13 +17,14 @@ var searchData=
   ['hasmaxlimit_14',['hasMaxLimit',['../structprogrammable_i_o_control__details_1_1processing__channel__t.html#ab63def1ac77b7c0b150c0cb05617662e',1,'programmableIOControl_details::processing_channel_t']]],
   ['hasnextschedule_15',['hasNextSchedule',['../schedule__state__machine_8cpp.html#a5cb5d0f708345a681c3bf7b0a01cf735',1,'schedule_state_machine.cpp']]],
   ['haveswitchedtobatterypower_16',['haveSwitchedToBatteryPower',['../speeduino_8ino.html#acf75ddd1f94d2a2fa560b41d3b8dfad6',1,'speeduino.ino']]],
-  ['hondad17_2ecpp_17',['hondad17.cpp',['../hondad17_8cpp.html',1,'']]],
-  ['hondad17_2eh_18',['hondad17.h',['../hondad17_8h.html',1,'']]],
-  ['hondaj32_2ecpp_19',['hondaj32.cpp',['../hondaj32_8cpp.html',1,'']]],
-  ['hondaj32_2eh_20',['hondaj32.h',['../hondaj32_8h.html',1,'']]],
-  ['how_20to_20contribute_21',['How to contribute',['../how-to-contribute.html',1,'']]],
-  ['hwtest_5fign_5fpulsed_22',['HWTest_IGN_Pulsed',['../ts_command_controller_8cpp.html#ac442a653cbc8e26b3dbb470587bcbd67',1,'tsCommandController.cpp']]],
-  ['hwtest_5finj_5fpulsed_23',['HWTest_INJ_Pulsed',['../ts_command_controller_8cpp.html#ae76d6162fd42ed3e619bcc9267433e94',1,'tsCommandController.cpp']]],
-  ['hwtestignduration_24',['hwTestIgnDuration',['../structconfig13.html#a6b1a38736864cac5636c4abaedeccf4c',1,'config13']]],
-  ['hwtestinjduration_25',['hwTestInjDuration',['../structconfig13.html#a13aa7eef6129e4c8a89741b634ee7f36',1,'config13']]]
+  ['heldbatteryvoltage_17',['heldBatteryVoltage',['../speeduino_8ino.html#ae1d6f7278363fa89055fd64e5593746e',1,'speeduino.ino']]],
+  ['hondad17_2ecpp_18',['hondad17.cpp',['../hondad17_8cpp.html',1,'']]],
+  ['hondad17_2eh_19',['hondad17.h',['../hondad17_8h.html',1,'']]],
+  ['hondaj32_2ecpp_20',['hondaj32.cpp',['../hondaj32_8cpp.html',1,'']]],
+  ['hondaj32_2eh_21',['hondaj32.h',['../hondaj32_8h.html',1,'']]],
+  ['how_20to_20contribute_22',['How to contribute',['../how-to-contribute.html',1,'']]],
+  ['hwtest_5fign_5fpulsed_23',['HWTest_IGN_Pulsed',['../ts_command_controller_8cpp.html#ac442a653cbc8e26b3dbb470587bcbd67',1,'tsCommandController.cpp']]],
+  ['hwtest_5finj_5fpulsed_24',['HWTest_INJ_Pulsed',['../ts_command_controller_8cpp.html#ae76d6162fd42ed3e619bcc9267433e94',1,'tsCommandController.cpp']]],
+  ['hwtestignduration_25',['hwTestIgnDuration',['../structconfig13.html#a6b1a38736864cac5636c4abaedeccf4c',1,'config13']]],
+  ['hwtestinjduration_26',['hwTestInjDuration',['../structconfig13.html#a13aa7eef6129e4c8a89741b634ee7f36',1,'config13']]]
 ];

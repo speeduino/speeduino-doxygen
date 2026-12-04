@@ -8,8 +8,9 @@ var searchData=
   ['hardrevlim_5',['HardRevLim',['../structconfig4.html#a8fd4e0c8ea7e7bdccf477ed696aafff1',1,'config4']]],
   ['hardrevmode_6',['hardRevMode',['../structconfig9.html#a4cce7ebb901b35443c19718f1648a9ca',1,'config9']]],
   ['hasfixedcrankingtiming_7',['hasFixedCrankingTiming',['../structdecoder__features__t.html#afb9453606f8d74478ee5c56cb94159d2',1,'decoder_features_t']]],
-  ['hwtest_5fign_5fpulsed_8',['HWTest_IGN_Pulsed',['../ts_command_controller_8cpp.html#ac442a653cbc8e26b3dbb470587bcbd67',1,'tsCommandController.cpp']]],
-  ['hwtest_5finj_5fpulsed_9',['HWTest_INJ_Pulsed',['../ts_command_controller_8cpp.html#ae76d6162fd42ed3e619bcc9267433e94',1,'tsCommandController.cpp']]],
-  ['hwtestignduration_10',['hwTestIgnDuration',['../structconfig13.html#a6b1a38736864cac5636c4abaedeccf4c',1,'config13']]],
-  ['hwtestinjduration_11',['hwTestInjDuration',['../structconfig13.html#a13aa7eef6129e4c8a89741b634ee7f36',1,'config13']]]
+  ['heldbatteryvoltage_8',['heldBatteryVoltage',['../speeduino_8ino.html#ae1d6f7278363fa89055fd64e5593746e',1,'speeduino.ino']]],
+  ['hwtest_5fign_5fpulsed_9',['HWTest_IGN_Pulsed',['../ts_command_controller_8cpp.html#ac442a653cbc8e26b3dbb470587bcbd67',1,'tsCommandController.cpp']]],
+  ['hwtest_5finj_5fpulsed_10',['HWTest_INJ_Pulsed',['../ts_command_controller_8cpp.html#ae76d6162fd42ed3e619bcc9267433e94',1,'tsCommandController.cpp']]],
+  ['hwtestignduration_11',['hwTestIgnDuration',['../structconfig13.html#a6b1a38736864cac5636c4abaedeccf4c',1,'config13']]],
+  ['hwtestinjduration_12',['hwTestInjDuration',['../structconfig13.html#a13aa7eef6129e4c8a89741b634ee7f36',1,'config13']]]
 ];
