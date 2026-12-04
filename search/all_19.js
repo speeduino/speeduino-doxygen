@@ -38,7 +38,7 @@ var searchData=
   ['write_5flocation_35',['write_location',['../structwrite__location.html',1,'']]],
   ['write_5frange_36',['write_range',['../storage_8cpp.html#acf75cd7cd16c60e69e7b81ab616d99a8',1,'write_range(const byte *pStart, const byte *pEnd, uint16_t address, uint16_t writesRemaining):&#160;storage.cpp'],['../storage_8cpp.html#a788632338265a59a46d29865772438f7',1,'write_range(Iter pStart, Iter pEnd, write_location location):&#160;storage.cpp']]],
   ['write_5ftrim_5ftable_37',['WRITE_TRIM_TABLE',['../storage_8cpp.html#a4257922a5b4c7633e319d0c4073ad320',1,'storage.cpp']]],
-  ['writebytereliableblocking_38',['writeByteReliableBlocking',['../group__group-serial-comms-impl.html#ga81dde0c7c20cd0b9c87c534eeb9a6dbf',1,'comms.cpp']]],
+  ['writebytereliableblocking_38',['writeByteReliableBlocking',['../group__group-serial-comms-impl.html#gae850c5f395b66b858f432abd9140545b',1,'comms.cpp']]],
   ['writenonblocking_39',['writenonblocking',['../group__group-serial-comms-impl.html#gad5f8b31a0db50887881dabc1cb58638b',1,'writeNonBlocking(const byte *buffer, size_t length):&#160;comms.cpp'],['../group__group-serial-comms-impl.html#ga2c00e2406c6b1a2f674317122fd608e0',1,'writeNonBlocking(size_t start, uint32_t value):&#160;comms.cpp']]],
   ['writesremaining_40',['writesRemaining',['../structwrite__location.html#ad8ec417ab65cec6e1f78c276f5c7543b',1,'write_location']]],
   ['writetable_41',['writeTable',['../storage_8cpp.html#a3cbb2e1ba1086588e5ddc9d00e224f60',1,'storage.cpp']]],
