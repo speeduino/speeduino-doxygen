@@ -130,7 +130,7 @@ var searchData=
   ['processchannelinactive_127',['processChannelInactive',['../programmable_i_o_control_8cpp.html#ac0f04f0997882afa4c10d682f4887830',1,'programmableIOControl.cpp']]],
   ['processing_5fchannel_5ft_128',['processing_channel_t',['../structprogrammable_i_o_control__details_1_1processing__channel__t.html#ad7b99e94516efc132513507dc75faac5',1,'programmableIOControl_details::processing_channel_t::processing_channel_t()'],['../structprogrammable_i_o_control__details_1_1processing__channel__t.html',1,'programmableIOControl_details::processing_channel_t']]],
   ['processresetstoragerequest_129',['processResetStorageRequest',['../init_8cpp.html#a0e59a414c285af1419e224813d7585ba',1,'init.cpp']]],
-  ['processsecondarycanreply_130',['processSecondaryCanReply',['../comms__secondary_8cpp.html#a80fef2ff852cbf981b83a70acf02ec2b',1,'comms_secondary.cpp']]],
+  ['processsecondarycanreply_130',['processSecondaryCanReply',['../comms__secondary_8cpp.html#a57ae913f9425b3f193fca9e7be46aa03',1,'comms_secondary.cpp']]],
   ['processserialcommand_131',['processSerialCommand',['../group__group-serial-comms-impl.html#gad3f266b2b216f7b2b7b3d08dd3661b6c',1,'comms.cpp']]],
   ['processtemperaturecalibrationtableupdate_132',['processTemperatureCalibrationTableUpdate',['../group__group-serial-comms-impl.html#ga49548ae398e390ad9ecb5601bbd5faef',1,'comms.cpp']]],
   ['productstring_133',['productString',['../group__group-serial-hard-coded-responses.html#ga8a0aed409f97f3e2336b1ca4cebda97c',1,'comms.cpp']]],
