@@ -93,15 +93,15 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
 <div class="foldopen" id="foldopen00018" data-start="{" data-end="}">
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="classtracked_output_pin_adapter__t.html#ac4e143e616700af1a1ebbef988c09111">   18</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classtracked_output_pin_adapter__t.html#ac4e143e616700af1a1ebbef988c09111">setPin</a>(uint8_t pin, uint8_t mode) <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        TPin::setPin(pin, mode);</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        _pinState = LOW;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="classtracked_output_pin_adapter__t.html#ac4e143e616700af1a1ebbef988c09111">   18</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classtracked_output_pin_adapter__t.html#ac4e143e616700af1a1ebbef988c09111">setPin</a>(<a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> pin, <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">mode</a>) <span class="keyword">noexcept</span> {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        TPin::setPin(pin, <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">mode</a>);</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        _pinState = <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">LOW</a>;</div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    }</div>
 </div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
 <div class="foldopen" id="foldopen00024" data-start="{" data-end="}">
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="classtracked_output_pin_adapter__t.html#a71dad8536ff7fa5dbbaf75e61840fb22">   24</a></span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classtracked_output_pin_adapter__t.html#a71dad8536ff7fa5dbbaf75e61840fb22">isPinHigh</a>(<span class="keywordtype">void</span>) <span class="keyword">const</span> <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        <span class="keywordflow">return</span> _pinState==HIGH;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        <span class="keywordflow">return</span> _pinState==<a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">HIGH</a>;</div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    }</div>
 </div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
@@ -113,24 +113,24 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
 <div class="foldopen" id="foldopen00034" data-start="{" data-end="}">
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="classtracked_output_pin_adapter__t.html#a76cadec46becf523158f21e4081d1ab5">   34</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classtracked_output_pin_adapter__t.html#a76cadec46becf523158f21e4081d1ab5">setPinHigh</a>(<span class="keywordtype">void</span>) <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        ATOMIC() {</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">ATOMIC</a>() {</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>            TPin::setPinHigh();</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>            _pinState = HIGH;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>            _pinState = <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">HIGH</a>;</div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        }</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    }</div>
 </div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
 <div class="foldopen" id="foldopen00042" data-start="{" data-end="}">
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="classtracked_output_pin_adapter__t.html#ae51b8579c2d7b329f2140404d0958b62">   42</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classtracked_output_pin_adapter__t.html#ae51b8579c2d7b329f2140404d0958b62">setPinLow</a>(<span class="keywordtype">void</span>) <span class="keyword">noexcept</span> {</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        ATOMIC() {</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">ATOMIC</a>() {</div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>            TPin::setPinLow();</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>            _pinState = LOW;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>            _pinState = <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">LOW</a>;</div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        }</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    }</div>
 </div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keywordtype">bool</span> _pinState = LOW;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <span class="keywordtype">bool</span> _pinState = <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">LOW</a>;</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>};</div>
 </div>
 <div class="ttc" id="aclasstracked_output_pin_adapter__t_html"><div class="ttname"><a href="classtracked_output_pin_adapter__t.html">trackedOutputPinAdapter_t</a></div><div class="ttdoc">An output pin that tracks it's state (HIGH/LOW)</div><div class="ttdef"><b>Definition</b> trackedOutputPin.h:14</div></div>
@@ -139,6 +139,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="ttc" id="aclasstracked_output_pin_adapter__t_html_ab65ffcbb64363fb3dd8567c1568ccbae"><div class="ttname"><a href="classtracked_output_pin_adapter__t.html#ab65ffcbb64363fb3dd8567c1568ccbae">trackedOutputPinAdapter_t::isPinLow</a></div><div class="ttdeci">bool isPinLow(void) const noexcept</div><div class="ttdoc">Check if the pin is set low.</div><div class="ttdef"><b>Definition</b> trackedOutputPin.h:29</div></div>
 <div class="ttc" id="aclasstracked_output_pin_adapter__t_html_ac4e143e616700af1a1ebbef988c09111"><div class="ttname"><a href="classtracked_output_pin_adapter__t.html#ac4e143e616700af1a1ebbef988c09111">trackedOutputPinAdapter_t::setPin</a></div><div class="ttdeci">void setPin(uint8_t pin, uint8_t mode) noexcept</div><div class="ttdoc">Set the input pin.</div><div class="ttdef"><b>Definition</b> trackedOutputPin.h:18</div></div>
 <div class="ttc" id="aclasstracked_output_pin_adapter__t_html_ae51b8579c2d7b329f2140404d0958b62"><div class="ttname"><a href="classtracked_output_pin_adapter__t.html#ae51b8579c2d7b329f2140404d0958b62">trackedOutputPinAdapter_t::setPinLow</a></div><div class="ttdeci">void setPinLow(void) noexcept</div><div class="ttdoc">Set the pin low.</div><div class="ttdef"><b>Definition</b> trackedOutputPin.h:42</div></div>
+<div class="ttc" id="agroup__group-serial-comms-impl_html_gaceea4a4b8c6f90cdc396b043773b709f"><div class="ttname"><a href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">readSerialIntegralTimeout</a></div><div class="ttdeci">static TIntegral readSerialIntegralTimeout(void)</div><div class="ttdoc">Reads an integral type, timing out if necessary.</div><div class="ttdef"><b>Definition</b> comms.cpp:161</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

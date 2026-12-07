@@ -89,138 +89,138 @@ $(function() {
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
-<tr class="memitem:a131a5bd7707f4b2e95daae2bff9ee350" id="r_a131a5bd7707f4b2e95daae2bff9ee350"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a131a5bd7707f4b2e95daae2bff9ee350">SET_CALLBACKS</a>(index)&#160;&#160;&#160;<a class="el" href="scheduler_8cpp.html#accbfbe59d875d20cb1052c02e34d04e9">setCallbacks</a>(fuelSchedule ## index, <a class="el" href="scheduled_i_o__inj_8cpp.html#a1b5c69f5c97d068e03072b84142fe3c0">openInjector</a> ## index, <a class="el" href="scheduled_i_o__inj_8cpp.html#a476c93cc37c6b5420f3882520e85defc">closeInjector</a> ## index);\</td></tr>
+<tr class="memitem:a131a5bd7707f4b2e95daae2bff9ee350" id="r_a131a5bd7707f4b2e95daae2bff9ee350"><td class="memItemLeft" align="right" valign="top">#<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">define</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a131a5bd7707f4b2e95daae2bff9ee350">SET_CALLBACKS</a>(index)&#160;&#160;&#160;<a class="el" href="scheduler_8cpp.html#accbfbe59d875d20cb1052c02e34d04e9">setCallbacks</a>(<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">fuelSchedule</a> ## index, <a class="el" href="scheduled_i_o__inj_8cpp.html#a1b5c69f5c97d068e03072b84142fe3c0">openInjector</a> ## index, <a class="el" href="scheduled_i_o__inj_8cpp.html#a476c93cc37c6b5420f3882520e85defc">closeInjector</a> ## index);\</td></tr>
 <tr class="separator:a131a5bd7707f4b2e95daae2bff9ee350"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a095fd6ca4db6fcfae0278b7e6ad60513" id="r_a095fd6ca4db6fcfae0278b7e6ad60513"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a095fd6ca4db6fcfae0278b7e6ad60513">SET_FUEL_CHANNEL</a>(channel)&#160;&#160;&#160;  <a class="el" href="scheduler__fuel__controller_8cpp.html#a9bf054cfb7f682c76a961b18ea97baa1">setFuelChannelSchedule</a>(fuelSchedule ##channel, UINT8_C(channel), <a class="el" href="scheduler__ignition__controller_8cpp.html#a8fb38dd18b97292439f0f82f937122c5">crankAngle</a>, injChannelMask, injAngle, &amp;angleCalcCache);</td></tr>
+<tr class="memitem:a095fd6ca4db6fcfae0278b7e6ad60513" id="r_a095fd6ca4db6fcfae0278b7e6ad60513"><td class="memItemLeft" align="right" valign="top">#<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">define</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a095fd6ca4db6fcfae0278b7e6ad60513">SET_FUEL_CHANNEL</a>(<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">channel</a>)&#160;&#160;&#160;  <a class="el" href="scheduler__fuel__controller_8cpp.html#a9bf054cfb7f682c76a961b18ea97baa1">setFuelChannelSchedule</a>(<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">fuelSchedule</a> ##<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">channel</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">UINT8_C</a>(<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">channel</a>), <a class="el" href="scheduler__ignition__controller_8cpp.html#a8fb38dd18b97292439f0f82f937122c5">crankAngle</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">injChannelMask</a>, injAngle, &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">angleCalcCache</a>);</td></tr>
 <tr class="separator:a095fd6ca4db6fcfae0278b7e6ad60513"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac7caf2fb5d8057bb67bffdc5840be7e5" id="r_ac7caf2fb5d8057bb67bffdc5840be7e5"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ac7caf2fb5d8057bb67bffdc5840be7e5">ASSIGN_PRIMARY_PW</a>(index)&#160;&#160;&#160;fuelSchedule ## index .pw = <a class="el" href="scheduler__fuel__controller_8cpp.html#a9fbf0fe419340ddb82e8a7100b035ebf">applyFuelTrim</a>(<a class="el" href="globals_8cpp.html#a40df286db8af040608e1002f7ab11360">trimTables</a>[index-1U], pulse_widths.primary, <a class="el" href="engine_protection_8cpp.html#a7d0ca59283f91ea1c2bbc17dca7562ab">page6</a>, <a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>);</td></tr>
+<tr class="memitem:ac7caf2fb5d8057bb67bffdc5840be7e5" id="r_ac7caf2fb5d8057bb67bffdc5840be7e5"><td class="memItemLeft" align="right" valign="top">#<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">define</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ac7caf2fb5d8057bb67bffdc5840be7e5">ASSIGN_PRIMARY_PW</a>(index)&#160;&#160;&#160;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">fuelSchedule</a> ## index .pw = <a class="el" href="scheduler__fuel__controller_8cpp.html#a9fbf0fe419340ddb82e8a7100b035ebf">applyFuelTrim</a>(<a class="el" href="globals_8cpp.html#a40df286db8af040608e1002f7ab11360">trimTables</a>[index-1<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">U</a>], pulse_widths.primary, <a class="el" href="engine_protection_8cpp.html#a7d0ca59283f91ea1c2bbc17dca7562ab">page6</a>, <a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>);</td></tr>
 <tr class="separator:ac7caf2fb5d8057bb67bffdc5840be7e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a175cba383e845fd635408d070c2f5050" id="r_a175cba383e845fd635408d070c2f5050"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a175cba383e845fd635408d070c2f5050">ASSIGN_SECONDARY_PW</a>(index)</td></tr>
+<tr class="memitem:a175cba383e845fd635408d070c2f5050" id="r_a175cba383e845fd635408d070c2f5050"><td class="memItemLeft" align="right" valign="top">#<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">define</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a175cba383e845fd635408d070c2f5050">ASSIGN_SECONDARY_PW</a>(index)</td></tr>
 <tr class="separator:a175cba383e845fd635408d070c2f5050"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8aabc24c027ef48aa96f01b305b86d77" id="r_a8aabc24c027ef48aa96f01b305b86d77"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a8aabc24c027ef48aa96f01b305b86d77">ASSIGN_ZERO_PW</a>(index)&#160;&#160;&#160;fuelSchedule ## index .pw = 0U;</td></tr>
+<tr class="memitem:a8aabc24c027ef48aa96f01b305b86d77" id="r_a8aabc24c027ef48aa96f01b305b86d77"><td class="memItemLeft" align="right" valign="top">#<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">define</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a8aabc24c027ef48aa96f01b305b86d77">ASSIGN_ZERO_PW</a>(index)&#160;&#160;&#160;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">fuelSchedule</a> ## index .pw = 0U;</td></tr>
 <tr class="separator:a8aabc24c027ef48aa96f01b305b86d77"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1d8b8b6e0c75faf9d768a8d70f09f5e7" id="r_a1d8b8b6e0c75faf9d768a8d70f09f5e7"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a1d8b8b6e0c75faf9d768a8d70f09f5e7">ASSIGN_PRIMARY_ANGLE</a>(index)&#160;&#160;&#160;    fuelSchedule ## index .channelDegrees = <a class="el" href="scheduler__fuel__controller_8cpp.html#a50f24bd46860bb5988eaef5fde1cc40e">calcScheduleAngle</a>(<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, index);</td></tr>
+<tr class="memitem:a1d8b8b6e0c75faf9d768a8d70f09f5e7" id="r_a1d8b8b6e0c75faf9d768a8d70f09f5e7"><td class="memItemLeft" align="right" valign="top">#<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">define</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a1d8b8b6e0c75faf9d768a8d70f09f5e7">ASSIGN_PRIMARY_ANGLE</a>(index)&#160;&#160;&#160;    <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">fuelSchedule</a> ## index .channelDegrees = <a class="el" href="scheduler__fuel__controller_8cpp.html#a50f24bd46860bb5988eaef5fde1cc40e">calcScheduleAngle</a>(<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, index);</td></tr>
 <tr class="separator:a1d8b8b6e0c75faf9d768a8d70f09f5e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a3e2cfd76cf2adca385157903168e5ad1" id="r_a3e2cfd76cf2adca385157903168e5ad1"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a3e2cfd76cf2adca385157903168e5ad1">setupSequentialCallbacks</a> (void)</td></tr>
+<tr class="memitem:a3e2cfd76cf2adca385157903168e5ad1" id="r_a3e2cfd76cf2adca385157903168e5ad1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a3e2cfd76cf2adca385157903168e5ad1">setupSequentialCallbacks</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a3e2cfd76cf2adca385157903168e5ad1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaf29258b5f09b88c248e16c04e1c8251" id="r_aaf29258b5f09b88c248e16c04e1c8251"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#aaf29258b5f09b88c248e16c04e1c8251">setupPairedCallbacks</a> (void)</td></tr>
+<tr class="memitem:aaf29258b5f09b88c248e16c04e1c8251" id="r_aaf29258b5f09b88c248e16c04e1c8251"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#aaf29258b5f09b88c248e16c04e1c8251">setupPairedCallbacks</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:aaf29258b5f09b88c248e16c04e1c8251"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a85b89edb754b5f3907bf11e70598345a" id="r_a85b89edb754b5f3907bf11e70598345a"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a85b89edb754b5f3907bf11e70598345a">setupSemiSequentialCallbacks</a> (uint8_t nCylinders, uint8_t inj4cylPairing)</td></tr>
+<tr class="memitem:a85b89edb754b5f3907bf11e70598345a" id="r_a85b89edb754b5f3907bf11e70598345a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a85b89edb754b5f3907bf11e70598345a">setupSemiSequentialCallbacks</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> nCylinders, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> inj4cylPairing)</td></tr>
 <tr class="separator:a85b89edb754b5f3907bf11e70598345a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a93a8f902348203810bb7ec6fc8331c86" id="r_a93a8f902348203810bb7ec6fc8331c86"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a93a8f902348203810bb7ec6fc8331c86">setupCallbacks</a> (uint8_t injLayout, uint8_t nCylinders, uint8_t inj4cylPairing)</td></tr>
+<tr class="memitem:a93a8f902348203810bb7ec6fc8331c86" id="r_a93a8f902348203810bb7ec6fc8331c86"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a93a8f902348203810bb7ec6fc8331c86">setupCallbacks</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> injLayout, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> nCylinders, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> inj4cylPairing)</td></tr>
 <tr class="separator:a93a8f902348203810bb7ec6fc8331c86"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a16e1616adc92bb75d33cdf92090b82d6" id="r_a16e1616adc92bb75d33cdf92090b82d6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a16e1616adc92bb75d33cdf92090b82d6">isAnyFuelScheduleRunning</a> (void)</td></tr>
+<tr class="memitem:a16e1616adc92bb75d33cdf92090b82d6" id="r_a16e1616adc92bb75d33cdf92090b82d6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a16e1616adc92bb75d33cdf92090b82d6">isAnyFuelScheduleRunning</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a16e1616adc92bb75d33cdf92090b82d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af3f3e3dea1dbd39b4ac89402ab696e0e" id="r_af3f3e3dea1dbd39b4ac89402ab696e0e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#af3f3e3dea1dbd39b4ac89402ab696e0e">lookupInjectorAngle</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
+<tr class="memitem:af3f3e3dea1dbd39b4ac89402ab696e0e" id="r_af3f3e3dea1dbd39b4ac89402ab696e0e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#af3f3e3dea1dbd39b4ac89402ab696e0e">lookupInjectorAngle</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
 <tr class="separator:af3f3e3dea1dbd39b4ac89402ab696e0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2eff440d3aa4db7091accce3d48f6587" id="r_a2eff440d3aa4db7091accce3d48f6587"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a2eff440d3aa4db7091accce3d48f6587">updatePwAngleCache</a> (uint16_t pw, <a class="el" href="structinjector_angle_calc_cache.html">injectorAngleCalcCache</a> *pCache)</td></tr>
+<tr class="memitem:a2eff440d3aa4db7091accce3d48f6587" id="r_a2eff440d3aa4db7091accce3d48f6587"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a2eff440d3aa4db7091accce3d48f6587">updatePwAngleCache</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> pw, <a class="el" href="structinjector_angle_calc_cache.html">injectorAngleCalcCache</a> *<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">pCache</a>)</td></tr>
 <tr class="separator:a2eff440d3aa4db7091accce3d48f6587"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a62095dd5a045a73d4ba3104b8c36eac7" id="r_a62095dd5a045a73d4ba3104b8c36eac7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a62095dd5a045a73d4ba3104b8c36eac7">_calculateOpenAngle</a> (const <a class="el" href="struct_fuel_schedule.html">FuelSchedule</a> &amp;schedule, uint16_t pwDegrees, uint16_t injAngle)</td></tr>
+<tr class="memitem:a62095dd5a045a73d4ba3104b8c36eac7" id="r_a62095dd5a045a73d4ba3104b8c36eac7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a62095dd5a045a73d4ba3104b8c36eac7">_calculateOpenAngle</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="struct_fuel_schedule.html">FuelSchedule</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">schedule</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> pwDegrees, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> injAngle)</td></tr>
 <tr class="memdesc:a62095dd5a045a73d4ba3104b8c36eac7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute the injector open angle for an injection channel.  <br /></td></tr>
 <tr class="separator:a62095dd5a045a73d4ba3104b8c36eac7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af98ab7765a79f1cc88822d5cfd1e483d" id="r_af98ab7765a79f1cc88822d5cfd1e483d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#af98ab7765a79f1cc88822d5cfd1e483d">calculateInjectorTimeout</a> (const <a class="el" href="struct_fuel_schedule.html">FuelSchedule</a> &amp;schedule, int16_t <a class="el" href="scheduler__ignition__controller_8cpp.html#a8fb38dd18b97292439f0f82f937122c5">crankAngle</a>, uint16_t openAngle)</td></tr>
+<tr class="memitem:af98ab7765a79f1cc88822d5cfd1e483d" id="r_af98ab7765a79f1cc88822d5cfd1e483d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#af98ab7765a79f1cc88822d5cfd1e483d">calculateInjectorTimeout</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="struct_fuel_schedule.html">FuelSchedule</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">schedule</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a> <a class="el" href="scheduler__ignition__controller_8cpp.html#a8fb38dd18b97292439f0f82f937122c5">crankAngle</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">openAngle</a>)</td></tr>
 <tr class="memdesc:af98ab7765a79f1cc88822d5cfd1e483d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the time in uS from now to when the injector should be opened.  <br /></td></tr>
 <tr class="separator:af98ab7765a79f1cc88822d5cfd1e483d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9bf054cfb7f682c76a961b18ea97baa1" id="r_a9bf054cfb7f682c76a961b18ea97baa1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a9bf054cfb7f682c76a961b18ea97baa1">setFuelChannelSchedule</a> (<a class="el" href="struct_fuel_schedule.html">FuelSchedule</a> &amp;schedule, uint8_t channel, uint16_t <a class="el" href="scheduler__ignition__controller_8cpp.html#a8fb38dd18b97292439f0f82f937122c5">crankAngle</a>, <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a> injChannelMask, uint16_t injAngle, <a class="el" href="structinjector_angle_calc_cache.html">injectorAngleCalcCache</a> *pCache) <a class="el" href="group__table__3d.html#ga76e040baf116c44c661710c111962f1a">noexcept</a></td></tr>
+<tr class="memitem:a9bf054cfb7f682c76a961b18ea97baa1" id="r_a9bf054cfb7f682c76a961b18ea97baa1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a9bf054cfb7f682c76a961b18ea97baa1">setFuelChannelSchedule</a> (<a class="el" href="struct_fuel_schedule.html">FuelSchedule</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">schedule</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">channel</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="scheduler__ignition__controller_8cpp.html#a8fb38dd18b97292439f0f82f937122c5">crankAngle</a>, <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">injChannelMask</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> injAngle, <a class="el" href="structinjector_angle_calc_cache.html">injectorAngleCalcCache</a> *<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">pCache</a>) <a class="el" href="group__table__3d.html#ga76e040baf116c44c661710c111962f1a">noexcept</a></td></tr>
 <tr class="separator:a9bf054cfb7f682c76a961b18ea97baa1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaea2b8cda843fceb7487093f5881b986" id="r_aaea2b8cda843fceb7487093f5881b986"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#aaea2b8cda843fceb7487093f5881b986">setFuelChannelSchedules</a> (uint16_t <a class="el" href="scheduler__ignition__controller_8cpp.html#a8fb38dd18b97292439f0f82f937122c5">crankAngle</a>, <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a> injChannelMask, uint16_t injAngle)</td></tr>
+<tr class="memitem:aaea2b8cda843fceb7487093f5881b986" id="r_aaea2b8cda843fceb7487093f5881b986"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#aaea2b8cda843fceb7487093f5881b986">setFuelChannelSchedules</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="scheduler__ignition__controller_8cpp.html#a8fb38dd18b97292439f0f82f937122c5">crankAngle</a>, <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">injChannelMask</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> injAngle)</td></tr>
 <tr class="separator:aaea2b8cda843fceb7487093f5881b986"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4dbdd1150ed02e49b6bd84b476e51e7c" id="r_a4dbdd1150ed02e49b6bd84b476e51e7c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a4dbdd1150ed02e49b6bd84b476e51e7c">injectorLimits</a> (uint16_t angle)</td></tr>
+<tr class="memitem:a4dbdd1150ed02e49b6bd84b476e51e7c" id="r_a4dbdd1150ed02e49b6bd84b476e51e7c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a4dbdd1150ed02e49b6bd84b476e51e7c">injectorLimits</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> angle)</td></tr>
 <tr class="memdesc:a4dbdd1150ed02e49b6bd84b476e51e7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clamp the angle to within [0,CRANK_ANGLE_MAX_INJ)  <br /></td></tr>
 <tr class="separator:a4dbdd1150ed02e49b6bd84b476e51e7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4f1e8f3fd636be6c0aa749ced2c4c2c2" id="r_a4f1e8f3fd636be6c0aa749ced2c4c2c2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a4f1e8f3fd636be6c0aa749ced2c4c2c2">BEGIN_LTO_ALWAYS_INLINE</a> (uint16_t) <a class="el" href="scheduler__fuel__controller_8cpp.html#aaea2b8cda843fceb7487093f5881b986">setFuelChannelSchedules</a>(const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
+<tr class="memitem:a4f1e8f3fd636be6c0aa749ced2c4c2c2" id="r_a4f1e8f3fd636be6c0aa749ced2c4c2c2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a4f1e8f3fd636be6c0aa749ced2c4c2c2">BEGIN_LTO_ALWAYS_INLINE</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>) <a class="el" href="scheduler__fuel__controller_8cpp.html#aaea2b8cda843fceb7487093f5881b986">setFuelChannelSchedules</a>(<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
 <tr class="separator:a4f1e8f3fd636be6c0aa749ced2c4c2c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9fbf0fe419340ddb82e8a7100b035ebf" id="r_a9fbf0fe419340ddb82e8a7100b035ebf"><td class="memItemLeft" align="right" valign="top">static uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a9fbf0fe419340ddb82e8a7100b035ebf">applyFuelTrim</a> (const table3d6RpmLoad &amp;trimTable, uint16_t pw, const <a class="el" href="structconfig6.html">config6</a> &amp;<a class="el" href="engine_protection_8cpp.html#a7d0ca59283f91ea1c2bbc17dca7562ab">page6</a>, const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
+<tr class="memitem:a9fbf0fe419340ddb82e8a7100b035ebf" id="r_a9fbf0fe419340ddb82e8a7100b035ebf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a9fbf0fe419340ddb82e8a7100b035ebf">applyFuelTrim</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">table3d6RpmLoad</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">trimTable</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> pw, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig6.html">config6</a> &amp;<a class="el" href="engine_protection_8cpp.html#a7d0ca59283f91ea1c2bbc17dca7562ab">page6</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
 <tr class="separator:a9fbf0fe419340ddb82e8a7100b035ebf"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad8d1ca04b64a6c603dbb6d601dd60b5e" id="r_ad8d1ca04b64a6c603dbb6d601dd60b5e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ad8d1ca04b64a6c603dbb6d601dd60b5e">assignPrimaryPws</a> (const <a class="el" href="structpulse_widths.html">pulseWidths</a> &amp;pulse_widths, const <a class="el" href="structconfig6.html">config6</a> &amp;<a class="el" href="engine_protection_8cpp.html#a7d0ca59283f91ea1c2bbc17dca7562ab">page6</a>, const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
+<tr class="memitem:ad8d1ca04b64a6c603dbb6d601dd60b5e" id="r_ad8d1ca04b64a6c603dbb6d601dd60b5e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ad8d1ca04b64a6c603dbb6d601dd60b5e">assignPrimaryPws</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structpulse_widths.html">pulseWidths</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">pulse_widths</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig6.html">config6</a> &amp;<a class="el" href="engine_protection_8cpp.html#a7d0ca59283f91ea1c2bbc17dca7562ab">page6</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
 <tr class="separator:ad8d1ca04b64a6c603dbb6d601dd60b5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1a3029c7fc14e0bef107f00358e9982d" id="r_a1a3029c7fc14e0bef107f00358e9982d"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a1a3029c7fc14e0bef107f00358e9982d">assignSecondaryPws</a> (const <a class="el" href="structpulse_widths.html">pulseWidths</a> &amp;pulse_widths, const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
+<tr class="memitem:a1a3029c7fc14e0bef107f00358e9982d" id="r_a1a3029c7fc14e0bef107f00358e9982d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a1a3029c7fc14e0bef107f00358e9982d">assignSecondaryPws</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structpulse_widths.html">pulseWidths</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">pulse_widths</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
 <tr class="separator:a1a3029c7fc14e0bef107f00358e9982d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab9c3cd8f84aa8749f9929b6525d8613e" id="r_ab9c3cd8f84aa8749f9929b6525d8613e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ab9c3cd8f84aa8749f9929b6525d8613e">zeroAllChannels</a> (void)</td></tr>
+<tr class="memitem:ab9c3cd8f84aa8749f9929b6525d8613e" id="r_ab9c3cd8f84aa8749f9929b6525d8613e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ab9c3cd8f84aa8749f9929b6525d8613e">zeroAllChannels</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:ab9c3cd8f84aa8749f9929b6525d8613e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a74e0696f1def940f46061834c41262bd" id="r_a74e0696f1def940f46061834c41262bd"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a74e0696f1def940f46061834c41262bd">resetFuelSchedules</a> (void)</td></tr>
+<tr class="memitem:a74e0696f1def940f46061834c41262bd" id="r_a74e0696f1def940f46061834c41262bd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a74e0696f1def940f46061834c41262bd">resetFuelSchedules</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a74e0696f1def940f46061834c41262bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a709098dca85053fd26418472663aae69" id="r_a709098dca85053fd26418472663aae69"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a709098dca85053fd26418472663aae69">startFuelSchedulers</a> (void)</td></tr>
+<tr class="memitem:a709098dca85053fd26418472663aae69" id="r_a709098dca85053fd26418472663aae69"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a709098dca85053fd26418472663aae69">startFuelSchedulers</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="memdesc:a709098dca85053fd26418472663aae69"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start the timers that drive schedulers.  <br /></td></tr>
 <tr class="separator:a709098dca85053fd26418472663aae69"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa94fdf850c7dc29d62f3140ae4aeae7b" id="r_aa94fdf850c7dc29d62f3140ae4aeae7b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#aa94fdf850c7dc29d62f3140ae4aeae7b">stopFuelSchedulers</a> (void)</td></tr>
+<tr class="memitem:aa94fdf850c7dc29d62f3140ae4aeae7b" id="r_aa94fdf850c7dc29d62f3140ae4aeae7b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#aa94fdf850c7dc29d62f3140ae4aeae7b">stopFuelSchedulers</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="memdesc:aa94fdf850c7dc29d62f3140ae4aeae7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stop the timers that drive schedulers.  <br /></td></tr>
 <tr class="separator:aa94fdf850c7dc29d62f3140ae4aeae7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac27bf26ef7570429ac9dc112599c8946" id="r_ac27bf26ef7570429ac9dc112599c8946"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ac27bf26ef7570429ac9dc112599c8946">beginInjectorPriming</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig4.html">config4</a> &amp;<a class="el" href="engine_protection_8cpp.html#a06a6da4ec6cb1dc4d8441511476129a1">page4</a>)</td></tr>
+<tr class="memitem:ac27bf26ef7570429ac9dc112599c8946" id="r_ac27bf26ef7570429ac9dc112599c8946"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ac27bf26ef7570429ac9dc112599c8946">beginInjectorPriming</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;<a class="el" href="engine_protection_8cpp.html#a06a6da4ec6cb1dc4d8441511476129a1">page4</a>)</td></tr>
 <tr class="memdesc:ac27bf26ef7570429ac9dc112599c8946"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start priming the fuel system.  <br /></td></tr>
 <tr class="separator:ac27bf26ef7570429ac9dc112599c8946"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aeb53f4dcd97c9d8d46dfa87061f3fc65" id="r_aeb53f4dcd97c9d8d46dfa87061f3fc65"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#aeb53f4dcd97c9d8d46dfa87061f3fc65">closeAllInjectors</a> (void)</td></tr>
+<tr class="memitem:aeb53f4dcd97c9d8d46dfa87061f3fc65" id="r_aeb53f4dcd97c9d8d46dfa87061f3fc65"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#aeb53f4dcd97c9d8d46dfa87061f3fc65">closeAllInjectors</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="memdesc:aeb53f4dcd97c9d8d46dfa87061f3fc65"><td class="mdescLeft">&#160;</td><td class="mdescRight">Utility function to close all injectors.  <br /></td></tr>
 <tr class="separator:aeb53f4dcd97c9d8d46dfa87061f3fc65"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad79b85cdac3abdf285a271a433848acf" id="r_ad79b85cdac3abdf285a271a433848acf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ad79b85cdac3abdf285a271a433848acf">calcAngularCylinderSeparation</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
+<tr class="memitem:ad79b85cdac3abdf285a271a433848acf" id="r_ad79b85cdac3abdf285a271a433848acf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ad79b85cdac3abdf285a271a433848acf">calcAngularCylinderSeparation</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
 <tr class="separator:ad79b85cdac3abdf285a271a433848acf"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa1c7e623285561ecf0565a68d4531bb0" id="r_aa1c7e623285561ecf0565a68d4531bb0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#aa1c7e623285561ecf0565a68d4531bb0">getOddfireAngle</a> (const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, uint8_t channel)</td></tr>
+<tr class="memitem:aa1c7e623285561ecf0565a68d4531bb0" id="r_aa1c7e623285561ecf0565a68d4531bb0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#aa1c7e623285561ecf0565a68d4531bb0">getOddfireAngle</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">channel</a>)</td></tr>
 <tr class="separator:aa1c7e623285561ecf0565a68d4531bb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0b0786bee7c5c28c9e132383aa21e126" id="r_a0b0786bee7c5c28c9e132383aa21e126"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a0b0786bee7c5c28c9e132383aa21e126">useEvenFire</a> (const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
+<tr class="memitem:a0b0786bee7c5c28c9e132383aa21e126" id="r_a0b0786bee7c5c28c9e132383aa21e126"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a0b0786bee7c5c28c9e132383aa21e126">useEvenFire</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
 <tr class="separator:a0b0786bee7c5c28c9e132383aa21e126"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0d04640cc43702aabdeec40ed10c81c1" id="r_a0d04640cc43702aabdeec40ed10c81c1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a0d04640cc43702aabdeec40ed10c81c1">getEvenFireAngle</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, uint8_t channel)</td></tr>
+<tr class="memitem:a0d04640cc43702aabdeec40ed10c81c1" id="r_a0d04640cc43702aabdeec40ed10c81c1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a0d04640cc43702aabdeec40ed10c81c1">getEvenFireAngle</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">channel</a>)</td></tr>
 <tr class="separator:a0d04640cc43702aabdeec40ed10c81c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a50f24bd46860bb5988eaef5fde1cc40e" id="r_a50f24bd46860bb5988eaef5fde1cc40e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a50f24bd46860bb5988eaef5fde1cc40e">calcScheduleAngle</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, uint8_t channel)</td></tr>
+<tr class="memitem:a50f24bd46860bb5988eaef5fde1cc40e" id="r_a50f24bd46860bb5988eaef5fde1cc40e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a50f24bd46860bb5988eaef5fde1cc40e">calcScheduleAngle</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">channel</a>)</td></tr>
 <tr class="memdesc:a50f24bd46860bb5988eaef5fde1cc40e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculate the schedule channel angle. I.e. <a class="el" href="struct_fuel_schedule.html#a5d8bcc8f99362529ac3dfb9256a3d6ec">FuelSchedule::channelDegrees</a>.  <br /></td></tr>
 <tr class="separator:a50f24bd46860bb5988eaef5fde1cc40e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a76d53c95ee7ef01d511f529b0cec88c1" id="r_a76d53c95ee7ef01d511f529b0cec88c1"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a76d53c95ee7ef01d511f529b0cec88c1">setInjectorAngles</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
+<tr class="memitem:a76d53c95ee7ef01d511f529b0cec88c1" id="r_a76d53c95ee7ef01d511f529b0cec88c1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a76d53c95ee7ef01d511f529b0cec88c1">setInjectorAngles</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
 <tr class="separator:a76d53c95ee7ef01d511f529b0cec88c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae6148d4ae6cf074c1e80307ac998fa2a" id="r_ae6148d4ae6cf074c1e80307ac998fa2a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ae6148d4ae6cf074c1e80307ac998fa2a">calulateNumSquirts</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
+<tr class="memitem:ae6148d4ae6cf074c1e80307ac998fa2a" id="r_ae6148d4ae6cf074c1e80307ac998fa2a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ae6148d4ae6cf074c1e80307ac998fa2a">calulateNumSquirts</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
 <tr class="separator:ae6148d4ae6cf074c1e80307ac998fa2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2e466ea4250eb3fcb595474dfa6cf491" id="r_a2e466ea4250eb3fcb595474dfa6cf491"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a2e466ea4250eb3fcb595474dfa6cf491">calculateMaxInjAngle</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
+<tr class="memitem:a2e466ea4250eb3fcb595474dfa6cf491" id="r_a2e466ea4250eb3fcb595474dfa6cf491"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a2e466ea4250eb3fcb595474dfa6cf491">calculateMaxInjAngle</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
 <tr class="separator:a2e466ea4250eb3fcb595474dfa6cf491"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a44980784c9988aa17af978755fa55e84" id="r_a44980784c9988aa17af978755fa55e84"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a44980784c9988aa17af978755fa55e84">calcNumPrimaryInjectors</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
+<tr class="memitem:a44980784c9988aa17af978755fa55e84" id="r_a44980784c9988aa17af978755fa55e84"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a44980784c9988aa17af978755fa55e84">calcNumPrimaryInjectors</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
 <tr class="separator:a44980784c9988aa17af978755fa55e84"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5fd352baf14c2ecd49daf17690970da8" id="r_a5fd352baf14c2ecd49daf17690970da8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a5fd352baf14c2ecd49daf17690970da8">calcNumSecondaryInjectors</a> (uint16_t primary, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, const <a class="el" href="structconfig10.html">config10</a> &amp;<a class="el" href="engine_protection_8cpp.html#afd7fa06a22de3e5b9915ea53ce05a288">page10</a>)</td></tr>
+<tr class="memitem:a5fd352baf14c2ecd49daf17690970da8" id="r_a5fd352baf14c2ecd49daf17690970da8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a5fd352baf14c2ecd49daf17690970da8">calcNumSecondaryInjectors</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> primary, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> &amp;<a class="el" href="engine_protection_8cpp.html#afd7fa06a22de3e5b9915ea53ce05a288">page10</a>)</td></tr>
 <tr class="separator:a5fd352baf14c2ecd49daf17690970da8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5447efef3fff0adcf33a7b6282346a3c" id="r_a5447efef3fff0adcf33a7b6282346a3c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="structnum__injector__t.html">num_injector_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a5447efef3fff0adcf33a7b6282346a3c">calcNumInjectors</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, const <a class="el" href="structconfig10.html">config10</a> &amp;<a class="el" href="engine_protection_8cpp.html#afd7fa06a22de3e5b9915ea53ce05a288">page10</a>)</td></tr>
+<tr class="memitem:a5447efef3fff0adcf33a7b6282346a3c" id="r_a5447efef3fff0adcf33a7b6282346a3c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="structnum__injector__t.html">num_injector_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a5447efef3fff0adcf33a7b6282346a3c">calcNumInjectors</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> &amp;<a class="el" href="engine_protection_8cpp.html#afd7fa06a22de3e5b9915ea53ce05a288">page10</a>)</td></tr>
 <tr class="separator:a5447efef3fff0adcf33a7b6282346a3c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abb7fe921e8b4529cb14867c42cef3320" id="r_abb7fe921e8b4529cb14867c42cef3320"><td class="memItemLeft" align="right" valign="top">static uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#abb7fe921e8b4529cb14867c42cef3320">validateInjLayout</a> (uint8_t layout, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
+<tr class="memitem:abb7fe921e8b4529cb14867c42cef3320" id="r_abb7fe921e8b4529cb14867c42cef3320"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#abb7fe921e8b4529cb14867c42cef3320">validateInjLayout</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">layout</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
 <tr class="separator:abb7fe921e8b4529cb14867c42cef3320"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2bf8e8aa3a75d8569e1ccb71f86a62ed" id="r_a2bf8e8aa3a75d8569e1ccb71f86a62ed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a2bf8e8aa3a75d8569e1ccb71f86a62ed">validateInjectionSetup</a> (<a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="structconfig6.html">config6</a> &amp;<a class="el" href="engine_protection_8cpp.html#a7d0ca59283f91ea1c2bbc17dca7562ab">page6</a>)</td></tr>
+<tr class="memitem:a2bf8e8aa3a75d8569e1ccb71f86a62ed" id="r_a2bf8e8aa3a75d8569e1ccb71f86a62ed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a2bf8e8aa3a75d8569e1ccb71f86a62ed">validateInjectionSetup</a> (<a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="structconfig6.html">config6</a> &amp;<a class="el" href="engine_protection_8cpp.html#a7d0ca59283f91ea1c2bbc17dca7562ab">page6</a>)</td></tr>
 <tr class="separator:a2bf8e8aa3a75d8569e1ccb71f86a62ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acb08b694a17abde0581cdcbef8826ec3" id="r_acb08b694a17abde0581cdcbef8826ec3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#acb08b694a17abde0581cdcbef8826ec3">configureFuelSchedules</a> (<a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, const <a class="el" href="structconfig4.html">config4</a> &amp;<a class="el" href="engine_protection_8cpp.html#a06a6da4ec6cb1dc4d8441511476129a1">page4</a>, const <a class="el" href="structconfig10.html">config10</a> &amp;<a class="el" href="engine_protection_8cpp.html#afd7fa06a22de3e5b9915ea53ce05a288">page10</a>)</td></tr>
+<tr class="memitem:acb08b694a17abde0581cdcbef8826ec3" id="r_acb08b694a17abde0581cdcbef8826ec3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#acb08b694a17abde0581cdcbef8826ec3">configureFuelSchedules</a> (<a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;<a class="el" href="engine_protection_8cpp.html#a06a6da4ec6cb1dc4d8441511476129a1">page4</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> &amp;<a class="el" href="engine_protection_8cpp.html#afd7fa06a22de3e5b9915ea53ce05a288">page10</a>)</td></tr>
 <tr class="separator:acb08b694a17abde0581cdcbef8826ec3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adc6833c8e09f05c498ea3c70c88e0ec1" id="r_adc6833c8e09f05c498ea3c70c88e0ec1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#adc6833c8e09f05c498ea3c70c88e0ec1">initialiseFuelSchedules</a> (<a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, const <a class="el" href="structconfig4.html">config4</a> &amp;<a class="el" href="engine_protection_8cpp.html#a06a6da4ec6cb1dc4d8441511476129a1">page4</a>, <a class="el" href="structconfig6.html">config6</a> &amp;<a class="el" href="engine_protection_8cpp.html#a7d0ca59283f91ea1c2bbc17dca7562ab">page6</a>, <a class="el" href="structconfig10.html">config10</a> &amp;<a class="el" href="engine_protection_8cpp.html#afd7fa06a22de3e5b9915ea53ce05a288">page10</a>, const <a class="el" href="structpin_numbers__t.html">pinNumbers_t</a> &amp;<a class="el" href="scheduled_i_o__direct__ign_8cpp.html#ae27f1939b8b7a2cf244287c93f9e261a">pins</a>)</td></tr>
+<tr class="memitem:adc6833c8e09f05c498ea3c70c88e0ec1" id="r_adc6833c8e09f05c498ea3c70c88e0ec1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#adc6833c8e09f05c498ea3c70c88e0ec1">initialiseFuelSchedules</a> (<a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;<a class="el" href="engine_protection_8cpp.html#a06a6da4ec6cb1dc4d8441511476129a1">page4</a>, <a class="el" href="structconfig6.html">config6</a> &amp;<a class="el" href="engine_protection_8cpp.html#a7d0ca59283f91ea1c2bbc17dca7562ab">page6</a>, <a class="el" href="structconfig10.html">config10</a> &amp;<a class="el" href="engine_protection_8cpp.html#afd7fa06a22de3e5b9915ea53ce05a288">page10</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structpin_numbers__t.html">pinNumbers_t</a> &amp;<a class="el" href="scheduled_i_o__direct__ign_8cpp.html#ae27f1939b8b7a2cf244287c93f9e261a">pins</a>)</td></tr>
 <tr class="memdesc:adc6833c8e09f05c498ea3c70c88e0ec1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialise this module.  <br /></td></tr>
 <tr class="separator:adc6833c8e09f05c498ea3c70c88e0ec1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3790f435b62c7b07640a70c7531cce39" id="r_a3790f435b62c7b07640a70c7531cce39"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a3790f435b62c7b07640a70c7531cce39">isSwitchableConfig</a> (const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
+<tr class="memitem:a3790f435b62c7b07640a70c7531cce39" id="r_a3790f435b62c7b07640a70c7531cce39"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a3790f435b62c7b07640a70c7531cce39">isSwitchableConfig</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
 <tr class="separator:a3790f435b62c7b07640a70c7531cce39"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2bd706a27568455ae503a439590c6803" id="r_a2bd706a27568455ae503a439590c6803"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a2bd706a27568455ae503a439590c6803">changeToSemiSequentialInjection</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
+<tr class="memitem:a2bd706a27568455ae503a439590c6803" id="r_a2bd706a27568455ae503a439590c6803"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a2bd706a27568455ae503a439590c6803">changeToSemiSequentialInjection</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
 <tr class="separator:a2bd706a27568455ae503a439590c6803"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8e434f6c202a5cb13d8c3183e0dd12f5" id="r_a8e434f6c202a5cb13d8c3183e0dd12f5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a8e434f6c202a5cb13d8c3183e0dd12f5">changeToFullSequentialInjection</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
+<tr class="memitem:a8e434f6c202a5cb13d8c3183e0dd12f5" id="r_a8e434f6c202a5cb13d8c3183e0dd12f5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a8e434f6c202a5cb13d8c3183e0dd12f5">changeToFullSequentialInjection</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
 <tr class="separator:a8e434f6c202a5cb13d8c3183e0dd12f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a12aad1949feb1b30305b0a5e96e6621f" id="r_a12aad1949feb1b30305b0a5e96e6621f"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a12aad1949feb1b30305b0a5e96e6621f">changeFuellingToFullSequential</a> (const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, const <a class="el" href="structconfig4.html">config4</a> &amp;<a class="el" href="engine_protection_8cpp.html#a06a6da4ec6cb1dc4d8441511476129a1">page4</a>, const <a class="el" href="structconfig10.html">config10</a> &amp;<a class="el" href="engine_protection_8cpp.html#afd7fa06a22de3e5b9915ea53ce05a288">page10</a>, <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
+<tr class="memitem:a12aad1949feb1b30305b0a5e96e6621f" id="r_a12aad1949feb1b30305b0a5e96e6621f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a12aad1949feb1b30305b0a5e96e6621f">changeFuellingToFullSequential</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;<a class="el" href="engine_protection_8cpp.html#a06a6da4ec6cb1dc4d8441511476129a1">page4</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> &amp;<a class="el" href="engine_protection_8cpp.html#afd7fa06a22de3e5b9915ea53ce05a288">page10</a>, <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
 <tr class="separator:a12aad1949feb1b30305b0a5e96e6621f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a95aa5a4adaf45bf1ea397aef29c2aa98" id="r_a95aa5a4adaf45bf1ea397aef29c2aa98"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a95aa5a4adaf45bf1ea397aef29c2aa98">changeFuellingToSemiSequential</a> (const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, const <a class="el" href="structconfig4.html">config4</a> &amp;<a class="el" href="engine_protection_8cpp.html#a06a6da4ec6cb1dc4d8441511476129a1">page4</a>, const <a class="el" href="structconfig10.html">config10</a> &amp;<a class="el" href="engine_protection_8cpp.html#afd7fa06a22de3e5b9915ea53ce05a288">page10</a>, <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
+<tr class="memitem:a95aa5a4adaf45bf1ea397aef29c2aa98" id="r_a95aa5a4adaf45bf1ea397aef29c2aa98"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a95aa5a4adaf45bf1ea397aef29c2aa98">changeFuellingToSemiSequential</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;<a class="el" href="engine_protection_8cpp.html#a06a6da4ec6cb1dc4d8441511476129a1">page4</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> &amp;<a class="el" href="engine_protection_8cpp.html#afd7fa06a22de3e5b9915ea53ce05a288">page10</a>, <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
 <tr class="separator:a95aa5a4adaf45bf1ea397aef29c2aa98"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae1e7b9a9c5e1fa5901304fe031bebdb1" id="r_ae1e7b9a9c5e1fa5901304fe031bebdb1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ae1e7b9a9c5e1fa5901304fe031bebdb1">matchFuelSchedulersToSyncState</a> (const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, const <a class="el" href="structconfig4.html">config4</a> &amp;<a class="el" href="engine_protection_8cpp.html#a06a6da4ec6cb1dc4d8441511476129a1">page4</a>, const <a class="el" href="structconfig10.html">config10</a> &amp;<a class="el" href="engine_protection_8cpp.html#afd7fa06a22de3e5b9915ea53ce05a288">page10</a>, <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
+<tr class="memitem:ae1e7b9a9c5e1fa5901304fe031bebdb1" id="r_ae1e7b9a9c5e1fa5901304fe031bebdb1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ae1e7b9a9c5e1fa5901304fe031bebdb1">matchFuelSchedulersToSyncState</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;<a class="el" href="engine_protection_8cpp.html#a06a6da4ec6cb1dc4d8441511476129a1">page4</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> &amp;<a class="el" href="engine_protection_8cpp.html#afd7fa06a22de3e5b9915ea53ce05a288">page10</a>, <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
 <tr class="separator:ae1e7b9a9c5e1fa5901304fe031bebdb1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a72ae245c9c78347bb768cc42e303592f" id="r_a72ae245c9c78347bb768cc42e303592f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a72ae245c9c78347bb768cc42e303592f">BEGIN_LTO_ALWAYS_INLINE</a> (void) <a class="el" href="scheduler__fuel__controller_8h.html#af7e47ced959d01d96ccbfdfc8002f320">applyPwToInjectorChannels</a>(const <a class="el" href="structpulse_widths.html">pulseWidths</a> &amp;pulse_widths</td></tr>
+<tr class="memitem:a72ae245c9c78347bb768cc42e303592f" id="r_a72ae245c9c78347bb768cc42e303592f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a72ae245c9c78347bb768cc42e303592f">BEGIN_LTO_ALWAYS_INLINE</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>) <a class="el" href="scheduler__fuel__controller_8h.html#af7e47ced959d01d96ccbfdfc8002f320">applyPwToInjectorChannels</a>(<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structpulse_widths.html">pulseWidths</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">pulse_widths</a></td></tr>
 <tr class="separator:a72ae245c9c78347bb768cc42e303592f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9d76cdfa2061fca1f5dcb13c56114676" id="r_a9d76cdfa2061fca1f5dcb13c56114676"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a9d76cdfa2061fca1f5dcb13c56114676">assignPrimaryPws</a> (pulse_widths, <a class="el" href="engine_protection_8cpp.html#a7d0ca59283f91ea1c2bbc17dca7562ab">page6</a>, <a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
+<tr class="memitem:a9d76cdfa2061fca1f5dcb13c56114676" id="r_a9d76cdfa2061fca1f5dcb13c56114676"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a9d76cdfa2061fca1f5dcb13c56114676">assignPrimaryPws</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">pulse_widths</a>, <a class="el" href="engine_protection_8cpp.html#a7d0ca59283f91ea1c2bbc17dca7562ab">page6</a>, <a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
 <tr class="separator:a9d76cdfa2061fca1f5dcb13c56114676"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac3cdbb34929099706487572755032ae6" id="r_ac3cdbb34929099706487572755032ae6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ac3cdbb34929099706487572755032ae6">assignSecondaryPws</a> (pulse_widths, <a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
+<tr class="memitem:ac3cdbb34929099706487572755032ae6" id="r_ac3cdbb34929099706487572755032ae6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ac3cdbb34929099706487572755032ae6">assignSecondaryPws</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">pulse_widths</a>, <a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
 <tr class="separator:ac3cdbb34929099706487572755032ae6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:a95ce3387fef38bbccf626eacb08079aa" id="r_a95ce3387fef38bbccf626eacb08079aa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_fuel_schedule.html">FuelSchedule</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a95ce3387fef38bbccf626eacb08079aa">fuelSchedule1</a> (<a class="el" href="board__avr2560_8h.html#a171fdad01dd2dd62e3bf51b0017c1af7">FUEL1_COUNTER</a>, <a class="el" href="board__avr2560_8h.html#a6f066efb8378eec8c2bef59309d4d1f6">FUEL1_COMPARE</a>)</td></tr>
 <tr class="separator:a95ce3387fef38bbccf626eacb08079aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa1d74e096b7064e3998aeb149242390c" id="r_aa1d74e096b7064e3998aeb149242390c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="table2d_8h.html#a365847870b1bc69b1000188c03262fe0">table2D_u8_u16_4</a> injectorAngleTable &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#aa1d74e096b7064e3998aeb149242390c">configPage2</a></td></tr>
+<tr class="memitem:aa1d74e096b7064e3998aeb149242390c" id="r_aa1d74e096b7064e3998aeb149242390c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="table2d_8h.html#a365847870b1bc69b1000188c03262fe0">table2D_u8_u16_4</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">injectorAngleTable</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#aa1d74e096b7064e3998aeb149242390c">configPage2</a></td></tr>
 <tr class="separator:aa1d74e096b7064e3998aeb149242390c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a428f336e2618f8293663468b80230dcc" id="r_a428f336e2618f8293663468b80230dcc"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a></td></tr>
+<tr class="memitem:a428f336e2618f8293663468b80230dcc" id="r_a428f336e2618f8293663468b80230dcc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a></td></tr>
 <tr class="separator:a428f336e2618f8293663468b80230dcc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afb758a9ad5b09bd45b0d153e6ccdc974" id="r_afb758a9ad5b09bd45b0d153e6ccdc974"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structconfig2.html">config2</a> const <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#afb758a9ad5b09bd45b0d153e6ccdc974">page4</a></td></tr>
+<tr class="memitem:afb758a9ad5b09bd45b0d153e6ccdc974" id="r_afb758a9ad5b09bd45b0d153e6ccdc974"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#afb758a9ad5b09bd45b0d153e6ccdc974">page4</a></td></tr>
 <tr class="separator:afb758a9ad5b09bd45b0d153e6ccdc974"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae030f77cca7c1e0a2122d69ae17d73d8" id="r_ae030f77cca7c1e0a2122d69ae17d73d8"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structconfig2.html">config2</a> const <a class="el" href="structconfig4.html">config4</a> const <a class="el" href="structconfig6.html">config6</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ae030f77cca7c1e0a2122d69ae17d73d8">page6</a></td></tr>
+<tr class="memitem:ae030f77cca7c1e0a2122d69ae17d73d8" id="r_ae030f77cca7c1e0a2122d69ae17d73d8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig6.html">config6</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ae030f77cca7c1e0a2122d69ae17d73d8">page6</a></td></tr>
 <tr class="separator:ae030f77cca7c1e0a2122d69ae17d73d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae09096f73f6d9a58b9e264e6ff178f1a" id="r_ae09096f73f6d9a58b9e264e6ff178f1a"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structconfig2.html">config2</a> const <a class="el" href="structconfig4.html">config4</a> const <a class="el" href="structconfig6.html">config6</a> const <a class="el" href="structconfig10.html">config10</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ae09096f73f6d9a58b9e264e6ff178f1a">page10</a></td></tr>
+<tr class="memitem:ae09096f73f6d9a58b9e264e6ff178f1a" id="r_ae09096f73f6d9a58b9e264e6ff178f1a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig6.html">config6</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#ae09096f73f6d9a58b9e264e6ff178f1a">page10</a></td></tr>
 <tr class="separator:ae09096f73f6d9a58b9e264e6ff178f1a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a106d27640980c78e8757d0952db96e9f" id="r_a106d27640980c78e8757d0952db96e9f"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structconfig2.html">config2</a> const <a class="el" href="structconfig4.html">config4</a> const <a class="el" href="structconfig6.html">config6</a> const <a class="el" href="structconfig10.html">config10</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a></td></tr>
+<tr class="memitem:a106d27640980c78e8757d0952db96e9f" id="r_a106d27640980c78e8757d0952db96e9f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig6.html">config6</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a></td></tr>
 <tr class="separator:a106d27640980c78e8757d0952db96e9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Macro Definition Documentation</h2>
@@ -231,11 +231,11 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define ASSIGN_PRIMARY_ANGLE</td>
+          <td class="memname">#<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">define</a> ASSIGN_PRIMARY_ANGLE</td>
           <td>(</td>
           <td class="paramtype">&#160;</td>
           <td class="paramname">index</td><td>)</td>
-          <td>&#160;&#160;&#160;    fuelSchedule ## index .channelDegrees = <a class="el" href="scheduler__fuel__controller_8cpp.html#a50f24bd46860bb5988eaef5fde1cc40e">calcScheduleAngle</a>(<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, index);</td>
+          <td>&#160;&#160;&#160;    <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">fuelSchedule</a> ## index .channelDegrees = <a class="el" href="scheduler__fuel__controller_8cpp.html#a50f24bd46860bb5988eaef5fde1cc40e">calcScheduleAngle</a>(<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, index);</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -249,11 +249,11 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define ASSIGN_PRIMARY_PW</td>
+          <td class="memname">#<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">define</a> ASSIGN_PRIMARY_PW</td>
           <td>(</td>
           <td class="paramtype">&#160;</td>
           <td class="paramname">index</td><td>)</td>
-          <td>&#160;&#160;&#160;fuelSchedule ## index .pw = <a class="el" href="scheduler__fuel__controller_8cpp.html#a9fbf0fe419340ddb82e8a7100b035ebf">applyFuelTrim</a>(<a class="el" href="globals_8cpp.html#a40df286db8af040608e1002f7ab11360">trimTables</a>[index-1U], pulse_widths.primary, <a class="el" href="engine_protection_8cpp.html#a7d0ca59283f91ea1c2bbc17dca7562ab">page6</a>, <a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>);</td>
+          <td>&#160;&#160;&#160;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">fuelSchedule</a> ## index .pw = <a class="el" href="scheduler__fuel__controller_8cpp.html#a9fbf0fe419340ddb82e8a7100b035ebf">applyFuelTrim</a>(<a class="el" href="globals_8cpp.html#a40df286db8af040608e1002f7ab11360">trimTables</a>[index-1<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">U</a>], pulse_widths.primary, <a class="el" href="engine_protection_8cpp.html#a7d0ca59283f91ea1c2bbc17dca7562ab">page6</a>, <a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>);</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -267,7 +267,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define ASSIGN_SECONDARY_PW</td>
+          <td class="memname">#<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">define</a> ASSIGN_SECONDARY_PW</td>
           <td>(</td>
           <td class="paramtype">&#160;</td>
           <td class="paramname">index</td><td>)</td>
@@ -277,8 +277,9 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 <b>Value:</b><div class="fragment"><div class="line">    <span class="keywordflow">if</span> (<a class="code hl_variable" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>.injOutputs.isSecondaryInjector(index)) \</div>
 <div class="line">    { \</div>
-<div class="line">      fuelSchedule ## index .pw = pulse_widths.secondary; \</div>
+<div class="line">      <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">fuelSchedule</a> ## index .pw = <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">pulse_widths</a>.secondary; \</div>
 <div class="line">    }</div>
+<div class="ttc" id="agroup__group-serial-comms-impl_html_gaceea4a4b8c6f90cdc396b043773b709f"><div class="ttname"><a href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">readSerialIntegralTimeout</a></div><div class="ttdeci">static TIntegral readSerialIntegralTimeout(void)</div><div class="ttdoc">Reads an integral type, timing out if necessary.</div><div class="ttdef"><b>Definition</b> comms.cpp:161</div></div>
 <div class="ttc" id="ascheduler__fuel__controller_8cpp_html_a106d27640980c78e8757d0952db96e9f"><div class="ttname"><a href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a></div><div class="ttdeci">const config2 const config4 const config6 const config10 statuses &amp; current</div><div class="ttdef"><b>Definition</b> scheduler_fuel_controller.cpp:913</div></div>
 </div><!-- fragment -->
 </div>
@@ -290,11 +291,11 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define ASSIGN_ZERO_PW</td>
+          <td class="memname">#<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">define</a> ASSIGN_ZERO_PW</td>
           <td>(</td>
           <td class="paramtype">&#160;</td>
           <td class="paramname">index</td><td>)</td>
-          <td>&#160;&#160;&#160;fuelSchedule ## index .pw = 0U;</td>
+          <td>&#160;&#160;&#160;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">fuelSchedule</a> ## index .pw = 0U;</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -308,11 +309,11 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define SET_CALLBACKS</td>
+          <td class="memname">#<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">define</a> SET_CALLBACKS</td>
           <td>(</td>
           <td class="paramtype">&#160;</td>
           <td class="paramname">index</td><td>)</td>
-          <td>&#160;&#160;&#160;<a class="el" href="scheduler_8cpp.html#accbfbe59d875d20cb1052c02e34d04e9">setCallbacks</a>(fuelSchedule ## index, <a class="el" href="scheduled_i_o__inj_8cpp.html#a1b5c69f5c97d068e03072b84142fe3c0">openInjector</a> ## index, <a class="el" href="scheduled_i_o__inj_8cpp.html#a476c93cc37c6b5420f3882520e85defc">closeInjector</a> ## index);\</td>
+          <td>&#160;&#160;&#160;<a class="el" href="scheduler_8cpp.html#accbfbe59d875d20cb1052c02e34d04e9">setCallbacks</a>(<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">fuelSchedule</a> ## index, <a class="el" href="scheduled_i_o__inj_8cpp.html#a1b5c69f5c97d068e03072b84142fe3c0">openInjector</a> ## index, <a class="el" href="scheduled_i_o__inj_8cpp.html#a476c93cc37c6b5420f3882520e85defc">closeInjector</a> ## index);\</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -326,11 +327,11 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">#define SET_FUEL_CHANNEL</td>
+          <td class="memname">#<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">define</a> SET_FUEL_CHANNEL</td>
           <td>(</td>
           <td class="paramtype">&#160;</td>
-          <td class="paramname">channel</td><td>)</td>
-          <td>&#160;&#160;&#160;  <a class="el" href="scheduler__fuel__controller_8cpp.html#a9bf054cfb7f682c76a961b18ea97baa1">setFuelChannelSchedule</a>(fuelSchedule ##channel, UINT8_C(channel), <a class="el" href="scheduler__ignition__controller_8cpp.html#a8fb38dd18b97292439f0f82f937122c5">crankAngle</a>, injChannelMask, injAngle, &amp;angleCalcCache);</td>
+          <td class="paramname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">channel</a></td><td>)</td>
+          <td>&#160;&#160;&#160;  <a class="el" href="scheduler__fuel__controller_8cpp.html#a9bf054cfb7f682c76a961b18ea97baa1">setFuelChannelSchedule</a>(<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">fuelSchedule</a> ##<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">channel</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">UINT8_C</a>(<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">channel</a>), <a class="el" href="scheduler__ignition__controller_8cpp.html#a8fb38dd18b97292439f0f82f937122c5">crankAngle</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">injChannelMask</a>, injAngle, &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">angleCalcCache</a>);</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -345,21 +346,21 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t _calculateOpenAngle </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> _calculateOpenAngle </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="struct_fuel_schedule.html">FuelSchedule</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="struct_fuel_schedule.html">FuelSchedule</a> &amp;&#160;</td>
           <td class="paramname"><em>schedule</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>pwDegrees</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>injAngle</em>&#160;</td>
         </tr>
         <tr>
@@ -393,27 +394,27 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static uint16_t applyFuelTrim </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> applyFuelTrim </td>
           <td>(</td>
-          <td class="paramtype">const table3d6RpmLoad &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">table3d6RpmLoad</a> &amp;&#160;</td>
           <td class="paramname"><em>trimTable</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>pw</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig6.html">config6</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig6.html">config6</a> &amp;&#160;</td>
           <td class="paramname"><em>page6</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>&#160;</td>
         </tr>
         <tr>
@@ -441,21 +442,21 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void assignPrimaryPws </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> assignPrimaryPws </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structpulse_widths.html">pulseWidths</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structpulse_widths.html">pulseWidths</a> &amp;&#160;</td>
           <td class="paramname"><em>pulse_widths</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig6.html">config6</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig6.html">config6</a> &amp;&#160;</td>
           <td class="paramname"><em>page6</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>&#160;</td>
         </tr>
         <tr>
@@ -482,7 +483,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname">assignPrimaryPws </td>
           <td>(</td>
-          <td class="paramtype">pulse_widths&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">pulse_widths</a>&#160;</td>
           <td class="paramname">, </td>
         </tr>
         <tr>
@@ -517,15 +518,15 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void assignSecondaryPws </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> assignSecondaryPws </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structpulse_widths.html">pulseWidths</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structpulse_widths.html">pulseWidths</a> &amp;&#160;</td>
           <td class="paramname"><em>pulse_widths</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>&#160;</td>
         </tr>
         <tr>
@@ -552,7 +553,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname">assignSecondaryPws </td>
           <td>(</td>
-          <td class="paramtype">pulse_widths&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">pulse_widths</a>&#160;</td>
           <td class="paramname">, </td>
         </tr>
         <tr>
@@ -580,7 +581,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname">BEGIN_LTO_ALWAYS_INLINE </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td> const &amp;</td>
         </tr>
@@ -598,7 +599,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname">BEGIN_LTO_ALWAYS_INLINE </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td> const &amp;</td>
         </tr>
@@ -614,15 +615,15 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void beginInjectorPriming </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> beginInjectorPriming </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td>
           <td class="paramname"><em>page4</em>&#160;</td>
         </tr>
         <tr>
@@ -645,15 +646,15 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t calcAngularCylinderSeparation </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> calcAngularCylinderSeparation </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>&#160;</td>
         </tr>
         <tr>
@@ -675,19 +676,19 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="structnum__injector__t.html">num_injector_t</a> calcNumInjectors </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig10.html">config10</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> &amp;&#160;</td>
           <td class="paramname"><em>page10</em>&#160;</td>
         </tr>
         <tr>
@@ -707,15 +708,15 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint8_t calcNumPrimaryInjectors </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> calcNumPrimaryInjectors </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>&#160;</td>
         </tr>
         <tr>
@@ -735,21 +736,21 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> uint8_t calcNumSecondaryInjectors </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> calcNumSecondaryInjectors </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>primary</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig10.html">config10</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> &amp;&#160;</td>
           <td class="paramname"><em>page10</em>&#160;</td>
         </tr>
         <tr>
@@ -769,21 +770,21 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t calcScheduleAngle </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> calcScheduleAngle </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>channel</em>&#160;</td>
         </tr>
         <tr>
@@ -807,21 +808,21 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint32_t calculateInjectorTimeout </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a> calculateInjectorTimeout </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="struct_fuel_schedule.html">FuelSchedule</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="struct_fuel_schedule.html">FuelSchedule</a> &amp;&#160;</td>
           <td class="paramname"><em>schedule</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a>&#160;</td>
           <td class="paramname"><em>crankAngle</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>openAngle</em>&#160;</td>
         </tr>
         <tr>
@@ -852,15 +853,15 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> uint16_t calculateMaxInjAngle </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> calculateMaxInjAngle </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>&#160;</td>
         </tr>
         <tr>
@@ -880,15 +881,15 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> uint8_t calulateNumSquirts </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> calulateNumSquirts </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>&#160;</td>
         </tr>
         <tr>
@@ -911,21 +912,21 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void changeFuellingToFullSequential </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> changeFuellingToFullSequential </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td>
           <td class="paramname"><em>page4</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig10.html">config10</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> &amp;&#160;</td>
           <td class="paramname"><em>page10</em>, </td>
         </tr>
         <tr>
@@ -959,21 +960,21 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void changeFuellingToSemiSequential </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> changeFuellingToSemiSequential </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td>
           <td class="paramname"><em>page4</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig10.html">config10</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> &amp;&#160;</td>
           <td class="paramname"><em>page10</em>, </td>
         </tr>
         <tr>
@@ -1004,15 +1005,15 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool changeToFullSequentialInjection </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> changeToFullSequentialInjection </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>&#160;</td>
         </tr>
         <tr>
@@ -1032,15 +1033,15 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool changeToSemiSequentialInjection </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> changeToSemiSequentialInjection </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>&#160;</td>
         </tr>
         <tr>
@@ -1060,9 +1061,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void closeAllInjectors </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> closeAllInjectors </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1080,7 +1081,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void configureFuelSchedules </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> configureFuelSchedules </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
@@ -1088,19 +1089,19 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td>
           <td class="paramname"><em>page4</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig10.html">config10</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> &amp;&#160;</td>
           <td class="paramname"><em>page10</em>&#160;</td>
         </tr>
         <tr>
@@ -1120,21 +1121,21 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t getEvenFireAngle </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> getEvenFireAngle </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>channel</em>&#160;</td>
         </tr>
         <tr>
@@ -1154,15 +1155,15 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t getOddfireAngle </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> getOddfireAngle </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>channel</em>&#160;</td>
         </tr>
         <tr>
@@ -1182,7 +1183,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void initialiseFuelSchedules </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> initialiseFuelSchedules </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
@@ -1196,7 +1197,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td>
           <td class="paramname"><em>page4</em>, </td>
         </tr>
         <tr>
@@ -1214,7 +1215,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structpin_numbers__t.html">pinNumbers_t</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structpin_numbers__t.html">pinNumbers_t</a> &amp;&#160;</td>
           <td class="paramname"><em>pins</em>&#160;</td>
         </tr>
         <tr>
@@ -1236,9 +1237,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t injectorLimits </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> injectorLimits </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>angle</em></td><td>)</td>
           <td></td>
         </tr>
@@ -1256,9 +1257,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool isAnyFuelScheduleRunning </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> isAnyFuelScheduleRunning </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1277,9 +1278,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static bool isSwitchableConfig </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> isSwitchableConfig </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em></td><td>)</td>
           <td></td>
         </tr>
@@ -1300,9 +1301,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t lookupInjectorAngle </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> lookupInjectorAngle </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em></td><td>)</td>
           <td></td>
         </tr>
@@ -1318,21 +1319,21 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> void matchFuelSchedulersToSyncState </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> matchFuelSchedulersToSyncState </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td>
           <td class="paramname"><em>page4</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig10.html">config10</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> &amp;&#160;</td>
           <td class="paramname"><em>page10</em>, </td>
         </tr>
         <tr>
@@ -1361,9 +1362,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void resetFuelSchedules </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> resetFuelSchedules </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1387,7 +1388,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> void setFuelChannelSchedule </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> setFuelChannelSchedule </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="struct_fuel_schedule.html">FuelSchedule</a> &amp;&#160;</td>
           <td class="paramname"><em>schedule</em>, </td>
@@ -1395,13 +1396,13 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>channel</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>crankAngle</em>, </td>
         </tr>
         <tr>
@@ -1413,7 +1414,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>injAngle</em>, </td>
         </tr>
         <tr>
@@ -1444,9 +1445,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t setFuelChannelSchedules </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> setFuelChannelSchedules </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>crankAngle</em>, </td>
         </tr>
         <tr>
@@ -1458,7 +1459,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>injAngle</em>&#160;</td>
         </tr>
         <tr>
@@ -1481,15 +1482,15 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void setInjectorAngles </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> setInjectorAngles </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>&#160;</td>
         </tr>
         <tr>
@@ -1517,21 +1518,21 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void setupCallbacks </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> setupCallbacks </td>
           <td>(</td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>injLayout</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>nCylinders</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>inj4cylPairing</em>&#160;</td>
         </tr>
         <tr>
@@ -1559,9 +1560,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void setupPairedCallbacks </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> setupPairedCallbacks </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1585,15 +1586,15 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void setupSemiSequentialCallbacks </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> setupSemiSequentialCallbacks </td>
           <td>(</td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>nCylinders</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>inj4cylPairing</em>&#160;</td>
         </tr>
         <tr>
@@ -1621,9 +1622,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void setupSequentialCallbacks </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> setupSequentialCallbacks </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1644,9 +1645,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void startFuelSchedulers </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> startFuelSchedulers </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1664,9 +1665,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void stopFuelSchedulers </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> stopFuelSchedulers </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1684,9 +1685,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t updatePwAngleCache </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> updatePwAngleCache </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>pw</em>, </td>
         </tr>
         <tr>
@@ -1712,9 +1713,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool useEvenFire </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> useEvenFire </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em></td><td>)</td>
           <td></td>
         </tr>
@@ -1730,7 +1731,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> void validateInjectionSetup </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> validateInjectionSetup </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
@@ -1761,15 +1762,15 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static uint8_t validateInjLayout </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> validateInjLayout </td>
           <td>(</td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>layout</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>&#160;</td>
         </tr>
         <tr>
@@ -1799,7 +1800,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname">zeroAllChannels </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1821,7 +1822,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ae82e89f1042b035446110d96543bceb8">TESTABLE_CONSTEXPR</a> <a class="el" href="table2d_8h.html#a4ffd4b9550cfd84b9971fd7fe113df52">table2D_u8_u8_4</a> PrimingPulseTable&amp; configPage2</td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ae82e89f1042b035446110d96543bceb8">TESTABLE_CONSTEXPR</a> <a class="el" href="table2d_8h.html#a4ffd4b9550cfd84b9971fd7fe113df52">table2D_u8_u8_4</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">PrimingPulseTable</a>&amp; configPage2</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1835,7 +1836,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="structconfig2.html">config2</a> const <a class="el" href="structconfig4.html">config4</a> const <a class="el" href="structconfig6.html">config6</a> const <a class="el" href="structconfig10.html">config10</a> <a class="el" href="structstatuses.html">statuses</a>&amp; current</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig6.html">config6</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a> <a class="el" href="structstatuses.html">statuses</a>&amp; current</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1883,7 +1884,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="structconfig2.html">config2</a> const <a class="el" href="structconfig4.html">config4</a> const <a class="el" href="structconfig6.html">config6</a> const <a class="el" href="structconfig10.html">config10</a>&amp; page10</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig6.html">config6</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig10.html">config10</a>&amp; page10</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1897,7 +1898,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="structconfig2.html">config2</a>&amp; page2</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a>&amp; page2</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1911,7 +1912,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="structconfig2.html">config2</a> const <a class="el" href="structconfig4.html">config4</a>&amp; page4</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a>&amp; page4</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1925,7 +1926,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="structconfig2.html">config2</a> const <a class="el" href="structconfig4.html">config4</a> const <a class="el" href="structconfig6.html">config6</a>&amp; page6</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig6.html">config6</a>&amp; page6</td>
         </tr>
       </table>
 </div><div class="memdoc">

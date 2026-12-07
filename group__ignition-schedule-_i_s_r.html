@@ -78,13 +78,13 @@ $(function() {
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:gae5cd4e45fded7f45f3c6ab36f795d353" id="r_gae5cd4e45fded7f45f3c6ab36f795d353"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__ignition-schedule-_i_s_r.html#gae5cd4e45fded7f45f3c6ab36f795d353">onEndIgnitionEvent</a> (const <a class="el" href="struct_ignition_schedule.html">IgnitionSchedule</a> *pSchedule)</td></tr>
+<tr class="memitem:gae5cd4e45fded7f45f3c6ab36f795d353" id="r_gae5cd4e45fded7f45f3c6ab36f795d353"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__ignition-schedule-_i_s_r.html#gae5cd4e45fded7f45f3c6ab36f795d353">onEndIgnitionEvent</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="struct_ignition_schedule.html">IgnitionSchedule</a> *<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">pSchedule</a>)</td></tr>
 <tr class="memdesc:gae5cd4e45fded7f45f3c6ab36f795d353"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when an ignition event ends. I.e. a spark fires.  <br /></td></tr>
 <tr class="separator:gae5cd4e45fded7f45f3c6ab36f795d353"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga44d7e112757d82e1067d86a1408e909f" id="r_ga44d7e112757d82e1067d86a1408e909f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__ignition-schedule-_i_s_r.html#ga44d7e112757d82e1067d86a1408e909f">BEGIN_LTO_ALWAYS_INLINE</a> (void) static ignitionPendingToRunning(<a class="el" href="struct_schedule.html">Schedule</a> *pSchedule)</td></tr>
+<tr class="memitem:ga44d7e112757d82e1067d86a1408e909f" id="r_ga44d7e112757d82e1067d86a1408e909f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__ignition-schedule-_i_s_r.html#ga44d7e112757d82e1067d86a1408e909f">BEGIN_LTO_ALWAYS_INLINE</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>) <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">ignitionPendingToRunning</a>(<a class="el" href="struct_schedule.html">Schedule</a> *<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">pSchedule</a>)</td></tr>
 <tr class="memdesc:ga44d7e112757d82e1067d86a1408e909f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the supplied schedule transitions from a PENDING state to RUNNING.  <br /></td></tr>
 <tr class="separator:ga44d7e112757d82e1067d86a1408e909f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gaef76bd02ea0394a31b34fe3eeccddeaa" id="r_gaef76bd02ea0394a31b34fe3eeccddeaa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__ignition-schedule-_i_s_r.html#gaef76bd02ea0394a31b34fe3eeccddeaa">moveToNextState</a> (<a class="el" href="struct_ignition_schedule.html">IgnitionSchedule</a> &amp;schedule) <a class="el" href="group__table__3d.html#ga76e040baf116c44c661710c111962f1a">noexcept</a></td></tr>
+<tr class="memitem:gaef76bd02ea0394a31b34fe3eeccddeaa" id="r_gaef76bd02ea0394a31b34fe3eeccddeaa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__ignition-schedule-_i_s_r.html#gaef76bd02ea0394a31b34fe3eeccddeaa">moveToNextState</a> (<a class="el" href="struct_ignition_schedule.html">IgnitionSchedule</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">schedule</a>) <a class="el" href="group__table__3d.html#ga76e040baf116c44c661710c111962f1a">noexcept</a></td></tr>
 <tr class="memdesc:gaef76bd02ea0394a31b34fe3eeccddeaa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shared ignition schedule timer ISR <em>implementation</em>. Should be called by the actual ignition timer ISRs (as timed interrupts) when either the start time or the duration time are reached. See <a class="el" href="group__schedule-state-machine.html">Schedule finite state machine</a>.  <br /></td></tr>
 <tr class="separator:gaef76bd02ea0394a31b34fe3eeccddeaa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -99,7 +99,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">BEGIN_LTO_ALWAYS_INLINE </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -122,7 +122,7 @@ Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void moveToNextState </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> moveToNextState </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="struct_ignition_schedule.html">IgnitionSchedule</a> &amp;&#160;</td>
           <td class="paramname"><em>schedule</em></td><td>)</td>
@@ -156,9 +156,9 @@ Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void onEndIgnitionEvent </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> onEndIgnitionEvent </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="struct_ignition_schedule.html">IgnitionSchedule</a> *&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="struct_ignition_schedule.html">IgnitionSchedule</a> *&#160;</td>
           <td class="paramname"><em>pSchedule</em></td><td>)</td>
           <td></td>
         </tr>

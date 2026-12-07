@@ -12,7 +12,7 @@ var searchData=
   ['detach_9',['detach',['../structinterrupt__t.html#a129ea06ffed959f2c03ae7cb8bcd333e',1,'interrupt_t']]],
   ['detachloggerinterrupt_10',['detachLoggerInterrupt',['../logger_8cpp.html#a5074687d4f08a1aae9a1d20298bc5f18',1,'logger.cpp']]],
   ['digitalpintointerrupt_11',['digitalPinToInterrupt',['../board__stm32__official_8h.html#a62d713858586a5aac399231239532cf3',1,'board_stm32_official.h']]],
-  ['disableidle_12',['disableidle',['../idle_8h.html#a3e762585d25c60a9672cacfff3b2d572',1,'disableIdle(void):&#160;idle.cpp'],['../idle_8cpp.html#a3e762585d25c60a9672cacfff3b2d572',1,'disableIdle(void):&#160;idle.cpp']]],
+  ['disableidle_12',['disableidle',['../idle_8cpp.html#a3e762585d25c60a9672cacfff3b2d572',1,'disableIdle(void):&#160;idle.cpp'],['../idle_8h.html#a3e762585d25c60a9672cacfff3b2d572',1,'disableIdle(void):&#160;idle.cpp']]],
   ['dischargepulsedcoils_13',['dischargePulsedCoils',['../ts_command_controller_8cpp.html#a67fe37c0fb808d698a44cc1248d5c39e',1,'tsCommandController.cpp']]],
   ['div100_14',['div100',['../maths_8h.html#af04d6ab82ec9f03c6991bb264601813e',1,'div100(uint16_t n):&#160;maths.h'],['../maths_8h.html#a47f4de8204f37c9b3a684215e7ff8da9',1,'div100(int16_t n):&#160;maths.h'],['../maths_8h.html#a79bc81078c3833d37ac5ef4bf3e3f9e4',1,'div100(uint32_t n):&#160;maths.h'],['../maths_8h.html#a4b7ecb520225701a711526fb1422638a',1,'div100(int32_t n):&#160;maths.h']]],
   ['div360_15',['div360',['../maths_8h.html#a722ecd5834c45b061782ddb3a3036aee',1,'maths.h']]],
@@ -21,5 +21,6 @@ var searchData=
   ['dividetablevalue_18',['dividetablevalue',['../updates_8cpp.html#a4f88f0073382993179a8800185542d19',1,'divideTableValue(uint8_t pageNum, uint8_t divisor):&#160;updates.cpp'],['../updates_8h.html#a4f88f0073382993179a8800185542d19',1,'divideTableValue(uint8_t pageNum, uint8_t divisor):&#160;updates.cpp']]],
   ['dostep_19',['doStep',['../idle_8cpp.html#a9371a9c2f0bfff7304df0ad01008a338',1,'idle.cpp']]],
   ['dosystemreset_20',['doSystemReset',['../board__definition_8h.html#af08fa12aed30d95abbcf80e9c7ccb93c',1,'board_definition.h']]],
-  ['doupdates_21',['doupdates',['../updates_8cpp.html#a719c025633fab0a1e49d6ec192c1c6bb',1,'doUpdates(void):&#160;updates.cpp'],['../updates_8h.html#a719c025633fab0a1e49d6ec192c1c6bb',1,'doUpdates(void):&#160;updates.cpp']]]
+  ['doupdates_21',['doupdates',['../updates_8cpp.html#a719c025633fab0a1e49d6ec192c1c6bb',1,'doUpdates(void):&#160;updates.cpp'],['../updates_8h.html#a719c025633fab0a1e49d6ec192c1c6bb',1,'doUpdates(void):&#160;updates.cpp']]],
+  ['drain_22',['drain',['../read__utils_8cpp.html#a0a3d83b41b8fcaf93ad1c2e6f266a2c0',1,'drain(Stream &amp;serial, uint16_t count):&#160;read_utils.cpp'],['../read__utils_8h.html#a0a3d83b41b8fcaf93ad1c2e6f266a2c0',1,'drain(Stream &amp;serial, uint16_t count):&#160;read_utils.cpp']]]
 ];

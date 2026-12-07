@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Speeduino: speeduino/board_eeprom_adapter.hpp Source File</title>
+<title>Speeduino: speeduino/src/hal/boards/board_eeprom_adapter.hpp Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -75,7 +75,7 @@ $(document).ready(function() { init_codefold(0); });
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_9dd927a2de2c3597e2b3a7dd174a4cd6.html">speeduino</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_9dd927a2de2c3597e2b3a7dd174a4cd6.html">speeduino</a></li><li class="navelem"><a class="el" href="dir_e4a66514fb29f537cc6ec306b5dcc979.html">src</a></li><li class="navelem"><a class="el" href="dir_7f9d7edbe13e588fa8d367d5e279b7c6.html">hal</a></li><li class="navelem"><a class="el" href="dir_17054fea4ccfcf9990b5f6b18f76357b.html">boards</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -90,28 +90,28 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="namespace_e_e_p_r_o_m_api.html">   15</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_e_e_p_r_o_m_api.html">EEPROMApi</a> {</div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
 <div class="foldopen" id="foldopen00017" data-start="{" data-end="}">
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="namespace_e_e_p_r_o_m_api.html#a857b4d2cdfc96a80551050f2b0d3af1f">   17</a></span>  <span class="keyword">static</span> <span class="keyword">inline</span> <span class="keywordtype">byte</span> <a class="code hl_function" href="namespace_e_e_p_r_o_m_api.html#a857b4d2cdfc96a80551050f2b0d3af1f">read</a>(uint16_t address)</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="namespace_e_e_p_r_o_m_api.html#a857b4d2cdfc96a80551050f2b0d3af1f">   17</a></span>  <span class="keyword">static</span> <span class="keyword">inline</span> <span class="keywordtype">byte</span> <a class="code hl_function" href="namespace_e_e_p_r_o_m_api.html#a857b4d2cdfc96a80551050f2b0d3af1f">read</a>(<a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> address)</div>
 <div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>  {</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keywordflow">return</span> EEPROM.read(address);</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">EEPROM</a>.read(address);</div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>  }</div>
 </div>
 <div class="foldopen" id="foldopen00021" data-start="{" data-end="}">
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="namespace_e_e_p_r_o_m_api.html#a283b5e6be3bdee55d445684e7dd0b20f">   21</a></span>  <span class="keyword">static</span> <span class="keyword">inline</span> <span class="keywordtype">void</span> <a class="code hl_function" href="namespace_e_e_p_r_o_m_api.html#a283b5e6be3bdee55d445684e7dd0b20f">write</a>(uint16_t address, <span class="keywordtype">byte</span> val)</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="namespace_e_e_p_r_o_m_api.html#a283b5e6be3bdee55d445684e7dd0b20f">   21</a></span>  <span class="keyword">static</span> <span class="keyword">inline</span> <span class="keywordtype">void</span> <a class="code hl_function" href="namespace_e_e_p_r_o_m_api.html#a283b5e6be3bdee55d445684e7dd0b20f">write</a>(<a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> address, <span class="keywordtype">byte</span> <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">val</a>)</div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  {</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    (void)EEPROM.write(address, val);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    (<a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)<a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">EEPROM</a>.write(address, <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">val</a>);</div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>  }</div>
 </div>
 <div class="foldopen" id="foldopen00025" data-start="{" data-end="}">
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="namespace_e_e_p_r_o_m_api.html#aa71278118565dc60e2edcdfbe87338b2">   25</a></span>  <span class="keyword">static</span> <span class="keyword">inline</span> uint16_t <a class="code hl_function" href="namespace_e_e_p_r_o_m_api.html#aa71278118565dc60e2edcdfbe87338b2">length</a>(<span class="keywordtype">void</span>)</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="namespace_e_e_p_r_o_m_api.html#aa71278118565dc60e2edcdfbe87338b2">   25</a></span>  <span class="keyword">static</span> <span class="keyword">inline</span> <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="code hl_function" href="namespace_e_e_p_r_o_m_api.html#aa71278118565dc60e2edcdfbe87338b2">length</a>(<span class="keywordtype">void</span>)</div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  {</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keywordflow">return</span> EEPROM.length();</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">EEPROM</a>.length();</div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>  }</div>
 </div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>}</div>
 </div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
 <div class="foldopen" id="foldopen00032" data-start="{" data-end="}">
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="board__eeprom__adapter_8hpp.html#a705cd3c11c7deae76ce10f1941dd47cc">   32</a></span><a class="code hl_struct" href="structstorage__api__t.html">storage_api_t</a> <a class="code hl_function" href="board__eeprom__adapter_8hpp.html#a705cd3c11c7deae76ce10f1941dd47cc">getEEPROMStorageApi</a>(uint16_t (*getMaxWriteBlockSize)(<span class="keyword">const</span> <a class="code hl_struct" href="structstatuses.html">statuses</a> &amp;))</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="board__eeprom__adapter_8hpp.html#a705cd3c11c7deae76ce10f1941dd47cc">   32</a></span><a class="code hl_struct" href="structstorage__api__t.html">storage_api_t</a> <a class="code hl_function" href="board__eeprom__adapter_8hpp.html#a705cd3c11c7deae76ce10f1941dd47cc">getEEPROMStorageApi</a>(<a class="code hl_function" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> (*getMaxWriteBlockSize)(<span class="keyword">const</span> <a class="code hl_struct" href="structstatuses.html">statuses</a> &amp;))</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>{</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  <span class="keywordflow">return</span> {</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    .<a class="code hl_variable" href="structstorage__api__t.html#abbe11b12a75341e608d3c95ffec0acca">read</a> = <a class="code hl_function" href="namespace_e_e_p_r_o_m_api.html#a857b4d2cdfc96a80551050f2b0d3af1f">EEPROMApi::read</a>,</div>
@@ -122,6 +122,7 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>}</div>
 </div>
 <div class="ttc" id="aboard__eeprom__adapter_8hpp_html_a705cd3c11c7deae76ce10f1941dd47cc"><div class="ttname"><a href="board__eeprom__adapter_8hpp.html#a705cd3c11c7deae76ce10f1941dd47cc">getEEPROMStorageApi</a></div><div class="ttdeci">storage_api_t getEEPROMStorageApi(uint16_t(*getMaxWriteBlockSize)(const statuses &amp;))</div><div class="ttdoc">Get the EEPROM storage API for the board.</div><div class="ttdef"><b>Definition</b> board_eeprom_adapter.hpp:32</div></div>
+<div class="ttc" id="agroup__group-serial-comms-impl_html_gaceea4a4b8c6f90cdc396b043773b709f"><div class="ttname"><a href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">readSerialIntegralTimeout</a></div><div class="ttdeci">static TIntegral readSerialIntegralTimeout(void)</div><div class="ttdoc">Reads an integral type, timing out if necessary.</div><div class="ttdef"><b>Definition</b> comms.cpp:161</div></div>
 <div class="ttc" id="anamespace_e_e_p_r_o_m_api_html"><div class="ttname"><a href="namespace_e_e_p_r_o_m_api.html">EEPROMApi</a></div><div class="ttdef"><b>Definition</b> board_eeprom_adapter.hpp:15</div></div>
 <div class="ttc" id="anamespace_e_e_p_r_o_m_api_html_a283b5e6be3bdee55d445684e7dd0b20f"><div class="ttname"><a href="namespace_e_e_p_r_o_m_api.html#a283b5e6be3bdee55d445684e7dd0b20f">EEPROMApi::write</a></div><div class="ttdeci">static void write(uint16_t address, byte val)</div><div class="ttdef"><b>Definition</b> board_eeprom_adapter.hpp:21</div></div>
 <div class="ttc" id="anamespace_e_e_p_r_o_m_api_html_a857b4d2cdfc96a80551050f2b0d3af1f"><div class="ttname"><a href="namespace_e_e_p_r_o_m_api.html#a857b4d2cdfc96a80551050f2b0d3af1f">EEPROMApi::read</a></div><div class="ttdeci">static byte read(uint16_t address)</div><div class="ttdef"><b>Definition</b> board_eeprom_adapter.hpp:17</div></div>

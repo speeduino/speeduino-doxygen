@@ -95,7 +95,7 @@ $(function() {
 <code>#include &quot;<a class="el" href="sensors__map__structs_8h_source.html">sensors_map_structs.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="units_8h_source.html">units.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="atomic_8h_source.html">atomic.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="board__definition_8h_source.html">board_definition.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="board__definition_8h_source.html">src/hal/board_definition.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="preprocessor_8h_source.html">preprocessor.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="static__for_8hpp_source.html">src/utils/static_for.hpp</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="decoders_8h_source.html">decoders.h</a>&quot;</code><br />
@@ -104,186 +104,186 @@ $(function() {
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:ae428fae84e58801715e3ba43fd3eae71" id="r_ae428fae84e58801715e3ba43fd3eae71"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> int16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ae428fae84e58801715e3ba43fd3eae71">fastMap10Bit</a> (uint16_t value, int16_t rangeMin, int16_t rangeMax)</td></tr>
+<tr class="memitem:ae428fae84e58801715e3ba43fd3eae71" id="r_ae428fae84e58801715e3ba43fd3eae71"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ae428fae84e58801715e3ba43fd3eae71">fastMap10Bit</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">value</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">rangeMin</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">rangeMax</a>)</td></tr>
 <tr class="memdesc:ae428fae84e58801715e3ba43fd3eae71"><td class="mdescLeft">&#160;</td><td class="mdescRight">A specialist function to map a value in the range [0, 1023] (I.e. 10-bit) to a different range.  <br /></td></tr>
 <tr class="separator:ae428fae84e58801715e3ba43fd3eae71"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a744740c0d88b9fc95a301e2aa9ba9196" id="r_a744740c0d88b9fc95a301e2aa9ba9196"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> int16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a744740c0d88b9fc95a301e2aa9ba9196">postProcessAnalogRead</a> (int16_t pinValue)</td></tr>
+<tr class="memitem:a744740c0d88b9fc95a301e2aa9ba9196" id="r_a744740c0d88b9fc95a301e2aa9ba9196"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a744740c0d88b9fc95a301e2aa9ba9196">postProcessAnalogRead</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">pinValue</a>)</td></tr>
 <tr class="separator:a744740c0d88b9fc95a301e2aa9ba9196"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a61a9c9d24ab757e6e35e485b5f0f0311" id="r_a61a9c9d24ab757e6e35e485b5f0f0311"><td class="memItemLeft" align="right" valign="top">static uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a61a9c9d24ab757e6e35e485b5f0f0311">readAnalogPin</a> (uint8_t pin)</td></tr>
+<tr class="memitem:a61a9c9d24ab757e6e35e485b5f0f0311" id="r_a61a9c9d24ab757e6e35e485b5f0f0311"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a61a9c9d24ab757e6e35e485b5f0f0311">readAnalogPin</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> pin)</td></tr>
 <tr class="separator:a61a9c9d24ab757e6e35e485b5f0f0311"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a11f92ffd58e22ed6c8bc7ad1225bcc4a" id="r_a11f92ffd58e22ed6c8bc7ad1225bcc4a"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a11f92ffd58e22ed6c8bc7ad1225bcc4a">readAnalogSensor</a> (uint8_t pin)</td></tr>
+<tr class="memitem:a11f92ffd58e22ed6c8bc7ad1225bcc4a" id="r_a11f92ffd58e22ed6c8bc7ad1225bcc4a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a11f92ffd58e22ed6c8bc7ad1225bcc4a">readAnalogSensor</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> pin)</td></tr>
 <tr class="separator:a11f92ffd58e22ed6c8bc7ad1225bcc4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5d4394c005d40ff85a5d7d775eb3490a" id="r_a5d4394c005d40ff85a5d7d775eb3490a"><td class="memItemLeft" align="right" valign="top">static uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a5d4394c005d40ff85a5d7d775eb3490a">readMAPSensor</a> (uint8_t pin)</td></tr>
+<tr class="memitem:a5d4394c005d40ff85a5d7d775eb3490a" id="r_a5d4394c005d40ff85a5d7d775eb3490a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a5d4394c005d40ff85a5d7d775eb3490a">readMAPSensor</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> pin)</td></tr>
 <tr class="separator:a5d4394c005d40ff85a5d7d775eb3490a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abb332d81410220fa4639b4b31816b1c7" id="r_abb332d81410220fa4639b4b31816b1c7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#abb332d81410220fa4639b4b31816b1c7">initialiseADC</a> (void)</td></tr>
+<tr class="memitem:abb332d81410220fa4639b4b31816b1c7" id="r_abb332d81410220fa4639b4b31816b1c7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#abb332d81410220fa4639b4b31816b1c7">initialiseADC</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:abb332d81410220fa4639b4b31816b1c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a054f1f59275ec7068119e3e0f833d9cc" id="r_a054f1f59275ec7068119e3e0f833d9cc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a054f1f59275ec7068119e3e0f833d9cc">instanteneousMAPReading</a> (void)</td></tr>
+<tr class="memitem:a054f1f59275ec7068119e3e0f833d9cc" id="r_a054f1f59275ec7068119e3e0f833d9cc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a054f1f59275ec7068119e3e0f833d9cc">instanteneousMAPReading</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a054f1f59275ec7068119e3e0f833d9cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab3815b1fe246f9449744e8bb30510ee6" id="r_ab3815b1fe246f9449744e8bb30510ee6"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ab3815b1fe246f9449744e8bb30510ee6">cycleAverageMAPReadingAccumulate</a> (map_cycle_average_t &amp;cycle_average, const map_adc_readings_t &amp;sensorReadings)</td></tr>
+<tr class="memitem:ab3815b1fe246f9449744e8bb30510ee6" id="r_ab3815b1fe246f9449744e8bb30510ee6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ab3815b1fe246f9449744e8bb30510ee6">cycleAverageMAPReadingAccumulate</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_average_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">cycle_average</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">sensorReadings</a>)</td></tr>
 <tr class="separator:ab3815b1fe246f9449744e8bb30510ee6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aab7f94055c2230ab6aff24dcea28f6e2" id="r_aab7f94055c2230ab6aff24dcea28f6e2"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aab7f94055c2230ab6aff24dcea28f6e2">reset</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, map_cycle_average_t &amp;cycle_average, const map_adc_readings_t &amp;sensorReadings)</td></tr>
+<tr class="memitem:aab7f94055c2230ab6aff24dcea28f6e2" id="r_aab7f94055c2230ab6aff24dcea28f6e2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aab7f94055c2230ab6aff24dcea28f6e2">reset</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_average_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">cycle_average</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">sensorReadings</a>)</td></tr>
 <tr class="separator:aab7f94055c2230ab6aff24dcea28f6e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a535332edc123faa578210be51748fda1" id="r_a535332edc123faa578210be51748fda1"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a535332edc123faa578210be51748fda1">cycleAverageEndCycle</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, map_cycle_average_t &amp;cycle_average, map_adc_readings_t &amp;sensorReadings)</td></tr>
+<tr class="memitem:a535332edc123faa578210be51748fda1" id="r_a535332edc123faa578210be51748fda1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a535332edc123faa578210be51748fda1">cycleAverageEndCycle</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_average_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">cycle_average</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">sensorReadings</a>)</td></tr>
 <tr class="separator:a535332edc123faa578210be51748fda1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a09ff8621aeda8c803c3fc3100de84768" id="r_a09ff8621aeda8c803c3fc3100de84768"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a09ff8621aeda8c803c3fc3100de84768">isCycleCurrent</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, uint32_t cycleStartIndex)</td></tr>
+<tr class="memitem:a09ff8621aeda8c803c3fc3100de84768" id="r_a09ff8621aeda8c803c3fc3100de84768"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a09ff8621aeda8c803c3fc3100de84768">isCycleCurrent</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">cycleStartIndex</a>)</td></tr>
 <tr class="separator:a09ff8621aeda8c803c3fc3100de84768"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad8a04fc29ef018a42107f573b2932d59" id="r_ad8a04fc29ef018a42107f573b2932d59"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ad8a04fc29ef018a42107f573b2932d59">isCycleCurrent</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const map_cycle_average_t &amp;cycle_avg)</td></tr>
+<tr class="memitem:ad8a04fc29ef018a42107f573b2932d59" id="r_ad8a04fc29ef018a42107f573b2932d59"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ad8a04fc29ef018a42107f573b2932d59">isCycleCurrent</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_average_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">cycle_avg</a>)</td></tr>
 <tr class="separator:ad8a04fc29ef018a42107f573b2932d59"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2ebf28329864bc180f9d085dcfbced51" id="r_a2ebf28329864bc180f9d085dcfbced51"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a2ebf28329864bc180f9d085dcfbced51">canUseCycleAverage</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
+<tr class="memitem:a2ebf28329864bc180f9d085dcfbced51" id="r_a2ebf28329864bc180f9d085dcfbced51"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a2ebf28329864bc180f9d085dcfbced51">canUseCycleAverage</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
 <tr class="separator:a2ebf28329864bc180f9d085dcfbced51"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7c0df6272a01ac3dd9ecb0d65bc2de4f" id="r_a7c0df6272a01ac3dd9ecb0d65bc2de4f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a7c0df6272a01ac3dd9ecb0d65bc2de4f">cycleAverageMAPReading</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, map_cycle_average_t &amp;cycle_average, map_adc_readings_t &amp;sensorReadings)</td></tr>
+<tr class="memitem:a7c0df6272a01ac3dd9ecb0d65bc2de4f" id="r_a7c0df6272a01ac3dd9ecb0d65bc2de4f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a7c0df6272a01ac3dd9ecb0d65bc2de4f">cycleAverageMAPReading</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_average_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">cycle_average</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">sensorReadings</a>)</td></tr>
 <tr class="separator:a7c0df6272a01ac3dd9ecb0d65bc2de4f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a82d2a9d384f7acc0337f08ddf78b8760" id="r_a82d2a9d384f7acc0337f08ddf78b8760"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a82d2a9d384f7acc0337f08ddf78b8760">cycleMinimumAccumulate</a> (map_cycle_min_t &amp;cycle_min, const map_adc_readings_t &amp;sensorReadings)</td></tr>
+<tr class="memitem:a82d2a9d384f7acc0337f08ddf78b8760" id="r_a82d2a9d384f7acc0337f08ddf78b8760"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a82d2a9d384f7acc0337f08ddf78b8760">cycleMinimumAccumulate</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_min_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">cycle_min</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">sensorReadings</a>)</td></tr>
 <tr class="separator:a82d2a9d384f7acc0337f08ddf78b8760"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aae9b0ac9a4237524a08e72bbe0b7552c" id="r_aae9b0ac9a4237524a08e72bbe0b7552c"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aae9b0ac9a4237524a08e72bbe0b7552c">reset</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, map_cycle_min_t &amp;cycle_min, const map_adc_readings_t &amp;sensorReadings)</td></tr>
+<tr class="memitem:aae9b0ac9a4237524a08e72bbe0b7552c" id="r_aae9b0ac9a4237524a08e72bbe0b7552c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aae9b0ac9a4237524a08e72bbe0b7552c">reset</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_min_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">cycle_min</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">sensorReadings</a>)</td></tr>
 <tr class="separator:aae9b0ac9a4237524a08e72bbe0b7552c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a33b4d6916804696d855950a2f5490215" id="r_a33b4d6916804696d855950a2f5490215"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a33b4d6916804696d855950a2f5490215">cycleMinimumEndCycle</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, map_cycle_min_t &amp;cycle_min, map_adc_readings_t &amp;sensorReadings)</td></tr>
+<tr class="memitem:a33b4d6916804696d855950a2f5490215" id="r_a33b4d6916804696d855950a2f5490215"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a33b4d6916804696d855950a2f5490215">cycleMinimumEndCycle</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_min_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">cycle_min</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">sensorReadings</a>)</td></tr>
 <tr class="separator:a33b4d6916804696d855950a2f5490215"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afc1d32c94daef6ae8b5a9a540349aa0a" id="r_afc1d32c94daef6ae8b5a9a540349aa0a"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#afc1d32c94daef6ae8b5a9a540349aa0a">isCycleCurrent</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const map_cycle_min_t &amp;cycle_min)</td></tr>
+<tr class="memitem:afc1d32c94daef6ae8b5a9a540349aa0a" id="r_afc1d32c94daef6ae8b5a9a540349aa0a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#afc1d32c94daef6ae8b5a9a540349aa0a">isCycleCurrent</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_min_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">cycle_min</a>)</td></tr>
 <tr class="separator:afc1d32c94daef6ae8b5a9a540349aa0a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a012a1b6a8d66c697634885ed22e562ed" id="r_a012a1b6a8d66c697634885ed22e562ed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a012a1b6a8d66c697634885ed22e562ed">cycleMinimumMAPReading</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, map_cycle_min_t &amp;cycle_min, map_adc_readings_t &amp;sensorReadings)</td></tr>
+<tr class="memitem:a012a1b6a8d66c697634885ed22e562ed" id="r_a012a1b6a8d66c697634885ed22e562ed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a012a1b6a8d66c697634885ed22e562ed">cycleMinimumMAPReading</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_min_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">cycle_min</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">sensorReadings</a>)</td></tr>
 <tr class="separator:a012a1b6a8d66c697634885ed22e562ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afe867cae9c30e00d7900823f8d411cc6" id="r_afe867cae9c30e00d7900823f8d411cc6"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#afe867cae9c30e00d7900823f8d411cc6">eventAverageAccumulate</a> (map_event_average_t &amp;eventAverage, const map_adc_readings_t &amp;sensorReadings)</td></tr>
+<tr class="memitem:afe867cae9c30e00d7900823f8d411cc6" id="r_afe867cae9c30e00d7900823f8d411cc6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#afe867cae9c30e00d7900823f8d411cc6">eventAverageAccumulate</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_event_average_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">eventAverage</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">sensorReadings</a>)</td></tr>
 <tr class="separator:afe867cae9c30e00d7900823f8d411cc6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac960ee62c5e57b59055b387712d92e7e" id="r_ac960ee62c5e57b59055b387712d92e7e"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ac960ee62c5e57b59055b387712d92e7e">isIgnitionEventValid</a> (const map_event_average_t &amp;eventAverage)</td></tr>
+<tr class="memitem:ac960ee62c5e57b59055b387712d92e7e" id="r_ac960ee62c5e57b59055b387712d92e7e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ac960ee62c5e57b59055b387712d92e7e">isIgnitionEventValid</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_event_average_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">eventAverage</a>)</td></tr>
 <tr class="separator:ac960ee62c5e57b59055b387712d92e7e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a55e548beb6d5dc213a5e0f4d16b275b2" id="r_a55e548beb6d5dc213a5e0f4d16b275b2"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a55e548beb6d5dc213a5e0f4d16b275b2">reset</a> (map_event_average_t &amp;eventAverage, const map_adc_readings_t &amp;sensorReadings)</td></tr>
+<tr class="memitem:a55e548beb6d5dc213a5e0f4d16b275b2" id="r_a55e548beb6d5dc213a5e0f4d16b275b2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a55e548beb6d5dc213a5e0f4d16b275b2">reset</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_event_average_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">eventAverage</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">sensorReadings</a>)</td></tr>
 <tr class="separator:a55e548beb6d5dc213a5e0f4d16b275b2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3e303662b6f92d470ed04b220840925f" id="r_a3e303662b6f92d470ed04b220840925f"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a3e303662b6f92d470ed04b220840925f">eventAverageEndEvent</a> (map_event_average_t &amp;eventAverage, map_adc_readings_t &amp;sensorReadings)</td></tr>
+<tr class="memitem:a3e303662b6f92d470ed04b220840925f" id="r_a3e303662b6f92d470ed04b220840925f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a3e303662b6f92d470ed04b220840925f">eventAverageEndEvent</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_event_average_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">eventAverage</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">sensorReadings</a>)</td></tr>
 <tr class="separator:a3e303662b6f92d470ed04b220840925f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7d1a41413911169f7dc10e587fe3b1e3" id="r_a7d1a41413911169f7dc10e587fe3b1e3"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a7d1a41413911169f7dc10e587fe3b1e3">isIgnitionEventCurrent</a> (const map_event_average_t &amp;eventAverage)</td></tr>
+<tr class="memitem:a7d1a41413911169f7dc10e587fe3b1e3" id="r_a7d1a41413911169f7dc10e587fe3b1e3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a7d1a41413911169f7dc10e587fe3b1e3">isIgnitionEventCurrent</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_event_average_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">eventAverage</a>)</td></tr>
 <tr class="separator:a7d1a41413911169f7dc10e587fe3b1e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8f5b0a4ed365a407171bd1ea30956682" id="r_a8f5b0a4ed365a407171bd1ea30956682"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a8f5b0a4ed365a407171bd1ea30956682">canUseEventAverage</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
+<tr class="memitem:a8f5b0a4ed365a407171bd1ea30956682" id="r_a8f5b0a4ed365a407171bd1ea30956682"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a8f5b0a4ed365a407171bd1ea30956682">canUseEventAverage</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>)</td></tr>
 <tr class="separator:a8f5b0a4ed365a407171bd1ea30956682"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3a25f82840a079b41d7d30d274b94ddb" id="r_a3a25f82840a079b41d7d30d274b94ddb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a3a25f82840a079b41d7d30d274b94ddb">eventAverageMAPReading</a> (const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, map_event_average_t &amp;eventAverage, map_adc_readings_t &amp;sensorReadings)</td></tr>
+<tr class="memitem:a3a25f82840a079b41d7d30d274b94ddb" id="r_a3a25f82840a079b41d7d30d274b94ddb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a3a25f82840a079b41d7d30d274b94ddb">eventAverageMAPReading</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_event_average_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">eventAverage</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">sensorReadings</a>)</td></tr>
 <tr class="separator:a3a25f82840a079b41d7d30d274b94ddb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0b651192b393a1c53fe7d92d9442412f" id="r_a0b651192b393a1c53fe7d92d9442412f"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a0b651192b393a1c53fe7d92d9442412f">isValidMapSensorReading</a> (uint16_t reading)</td></tr>
+<tr class="memitem:a0b651192b393a1c53fe7d92d9442412f" id="r_a0b651192b393a1c53fe7d92d9442412f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a0b651192b393a1c53fe7d92d9442412f">isValidMapSensorReading</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">reading</a>)</td></tr>
 <tr class="separator:a0b651192b393a1c53fe7d92d9442412f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5432a3d5ff46bb43cd5dba72fa16dade" id="r_a5432a3d5ff46bb43cd5dba72fa16dade"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a5432a3d5ff46bb43cd5dba72fa16dade">validateFilterMapSensorReading</a> (uint16_t reading, uint8_t alpha, uint16_t prior)</td></tr>
+<tr class="memitem:a5432a3d5ff46bb43cd5dba72fa16dade" id="r_a5432a3d5ff46bb43cd5dba72fa16dade"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a5432a3d5ff46bb43cd5dba72fa16dade">validateFilterMapSensorReading</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">reading</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">alpha</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">prior</a>)</td></tr>
 <tr class="separator:a5432a3d5ff46bb43cd5dba72fa16dade"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a32ed64d9b8c84fd582f28dbf03d48b40" id="r_a32ed64d9b8c84fd582f28dbf03d48b40"><td class="memItemLeft" align="right" valign="top">static uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a32ed64d9b8c84fd582f28dbf03d48b40">readFilteredMapADC</a> (uint8_t pin, uint8_t alpha, uint16_t prior)</td></tr>
+<tr class="memitem:a32ed64d9b8c84fd582f28dbf03d48b40" id="r_a32ed64d9b8c84fd582f28dbf03d48b40"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a32ed64d9b8c84fd582f28dbf03d48b40">readFilteredMapADC</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> pin, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">alpha</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">prior</a>)</td></tr>
 <tr class="separator:a32ed64d9b8c84fd582f28dbf03d48b40"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afd616207880fa6ba277f58ad9bb16053" id="r_afd616207880fa6ba277f58ad9bb16053"><td class="memItemLeft" align="right" valign="top">static map_adc_readings_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#afd616207880fa6ba277f58ad9bb16053">readMapSensors</a> (const map_adc_readings_t &amp;previousReadings, const <a class="el" href="structconfig4.html">config4</a> &amp;<a class="el" href="engine_protection_8cpp.html#a06a6da4ec6cb1dc4d8441511476129a1">page4</a>, bool useEMAP)</td></tr>
+<tr class="memitem:afd616207880fa6ba277f58ad9bb16053" id="r_afd616207880fa6ba277f58ad9bb16053"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#afd616207880fa6ba277f58ad9bb16053">readMapSensors</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">previousReadings</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;<a class="el" href="engine_protection_8cpp.html#a06a6da4ec6cb1dc4d8441511476129a1">page4</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> useEMAP)</td></tr>
 <tr class="separator:afd616207880fa6ba277f58ad9bb16053"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa893895217250516d3cf3f89c3e2c6cd" id="r_aa893895217250516d3cf3f89c3e2c6cd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aa893895217250516d3cf3f89c3e2c6cd">storeLastMAPReadings</a> (uint32_t currTime, map_last_read_t &amp;lastRead, uint16_t oldMAPValue)</td></tr>
+<tr class="memitem:aa893895217250516d3cf3f89c3e2c6cd" id="r_aa893895217250516d3cf3f89c3e2c6cd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aa893895217250516d3cf3f89c3e2c6cd">storeLastMAPReadings</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">currTime</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_last_read_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">lastRead</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">oldMAPValue</a>)</td></tr>
 <tr class="separator:aa893895217250516d3cf3f89c3e2c6cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a05f2757acef4e95e97ea06a8f553ec7d" id="r_a05f2757acef4e95e97ea06a8f553ec7d"><td class="memItemLeft" align="right" valign="top">static uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a05f2757acef4e95e97ea06a8f553ec7d">mapADCToMAP</a> (uint16_t mapADC, int8_t mapMin, uint16_t mapMax)</td></tr>
+<tr class="memitem:a05f2757acef4e95e97ea06a8f553ec7d" id="r_a05f2757acef4e95e97ea06a8f553ec7d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a05f2757acef4e95e97ea06a8f553ec7d">mapADCToMAP</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">mapADC</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int8_t</a> mapMin, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> mapMax)</td></tr>
 <tr class="separator:a05f2757acef4e95e97ea06a8f553ec7d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aad0ecd2e7e0e03a7c8d249820003973f" id="r_aad0ecd2e7e0e03a7c8d249820003973f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aad0ecd2e7e0e03a7c8d249820003973f">setMAPValuesFromReadings</a> (const map_adc_readings_t &amp;readings, const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, bool useEMAP, <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
+<tr class="memitem:aad0ecd2e7e0e03a7c8d249820003973f" id="r_aad0ecd2e7e0e03a7c8d249820003973f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aad0ecd2e7e0e03a7c8d249820003973f">setMAPValuesFromReadings</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">readings</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> useEMAP, <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>)</td></tr>
 <tr class="separator:aad0ecd2e7e0e03a7c8d249820003973f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa83e51bd5dccb07486f2e2f93a7fb5fc" id="r_aa83e51bd5dccb07486f2e2f93a7fb5fc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aa83e51bd5dccb07486f2e2f93a7fb5fc">applyMapAlgorithm</a> (const <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, const <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, map_algorithm_t &amp;algorithmState)</td></tr>
+<tr class="memitem:aa83e51bd5dccb07486f2e2f93a7fb5fc" id="r_aa83e51bd5dccb07486f2e2f93a7fb5fc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aa83e51bd5dccb07486f2e2f93a7fb5fc">applyMapAlgorithm</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_algorithm_t</a> &amp;<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">algorithmState</a>)</td></tr>
 <tr class="separator:aa83e51bd5dccb07486f2e2f93a7fb5fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acc2f067fea5afe76491425dfd14bf937" id="r_acc2f067fea5afe76491425dfd14bf937"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#acc2f067fea5afe76491425dfd14bf937">readMAP</a> (void)</td></tr>
+<tr class="memitem:acc2f067fea5afe76491425dfd14bf937" id="r_acc2f067fea5afe76491425dfd14bf937"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#acc2f067fea5afe76491425dfd14bf937">readMAP</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:acc2f067fea5afe76491425dfd14bf937"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a64d1261ebf6183e1e6ea1c9fdf219295" id="r_a64d1261ebf6183e1e6ea1c9fdf219295"><td class="memItemLeft" align="right" valign="top">int16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a64d1261ebf6183e1e6ea1c9fdf219295">getMAPDelta</a> (void)</td></tr>
+<tr class="memitem:a64d1261ebf6183e1e6ea1c9fdf219295" id="r_a64d1261ebf6183e1e6ea1c9fdf219295"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a64d1261ebf6183e1e6ea1c9fdf219295">getMAPDelta</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="memdesc:a64d1261ebf6183e1e6ea1c9fdf219295"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the MAP change between the last 2 readings.  <br /></td></tr>
 <tr class="separator:a64d1261ebf6183e1e6ea1c9fdf219295"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5ad24b38cd570c95f0e92ed6fe0c06ed" id="r_a5ad24b38cd570c95f0e92ed6fe0c06ed"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a5ad24b38cd570c95f0e92ed6fe0c06ed">getMAPDeltaTime</a> (void)</td></tr>
+<tr class="memitem:a5ad24b38cd570c95f0e92ed6fe0c06ed" id="r_a5ad24b38cd570c95f0e92ed6fe0c06ed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a5ad24b38cd570c95f0e92ed6fe0c06ed">getMAPDeltaTime</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="memdesc:a5ad24b38cd570c95f0e92ed6fe0c06ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the time in µS between the last 2 MAP readings.  <br /></td></tr>
 <tr class="separator:a5ad24b38cd570c95f0e92ed6fe0c06ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1f03a1d8b9bcf20fdbd8f5c032e327d0" id="r_a1f03a1d8b9bcf20fdbd8f5c032e327d0"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a1f03a1d8b9bcf20fdbd8f5c032e327d0">isCTPSSensorActive</a> (void)</td></tr>
+<tr class="memitem:a1f03a1d8b9bcf20fdbd8f5c032e327d0" id="r_a1f03a1d8b9bcf20fdbd8f5c032e327d0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a1f03a1d8b9bcf20fdbd8f5c032e327d0">isCTPSSensorActive</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a1f03a1d8b9bcf20fdbd8f5c032e327d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a56890c14fb937f2248de1e8d14b71d8c" id="r_a56890c14fb937f2248de1e8d14b71d8c"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a56890c14fb937f2248de1e8d14b71d8c">readTPS</a> (uint8_t tpsADC)</td></tr>
+<tr class="memitem:a56890c14fb937f2248de1e8d14b71d8c" id="r_a56890c14fb937f2248de1e8d14b71d8c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a56890c14fb937f2248de1e8d14b71d8c">readTPS</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> tpsADC)</td></tr>
 <tr class="separator:a56890c14fb937f2248de1e8d14b71d8c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1b76c2c6a728a8af49a616ac0ad313e4" id="r_a1b76c2c6a728a8af49a616ac0ad313e4"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a1b76c2c6a728a8af49a616ac0ad313e4">readTPS</a> (void)</td></tr>
+<tr class="memitem:a1b76c2c6a728a8af49a616ac0ad313e4" id="r_a1b76c2c6a728a8af49a616ac0ad313e4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a1b76c2c6a728a8af49a616ac0ad313e4">readTPS</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a1b76c2c6a728a8af49a616ac0ad313e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a10d77a83f3d9833acaf5651a660fe5a9" id="r_a10d77a83f3d9833acaf5651a660fe5a9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a10d77a83f3d9833acaf5651a660fe5a9">initialiseTPS</a> (void)</td></tr>
+<tr class="memitem:a10d77a83f3d9833acaf5651a660fe5a9" id="r_a10d77a83f3d9833acaf5651a660fe5a9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a10d77a83f3d9833acaf5651a660fe5a9">initialiseTPS</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="memdesc:a10d77a83f3d9833acaf5651a660fe5a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initial reading of the TPS sensor, primarily to detect flood clear state.  <br /></td></tr>
 <tr class="separator:a10d77a83f3d9833acaf5651a660fe5a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaddec82a60cc67dc55e3648383b906f8" id="r_aaddec82a60cc67dc55e3648383b906f8"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aaddec82a60cc67dc55e3648383b906f8">readCLT</a> (void)</td></tr>
+<tr class="memitem:aaddec82a60cc67dc55e3648383b906f8" id="r_aaddec82a60cc67dc55e3648383b906f8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aaddec82a60cc67dc55e3648383b906f8">readCLT</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:aaddec82a60cc67dc55e3648383b906f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad5d65301e8e18a902b5691da6ee34711" id="r_ad5d65301e8e18a902b5691da6ee34711"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ad5d65301e8e18a902b5691da6ee34711">initialiseCLT</a> (void)</td></tr>
+<tr class="memitem:ad5d65301e8e18a902b5691da6ee34711" id="r_ad5d65301e8e18a902b5691da6ee34711"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ad5d65301e8e18a902b5691da6ee34711">initialiseCLT</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="memdesc:ad5d65301e8e18a902b5691da6ee34711"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initial reading of the coolant sensor, primarily to make sure the priming pulsewidth is correct.  <br /></td></tr>
 <tr class="separator:ad5d65301e8e18a902b5691da6ee34711"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2a9ec22332699286eb507d9f4e55eb8f" id="r_a2a9ec22332699286eb507d9f4e55eb8f"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a2a9ec22332699286eb507d9f4e55eb8f">readIAT</a> (void)</td></tr>
+<tr class="memitem:a2a9ec22332699286eb507d9f4e55eb8f" id="r_a2a9ec22332699286eb507d9f4e55eb8f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a2a9ec22332699286eb507d9f4e55eb8f">readIAT</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a2a9ec22332699286eb507d9f4e55eb8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a20749115850c925c5902d04731dc9176" id="r_a20749115850c925c5902d04731dc9176"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a20749115850c925c5902d04731dc9176">isValidBaro</a> (uint16_t baro)</td></tr>
+<tr class="memitem:a20749115850c925c5902d04731dc9176" id="r_a20749115850c925c5902d04731dc9176"><td class="memItemLeft" align="right" valign="top"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a20749115850c925c5902d04731dc9176">isValidBaro</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> baro)</td></tr>
 <tr class="separator:a20749115850c925c5902d04731dc9176"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad74ecb136d8a25c835bc9f83f6413a89" id="r_ad74ecb136d8a25c835bc9f83f6413a89"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ad74ecb136d8a25c835bc9f83f6413a89">setBaroFromSensorReading</a> (uint16_t sensorReading)</td></tr>
+<tr class="memitem:ad74ecb136d8a25c835bc9f83f6413a89" id="r_ad74ecb136d8a25c835bc9f83f6413a89"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ad74ecb136d8a25c835bc9f83f6413a89">setBaroFromSensorReading</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">sensorReading</a>)</td></tr>
 <tr class="separator:ad74ecb136d8a25c835bc9f83f6413a89"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6b6a51ab58ee438f5afb6edaedd855bb" id="r_a6b6a51ab58ee438f5afb6edaedd855bb"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a6b6a51ab58ee438f5afb6edaedd855bb">setBaroFromMAP</a> (void)</td></tr>
+<tr class="memitem:a6b6a51ab58ee438f5afb6edaedd855bb" id="r_a6b6a51ab58ee438f5afb6edaedd855bb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a6b6a51ab58ee438f5afb6edaedd855bb">setBaroFromMAP</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a6b6a51ab58ee438f5afb6edaedd855bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae558168b1e1112cfd51521ae11cb3b23" id="r_ae558168b1e1112cfd51521ae11cb3b23"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ae558168b1e1112cfd51521ae11cb3b23">readBaro</a> (void)</td></tr>
+<tr class="memitem:ae558168b1e1112cfd51521ae11cb3b23" id="r_ae558168b1e1112cfd51521ae11cb3b23"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ae558168b1e1112cfd51521ae11cb3b23">readBaro</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:ae558168b1e1112cfd51521ae11cb3b23"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4b53e9861e65133c0b4d0165051740cd" id="r_a4b53e9861e65133c0b4d0165051740cd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a4b53e9861e65133c0b4d0165051740cd">initialiseMAPBaro</a> (void)</td></tr>
+<tr class="memitem:a4b53e9861e65133c0b4d0165051740cd" id="r_a4b53e9861e65133c0b4d0165051740cd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a4b53e9861e65133c0b4d0165051740cd">initialiseMAPBaro</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="memdesc:a4b53e9861e65133c0b4d0165051740cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize the MAP calculation &amp; Baro values.  <br /></td></tr>
 <tr class="separator:a4b53e9861e65133c0b4d0165051740cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a770937b9a4138f8dfdf270aa10b14a86" id="r_a770937b9a4138f8dfdf270aa10b14a86"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a770937b9a4138f8dfdf270aa10b14a86">resetMAPcycleAndEvent</a> (void)</td></tr>
+<tr class="memitem:a770937b9a4138f8dfdf270aa10b14a86" id="r_a770937b9a4138f8dfdf270aa10b14a86"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a770937b9a4138f8dfdf270aa10b14a86">resetMAPcycleAndEvent</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a770937b9a4138f8dfdf270aa10b14a86"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac786e3ea62f93a9ca86622b579f45838" id="r_ac786e3ea62f93a9ca86622b579f45838"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ac786e3ea62f93a9ca86622b579f45838">readO2_1</a> (void)</td></tr>
+<tr class="memitem:ac786e3ea62f93a9ca86622b579f45838" id="r_ac786e3ea62f93a9ca86622b579f45838"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ac786e3ea62f93a9ca86622b579f45838">readO2_1</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:ac786e3ea62f93a9ca86622b579f45838"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab2a7afe79e380930ae4d15a587c7bac3" id="r_ab2a7afe79e380930ae4d15a587c7bac3"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ab2a7afe79e380930ae4d15a587c7bac3">readO2_2</a> (void)</td></tr>
+<tr class="memitem:ab2a7afe79e380930ae4d15a587c7bac3" id="r_ab2a7afe79e380930ae4d15a587c7bac3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ab2a7afe79e380930ae4d15a587c7bac3">readO2_2</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:ab2a7afe79e380930ae4d15a587c7bac3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab81b42e5455eda1f37868f68e3a24c3a" id="r_ab81b42e5455eda1f37868f68e3a24c3a"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ab81b42e5455eda1f37868f68e3a24c3a">readO2</a> (void)</td></tr>
+<tr class="memitem:ab81b42e5455eda1f37868f68e3a24c3a" id="r_ab81b42e5455eda1f37868f68e3a24c3a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ab81b42e5455eda1f37868f68e3a24c3a">readO2</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:ab81b42e5455eda1f37868f68e3a24c3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3eaeaee626935ce5b1ac29871ea6bcdc" id="r_a3eaeaee626935ce5b1ac29871ea6bcdc"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a3eaeaee626935ce5b1ac29871ea6bcdc">readBat</a> (void)</td></tr>
+<tr class="memitem:a3eaeaee626935ce5b1ac29871ea6bcdc" id="r_a3eaeaee626935ce5b1ac29871ea6bcdc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a3eaeaee626935ce5b1ac29871ea6bcdc">readBat</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a3eaeaee626935ce5b1ac29871ea6bcdc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac65d98772f676f37ec9caa0d0c70a470" id="r_ac65d98772f676f37ec9caa0d0c70a470"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ac65d98772f676f37ec9caa0d0c70a470">vssGetPulseGap</a> (uint8_t historyIndex)</td></tr>
+<tr class="memitem:ac65d98772f676f37ec9caa0d0c70a470" id="r_ac65d98772f676f37ec9caa0d0c70a470"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ac65d98772f676f37ec9caa0d0c70a470">vssGetPulseGap</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">historyIndex</a>)</td></tr>
 <tr class="memdesc:ac65d98772f676f37ec9caa0d0c70a470"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the VSS pulse gap for a given history point.  <br /></td></tr>
 <tr class="separator:ac65d98772f676f37ec9caa0d0c70a470"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af41e1d41b2d8d30cc3a27361c4dad07b" id="r_af41e1d41b2d8d30cc3a27361c4dad07b"><td class="memItemLeft" align="right" valign="top">static uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#af41e1d41b2d8d30cc3a27361c4dad07b">getSpeed</a> (void)</td></tr>
+<tr class="memitem:af41e1d41b2d8d30cc3a27361c4dad07b" id="r_af41e1d41b2d8d30cc3a27361c4dad07b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#af41e1d41b2d8d30cc3a27361c4dad07b">getSpeed</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:af41e1d41b2d8d30cc3a27361c4dad07b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac324ed10cf95adc03b766a951176400b" id="r_ac324ed10cf95adc03b766a951176400b"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ac324ed10cf95adc03b766a951176400b">readSpeed</a> (void)</td></tr>
+<tr class="memitem:ac324ed10cf95adc03b766a951176400b" id="r_ac324ed10cf95adc03b766a951176400b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ac324ed10cf95adc03b766a951176400b">readSpeed</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:ac324ed10cf95adc03b766a951176400b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afa9cda951e4db3aa4dca2df7cc1ddd62" id="r_afa9cda951e4db3aa4dca2df7cc1ddd62"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#afa9cda951e4db3aa4dca2df7cc1ddd62">getGear</a> (void)</td></tr>
+<tr class="memitem:afa9cda951e4db3aa4dca2df7cc1ddd62" id="r_afa9cda951e4db3aa4dca2df7cc1ddd62"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#afa9cda951e4db3aa4dca2df7cc1ddd62">getGear</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:afa9cda951e4db3aa4dca2df7cc1ddd62"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a502e31f8375def3961ba0e52fa20a291" id="r_a502e31f8375def3961ba0e52fa20a291"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a502e31f8375def3961ba0e52fa20a291">readGear</a> (void)</td></tr>
+<tr class="memitem:a502e31f8375def3961ba0e52fa20a291" id="r_a502e31f8375def3961ba0e52fa20a291"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a502e31f8375def3961ba0e52fa20a291">readGear</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a502e31f8375def3961ba0e52fa20a291"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8804e7a5b441937b034d6fb953c96e7b" id="r_a8804e7a5b441937b034d6fb953c96e7b"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a8804e7a5b441937b034d6fb953c96e7b">getFuelPressure</a> (void)</td></tr>
+<tr class="memitem:a8804e7a5b441937b034d6fb953c96e7b" id="r_a8804e7a5b441937b034d6fb953c96e7b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a8804e7a5b441937b034d6fb953c96e7b">getFuelPressure</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a8804e7a5b441937b034d6fb953c96e7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a185fde53af628a9d3e79f6c37a4fb290" id="r_a185fde53af628a9d3e79f6c37a4fb290"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a185fde53af628a9d3e79f6c37a4fb290">updateFuelPressure</a> (void)</td></tr>
+<tr class="memitem:a185fde53af628a9d3e79f6c37a4fb290" id="r_a185fde53af628a9d3e79f6c37a4fb290"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a185fde53af628a9d3e79f6c37a4fb290">updateFuelPressure</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a185fde53af628a9d3e79f6c37a4fb290"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4f29318f21b6df0623f6914ecca2045f" id="r_a4f29318f21b6df0623f6914ecca2045f"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a4f29318f21b6df0623f6914ecca2045f">getOilPressure</a> (void)</td></tr>
+<tr class="memitem:a4f29318f21b6df0623f6914ecca2045f" id="r_a4f29318f21b6df0623f6914ecca2045f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a4f29318f21b6df0623f6914ecca2045f">getOilPressure</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a4f29318f21b6df0623f6914ecca2045f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a839e97fb5755437e11e5597ffa05ec81" id="r_a839e97fb5755437e11e5597ffa05ec81"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a839e97fb5755437e11e5597ffa05ec81">updateOilPressure</a> (void)</td></tr>
+<tr class="memitem:a839e97fb5755437e11e5597ffa05ec81" id="r_a839e97fb5755437e11e5597ffa05ec81"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a839e97fb5755437e11e5597ffa05ec81">updateOilPressure</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a839e97fb5755437e11e5597ffa05ec81"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8b017fd1fb806d6c5afdd35ba6d68cc4" id="r_a8b017fd1fb806d6c5afdd35ba6d68cc4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a8b017fd1fb806d6c5afdd35ba6d68cc4">BEGIN_LTO_ALWAYS_INLINE</a> (void) <a class="el" href="sensors_8h.html#a715a19815a2b04d1c176e6832a4e5e82">readPolledSensors</a>(<a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a> loopTimer)</td></tr>
+<tr class="memitem:a8b017fd1fb806d6c5afdd35ba6d68cc4" id="r_a8b017fd1fb806d6c5afdd35ba6d68cc4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a8b017fd1fb806d6c5afdd35ba6d68cc4">BEGIN_LTO_ALWAYS_INLINE</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>) <a class="el" href="sensors_8h.html#a715a19815a2b04d1c176e6832a4e5e82">readPolledSensors</a>(<a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">loopTimer</a>)</td></tr>
 <tr class="separator:a8b017fd1fb806d6c5afdd35ba6d68cc4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aae24010c3d6285afb811d8fab6cf29a4" id="r_aae24010c3d6285afb811d8fab6cf29a4"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aae24010c3d6285afb811d8fab6cf29a4">getAnalogKnock</a> (void)</td></tr>
+<tr class="memitem:aae24010c3d6285afb811d8fab6cf29a4" id="r_aae24010c3d6285afb811d8fab6cf29a4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aae24010c3d6285afb811d8fab6cf29a4">getAnalogKnock</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:aae24010c3d6285afb811d8fab6cf29a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa2d8ed119f5ab04ea9eae66f7a249ef7" id="r_aa2d8ed119f5ab04ea9eae66f7a249ef7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aa2d8ed119f5ab04ea9eae66f7a249ef7">flexPulse</a> (void)</td></tr>
+<tr class="memitem:aa2d8ed119f5ab04ea9eae66f7a249ef7" id="r_aa2d8ed119f5ab04ea9eae66f7a249ef7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#aa2d8ed119f5ab04ea9eae66f7a249ef7">flexPulse</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:aa2d8ed119f5ab04ea9eae66f7a249ef7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a18f59f9c95b51be3158eb6b725d2aa2b" id="r_a18f59f9c95b51be3158eb6b725d2aa2b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a18f59f9c95b51be3158eb6b725d2aa2b">initialiseFlexSensor</a> (<a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, uint8_t pin)</td></tr>
+<tr class="memitem:a18f59f9c95b51be3158eb6b725d2aa2b" id="r_a18f59f9c95b51be3158eb6b725d2aa2b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a18f59f9c95b51be3158eb6b725d2aa2b">initialiseFlexSensor</a> (<a class="el" href="structconfig2.html">config2</a> &amp;<a class="el" href="engine_protection_8cpp.html#a428f336e2618f8293663468b80230dcc">page2</a>, <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> pin)</td></tr>
 <tr class="separator:a18f59f9c95b51be3158eb6b725d2aa2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab91b1494d48935a25a4666b5a0b933c6" id="r_ab91b1494d48935a25a4666b5a0b933c6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ab91b1494d48935a25a4666b5a0b933c6">knockPulse</a> (void)</td></tr>
+<tr class="memitem:ab91b1494d48935a25a4666b5a0b933c6" id="r_ab91b1494d48935a25a4666b5a0b933c6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ab91b1494d48935a25a4666b5a0b933c6">knockPulse</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:ab91b1494d48935a25a4666b5a0b933c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a50f72c4000219b95063ab2cddb592586" id="r_a50f72c4000219b95063ab2cddb592586"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a50f72c4000219b95063ab2cddb592586">vssPulse</a> (void)</td></tr>
+<tr class="memitem:a50f72c4000219b95063ab2cddb592586" id="r_a50f72c4000219b95063ab2cddb592586"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a50f72c4000219b95063ab2cddb592586">vssPulse</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="memdesc:a50f72c4000219b95063ab2cddb592586"><td class="mdescLeft">&#160;</td><td class="mdescRight">The ISR function for VSS pulses.  <br /></td></tr>
 <tr class="separator:a50f72c4000219b95063ab2cddb592586"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:a30da07660429664e980f7e76628b1263" id="r_a30da07660429664e980f7e76628b1263"><td class="memItemLeft" align="right" valign="top">static uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a30da07660429664e980f7e76628b1263">statusSensors</a> = 0</td></tr>
+<tr class="memitem:a30da07660429664e980f7e76628b1263" id="r_a30da07660429664e980f7e76628b1263"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a30da07660429664e980f7e76628b1263">statusSensors</a> = 0</td></tr>
 <tr class="separator:a30da07660429664e980f7e76628b1263"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1d6485d869733d293c82b16d1b7725f8" id="r_a1d6485d869733d293c82b16d1b7725f8"><td class="memItemLeft" align="right" valign="top">static volatile uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a1d6485d869733d293c82b16d1b7725f8">vssTimes</a> [<a class="el" href="sensors_8h.html#ab3e37a136cdf9174ecfb254ff4c7f9a6">VSS_SAMPLES</a>] = {0}</td></tr>
+<tr class="memitem:a1d6485d869733d293c82b16d1b7725f8" id="r_a1d6485d869733d293c82b16d1b7725f8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">volatile</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a1d6485d869733d293c82b16d1b7725f8">vssTimes</a> [<a class="el" href="sensors_8h.html#ab3e37a136cdf9174ecfb254ff4c7f9a6">VSS_SAMPLES</a>] = {0}</td></tr>
 <tr class="separator:a1d6485d869733d293c82b16d1b7725f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8b8f4672c13f3fac2e518145c3b741f8" id="r_a8b8f4672c13f3fac2e518145c3b741f8"><td class="memItemLeft" align="right" valign="top">static volatile uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a8b8f4672c13f3fac2e518145c3b741f8">vssIndex</a> = 0U</td></tr>
+<tr class="memitem:a8b8f4672c13f3fac2e518145c3b741f8" id="r_a8b8f4672c13f3fac2e518145c3b741f8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">volatile</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a8b8f4672c13f3fac2e518145c3b741f8">vssIndex</a> = 0U</td></tr>
 <tr class="separator:a8b8f4672c13f3fac2e518145c3b741f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac0bf59920e6a8bb758bed55785d9c7b5" id="r_ac0bf59920e6a8bb758bed55785d9c7b5"><td class="memItemLeft" align="right" valign="top">volatile uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ac0bf59920e6a8bb758bed55785d9c7b5">flexCounter</a> = 0U</td></tr>
+<tr class="memitem:ac0bf59920e6a8bb758bed55785d9c7b5" id="r_ac0bf59920e6a8bb758bed55785d9c7b5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">volatile</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ac0bf59920e6a8bb758bed55785d9c7b5">flexCounter</a> = 0U</td></tr>
 <tr class="separator:ac0bf59920e6a8bb758bed55785d9c7b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a290c4757a4f006b1831caf229f6df1e7" id="r_a290c4757a4f006b1831caf229f6df1e7"><td class="memItemLeft" align="right" valign="top">static volatile uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a290c4757a4f006b1831caf229f6df1e7">flexStartTime</a> = 0UL</td></tr>
+<tr class="memitem:a290c4757a4f006b1831caf229f6df1e7" id="r_a290c4757a4f006b1831caf229f6df1e7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">volatile</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a290c4757a4f006b1831caf229f6df1e7">flexStartTime</a> = 0UL</td></tr>
 <tr class="separator:a290c4757a4f006b1831caf229f6df1e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac8c08ca5c0e0c6083c3d22c21428ca14" id="r_ac8c08ca5c0e0c6083c3d22c21428ca14"><td class="memItemLeft" align="right" valign="top">volatile uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ac8c08ca5c0e0c6083c3d22c21428ca14">flexPulseWidth</a> = 0U</td></tr>
+<tr class="memitem:ac8c08ca5c0e0c6083c3d22c21428ca14" id="r_ac8c08ca5c0e0c6083c3d22c21428ca14"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">volatile</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ac8c08ca5c0e0c6083c3d22c21428ca14">flexPulseWidth</a> = 0U</td></tr>
 <tr class="separator:ac8c08ca5c0e0c6083c3d22c21428ca14"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5ebf78908b3a049379fb372b48d51cd3" id="r_a5ebf78908b3a049379fb372b48d51cd3"><td class="memItemLeft" align="right" valign="top">static map_algorithm_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a5ebf78908b3a049379fb372b48d51cd3">mapAlgorithmState</a></td></tr>
+<tr class="memitem:a5ebf78908b3a049379fb372b48d51cd3" id="r_a5ebf78908b3a049379fb372b48d51cd3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_algorithm_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a5ebf78908b3a049379fb372b48d51cd3">mapAlgorithmState</a></td></tr>
 <tr class="separator:a5ebf78908b3a049379fb372b48d51cd3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a323f33f31e6daf23a0201bc9f4abf8d1" id="r_a323f33f31e6daf23a0201bc9f4abf8d1"><td class="memItemLeft" align="right" valign="top">static uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a323f33f31e6daf23a0201bc9f4abf8d1">cltCalibration_bins</a> [32]</td></tr>
+<tr class="memitem:a323f33f31e6daf23a0201bc9f4abf8d1" id="r_a323f33f31e6daf23a0201bc9f4abf8d1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a323f33f31e6daf23a0201bc9f4abf8d1">cltCalibration_bins</a> [32]</td></tr>
 <tr class="separator:a323f33f31e6daf23a0201bc9f4abf8d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a68cd3229ab3d36f4cbcf7adf14f51921" id="r_a68cd3229ab3d36f4cbcf7adf14f51921"><td class="memItemLeft" align="right" valign="top">static uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a68cd3229ab3d36f4cbcf7adf14f51921">cltCalibration_values</a> [32]</td></tr>
+<tr class="memitem:a68cd3229ab3d36f4cbcf7adf14f51921" id="r_a68cd3229ab3d36f4cbcf7adf14f51921"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a68cd3229ab3d36f4cbcf7adf14f51921">cltCalibration_values</a> [32]</td></tr>
 <tr class="separator:a68cd3229ab3d36f4cbcf7adf14f51921"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a16175c4a7de04949565bd453b46426ea" id="r_a16175c4a7de04949565bd453b46426ea"><td class="memItemLeft" align="right" valign="top">static uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a16175c4a7de04949565bd453b46426ea">iatCalibration_bins</a> [32]</td></tr>
+<tr class="memitem:a16175c4a7de04949565bd453b46426ea" id="r_a16175c4a7de04949565bd453b46426ea"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a16175c4a7de04949565bd453b46426ea">iatCalibration_bins</a> [32]</td></tr>
 <tr class="separator:a16175c4a7de04949565bd453b46426ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a61da8eb7a79d16bcb2eaf81dcd8adccc" id="r_a61da8eb7a79d16bcb2eaf81dcd8adccc"><td class="memItemLeft" align="right" valign="top">static uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a61da8eb7a79d16bcb2eaf81dcd8adccc">iatCalibration_values</a> [32]</td></tr>
+<tr class="memitem:a61da8eb7a79d16bcb2eaf81dcd8adccc" id="r_a61da8eb7a79d16bcb2eaf81dcd8adccc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a61da8eb7a79d16bcb2eaf81dcd8adccc">iatCalibration_values</a> [32]</td></tr>
 <tr class="separator:a61da8eb7a79d16bcb2eaf81dcd8adccc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2e734a211ca3cbdd3c7b74ec73571502" id="r_a2e734a211ca3cbdd3c7b74ec73571502"><td class="memItemLeft" align="right" valign="top">static uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a2e734a211ca3cbdd3c7b74ec73571502">o2Calibration_bins</a> [32]</td></tr>
+<tr class="memitem:a2e734a211ca3cbdd3c7b74ec73571502" id="r_a2e734a211ca3cbdd3c7b74ec73571502"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a2e734a211ca3cbdd3c7b74ec73571502">o2Calibration_bins</a> [32]</td></tr>
 <tr class="separator:a2e734a211ca3cbdd3c7b74ec73571502"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7656159c13cdf148a0158adcb102cdb5" id="r_a7656159c13cdf148a0158adcb102cdb5"><td class="memItemLeft" align="right" valign="top">static uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a7656159c13cdf148a0158adcb102cdb5">o2Calibration_values</a> [32]</td></tr>
+<tr class="memitem:a7656159c13cdf148a0158adcb102cdb5" id="r_a7656159c13cdf148a0158adcb102cdb5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a7656159c13cdf148a0158adcb102cdb5">o2Calibration_values</a> [32]</td></tr>
 <tr class="separator:a7656159c13cdf148a0158adcb102cdb5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac596add24d3c38cec83182a133d80bd2" id="r_ac596add24d3c38cec83182a133d80bd2"><td class="memItemLeft" align="right" valign="top">static constexpr uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ac596add24d3c38cec83182a133d80bd2">VALID_MAP_MAX</a> =1022U</td></tr>
+<tr class="memitem:ac596add24d3c38cec83182a133d80bd2" id="r_ac596add24d3c38cec83182a133d80bd2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">constexpr</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#ac596add24d3c38cec83182a133d80bd2">VALID_MAP_MAX</a> =1022<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">U</a></td></tr>
 <tr class="separator:ac596add24d3c38cec83182a133d80bd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9f6f3bdfffc96df3a541c9d485e9b364" id="r_a9f6f3bdfffc96df3a541c9d485e9b364"><td class="memItemLeft" align="right" valign="top">static constexpr uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a9f6f3bdfffc96df3a541c9d485e9b364">VALID_MAP_MIN</a> =2U</td></tr>
+<tr class="memitem:a9f6f3bdfffc96df3a541c9d485e9b364" id="r_a9f6f3bdfffc96df3a541c9d485e9b364"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">constexpr</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a9f6f3bdfffc96df3a541c9d485e9b364">VALID_MAP_MIN</a> =2<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">U</a></td></tr>
 <tr class="separator:a9f6f3bdfffc96df3a541c9d485e9b364"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a433990daa81f494bbc5dc8df1f0f18c6" id="r_a433990daa81f494bbc5dc8df1f0f18c6"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="board__avr2560_8h.html#a627e987204e075a92167db5a5bb24081">boardInputPin_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a433990daa81f494bbc5dc8df1f0f18c6">flex_pin</a></td></tr>
+<tr class="memitem:a433990daa81f494bbc5dc8df1f0f18c6" id="r_a433990daa81f494bbc5dc8df1f0f18c6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="board__avr2560_8h.html#a627e987204e075a92167db5a5bb24081">boardInputPin_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="sensors_8cpp.html#a433990daa81f494bbc5dc8df1f0f18c6">flex_pin</a></td></tr>
 <tr class="separator:a433990daa81f494bbc5dc8df1f0f18c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -296,21 +296,21 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool applyMapAlgorithm </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> applyMapAlgorithm </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_algorithm_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_algorithm_t</a> &amp;&#160;</td>
           <td class="paramname"><em>algorithmState</em>&#160;</td>
         </tr>
         <tr>
@@ -332,7 +332,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname">BEGIN_LTO_ALWAYS_INLINE </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -350,15 +350,15 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool canUseCycleAverage </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> canUseCycleAverage </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>&#160;</td>
         </tr>
         <tr>
@@ -378,15 +378,15 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool canUseEventAverage </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> canUseEventAverage </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>&#160;</td>
         </tr>
         <tr>
@@ -409,21 +409,21 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static bool cycleAverageEndCycle </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> cycleAverageEndCycle </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_cycle_average_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_average_t</a> &amp;&#160;</td>
           <td class="paramname"><em>cycle_average</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_adc_readings_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;&#160;</td>
           <td class="paramname"><em>sensorReadings</em>&#160;</td>
         </tr>
         <tr>
@@ -448,27 +448,27 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool cycleAverageMAPReading </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> cycleAverageMAPReading </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_cycle_average_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_average_t</a> &amp;&#160;</td>
           <td class="paramname"><em>cycle_average</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_adc_readings_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;&#160;</td>
           <td class="paramname"><em>sensorReadings</em>&#160;</td>
         </tr>
         <tr>
@@ -491,15 +491,15 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static bool cycleAverageMAPReadingAccumulate </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> cycleAverageMAPReadingAccumulate </td>
           <td>(</td>
-          <td class="paramtype">map_cycle_average_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_average_t</a> &amp;&#160;</td>
           <td class="paramname"><em>cycle_average</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const map_adc_readings_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;&#160;</td>
           <td class="paramname"><em>sensorReadings</em>&#160;</td>
         </tr>
         <tr>
@@ -527,15 +527,15 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static bool cycleMinimumAccumulate </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> cycleMinimumAccumulate </td>
           <td>(</td>
-          <td class="paramtype">map_cycle_min_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_min_t</a> &amp;&#160;</td>
           <td class="paramname"><em>cycle_min</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const map_adc_readings_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;&#160;</td>
           <td class="paramname"><em>sensorReadings</em>&#160;</td>
         </tr>
         <tr>
@@ -563,21 +563,21 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static bool cycleMinimumEndCycle </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> cycleMinimumEndCycle </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_cycle_min_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_min_t</a> &amp;&#160;</td>
           <td class="paramname"><em>cycle_min</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_adc_readings_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;&#160;</td>
           <td class="paramname"><em>sensorReadings</em>&#160;</td>
         </tr>
         <tr>
@@ -602,27 +602,27 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool cycleMinimumMAPReading </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> cycleMinimumMAPReading </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_cycle_min_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_min_t</a> &amp;&#160;</td>
           <td class="paramname"><em>cycle_min</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_adc_readings_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;&#160;</td>
           <td class="paramname"><em>sensorReadings</em>&#160;</td>
         </tr>
         <tr>
@@ -645,15 +645,15 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static bool eventAverageAccumulate </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> eventAverageAccumulate </td>
           <td>(</td>
-          <td class="paramtype">map_event_average_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_event_average_t</a> &amp;&#160;</td>
           <td class="paramname"><em>eventAverage</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const map_adc_readings_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;&#160;</td>
           <td class="paramname"><em>sensorReadings</em>&#160;</td>
         </tr>
         <tr>
@@ -681,15 +681,15 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static bool eventAverageEndEvent </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> eventAverageEndEvent </td>
           <td>(</td>
-          <td class="paramtype">map_event_average_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_event_average_t</a> &amp;&#160;</td>
           <td class="paramname"><em>eventAverage</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_adc_readings_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;&#160;</td>
           <td class="paramname"><em>sensorReadings</em>&#160;</td>
         </tr>
         <tr>
@@ -714,27 +714,27 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool eventAverageMAPReading </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> eventAverageMAPReading </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_event_average_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_event_average_t</a> &amp;&#160;</td>
           <td class="paramname"><em>eventAverage</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_adc_readings_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;&#160;</td>
           <td class="paramname"><em>sensorReadings</em>&#160;</td>
         </tr>
         <tr>
@@ -754,21 +754,21 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> int16_t fastMap10Bit </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a> fastMap10Bit </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>value</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a>&#160;</td>
           <td class="paramname"><em>rangeMin</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a>&#160;</td>
           <td class="paramname"><em>rangeMax</em>&#160;</td>
         </tr>
         <tr>
@@ -806,9 +806,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void flexPulse </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> flexPulse </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -824,9 +824,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">uint8_t getAnalogKnock </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> getAnalogKnock </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -845,9 +845,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a> getFuelPressure </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a> getFuelPressure </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -871,9 +871,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a> getGear </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a> getGear </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -894,9 +894,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">int16_t getMAPDelta </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a> getMAPDelta </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -914,9 +914,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">uint32_t getMAPDeltaTime </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a> getMAPDeltaTime </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -937,9 +937,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a> getOilPressure </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a> getOilPressure </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -963,9 +963,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static uint16_t getSpeed </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> getSpeed </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -986,9 +986,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void initialiseADC </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> initialiseADC </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1005,9 +1005,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void initialiseCLT </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> initialiseCLT </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1025,7 +1025,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void initialiseFlexSensor </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> initialiseFlexSensor </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
@@ -1039,7 +1039,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>pin</em>&#160;</td>
         </tr>
         <tr>
@@ -1059,9 +1059,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void initialiseMAPBaro </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> initialiseMAPBaro </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1079,9 +1079,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void initialiseTPS </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> initialiseTPS </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1099,9 +1099,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool instanteneousMAPReading </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> instanteneousMAPReading </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1120,9 +1120,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static bool isCTPSSensorActive </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> isCTPSSensorActive </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1146,15 +1146,15 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static bool isCycleCurrent </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> isCycleCurrent </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const map_cycle_average_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_average_t</a> &amp;&#160;</td>
           <td class="paramname"><em>cycle_avg</em>&#160;</td>
         </tr>
         <tr>
@@ -1182,15 +1182,15 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static bool isCycleCurrent </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> isCycleCurrent </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const map_cycle_min_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_min_t</a> &amp;&#160;</td>
           <td class="paramname"><em>cycle_min</em>&#160;</td>
         </tr>
         <tr>
@@ -1218,15 +1218,15 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static bool isCycleCurrent </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> isCycleCurrent </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a>&#160;</td>
           <td class="paramname"><em>cycleStartIndex</em>&#160;</td>
         </tr>
         <tr>
@@ -1254,9 +1254,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static bool isIgnitionEventCurrent </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> isIgnitionEventCurrent </td>
           <td>(</td>
-          <td class="paramtype">const map_event_average_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_event_average_t</a> &amp;&#160;</td>
           <td class="paramname"><em>eventAverage</em></td><td>)</td>
           <td></td>
         </tr>
@@ -1280,9 +1280,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static bool isIgnitionEventValid </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> isIgnitionEventValid </td>
           <td>(</td>
-          <td class="paramtype">const map_event_average_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_event_average_t</a> &amp;&#160;</td>
           <td class="paramname"><em>eventAverage</em></td><td>)</td>
           <td></td>
         </tr>
@@ -1303,9 +1303,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> bool isValidBaro </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> isValidBaro </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>baro</em></td><td>)</td>
           <td></td>
         </tr>
@@ -1324,9 +1324,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static bool isValidMapSensorReading </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> isValidMapSensorReading </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>reading</em></td><td>)</td>
           <td></td>
         </tr>
@@ -1347,9 +1347,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void knockPulse </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> knockPulse </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1368,21 +1368,21 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static uint16_t mapADCToMAP </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> mapADCToMAP </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>mapADC</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int8_t</a>&#160;</td>
           <td class="paramname"><em>mapMin</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>mapMax</em>&#160;</td>
         </tr>
         <tr>
@@ -1407,9 +1407,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> int16_t postProcessAnalogRead </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#a2f63018251da5259db40a2cad4191ee6">TESTABLE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a> postProcessAnalogRead </td>
           <td>(</td>
-          <td class="paramtype">int16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a>&#160;</td>
           <td class="paramname"><em>pinValue</em></td><td>)</td>
           <td></td>
         </tr>
@@ -1428,9 +1428,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static uint16_t readAnalogPin </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> readAnalogPin </td>
           <td>(</td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>pin</em></td><td>)</td>
           <td></td>
         </tr>
@@ -1451,9 +1451,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">uint16_t readAnalogSensor </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> readAnalogSensor </td>
           <td>(</td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>pin</em></td><td>)</td>
           <td></td>
         </tr>
@@ -1472,9 +1472,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void readBaro </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> readBaro </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1498,9 +1498,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void readBat </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> readBat </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1524,9 +1524,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void readCLT </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> readCLT </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1550,21 +1550,21 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static uint16_t readFilteredMapADC </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> readFilteredMapADC </td>
           <td>(</td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>pin</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>alpha</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>prior</em>&#160;</td>
         </tr>
         <tr>
@@ -1592,9 +1592,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void readGear </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> readGear </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1618,9 +1618,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void readIAT </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> readIAT </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1644,9 +1644,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void readMAP </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> readMAP </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1670,9 +1670,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static uint16_t readMAPSensor </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> readMAPSensor </td>
           <td>(</td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>pin</em></td><td>)</td>
           <td></td>
         </tr>
@@ -1696,21 +1696,21 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static map_adc_readings_t readMapSensors </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> readMapSensors </td>
           <td>(</td>
-          <td class="paramtype">const map_adc_readings_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;&#160;</td>
           <td class="paramname"><em>previousReadings</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig4.html">config4</a> &amp;&#160;</td>
           <td class="paramname"><em>page4</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td>
           <td class="paramname"><em>useEMAP</em>&#160;</td>
         </tr>
         <tr>
@@ -1738,9 +1738,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void readO2 </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> readO2 </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1764,9 +1764,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void readO2_1 </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> readO2_1 </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1790,9 +1790,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void readO2_2 </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> readO2_2 </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1816,9 +1816,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void readSpeed </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> readSpeed </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1842,9 +1842,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void readTPS </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> readTPS </td>
           <td>(</td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>tpsADC</em></td><td>)</td>
           <td></td>
         </tr>
@@ -1868,9 +1868,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void readTPS </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> readTPS </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -1894,21 +1894,21 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void reset </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> reset </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_cycle_average_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_average_t</a> &amp;&#160;</td>
           <td class="paramname"><em>cycle_average</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const map_adc_readings_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;&#160;</td>
           <td class="paramname"><em>sensorReadings</em>&#160;</td>
         </tr>
         <tr>
@@ -1936,21 +1936,21 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void reset </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> reset </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
           <td class="paramname"><em>current</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_cycle_min_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_cycle_min_t</a> &amp;&#160;</td>
           <td class="paramname"><em>cycle_min</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const map_adc_readings_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;&#160;</td>
           <td class="paramname"><em>sensorReadings</em>&#160;</td>
         </tr>
         <tr>
@@ -1978,15 +1978,15 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void reset </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> reset </td>
           <td>(</td>
-          <td class="paramtype">map_event_average_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_event_average_t</a> &amp;&#160;</td>
           <td class="paramname"><em>eventAverage</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const map_adc_readings_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;&#160;</td>
           <td class="paramname"><em>sensorReadings</em>&#160;</td>
         </tr>
         <tr>
@@ -2011,9 +2011,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void resetMAPcycleAndEvent </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> resetMAPcycleAndEvent </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -2032,9 +2032,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void setBaroFromMAP </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> setBaroFromMAP </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -2058,9 +2058,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void setBaroFromSensorReading </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> setBaroFromSensorReading </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>sensorReading</em></td><td>)</td>
           <td></td>
         </tr>
@@ -2081,21 +2081,21 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> void setMAPValuesFromReadings </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> setMAPValuesFromReadings </td>
           <td>(</td>
-          <td class="paramtype">const map_adc_readings_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_adc_readings_t</a> &amp;&#160;</td>
           <td class="paramname"><em>readings</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structconfig2.html">config2</a> &amp;&#160;</td>
           <td class="paramname"><em>page2</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td>
           <td class="paramname"><em>useEMAP</em>, </td>
         </tr>
         <tr>
@@ -2121,21 +2121,21 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> void storeLastMAPReadings </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> storeLastMAPReadings </td>
           <td>(</td>
-          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a>&#160;</td>
           <td class="paramname"><em>currTime</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">map_last_read_t &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_last_read_t</a> &amp;&#160;</td>
           <td class="paramname"><em>lastRead</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>oldMAPValue</em>&#160;</td>
         </tr>
         <tr>
@@ -2158,9 +2158,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void updateFuelPressure </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> updateFuelPressure </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -2184,9 +2184,9 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void updateOilPressure </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> updateOilPressure </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -2207,21 +2207,21 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> uint16_t validateFilterMapSensorReading </td>
+          <td class="memname"><a class="el" href="unit__testing_8h.html#ab21e24142ca71f50640ca50cccbd41f4">TESTABLE_INLINE_STATIC</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> validateFilterMapSensorReading </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>reading</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>alpha</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
           <td class="paramname"><em>prior</em>&#160;</td>
         </tr>
         <tr>
@@ -2241,9 +2241,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">uint32_t vssGetPulseGap </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a> vssGetPulseGap </td>
           <td>(</td>
-          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
           <td class="paramname"><em>historyIndex</em></td><td>)</td>
           <td></td>
         </tr>
@@ -2267,9 +2267,9 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void vssPulse </td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a> vssPulse </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
+          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
@@ -2313,7 +2313,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">uint8_t cltCalibration_values[32]</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> cltCalibration_values[32]</td>
         </tr>
       </table>
   </td>
@@ -2354,7 +2354,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">volatile uint8_t flexCounter = 0U</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">volatile</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> flexCounter = 0U</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -2368,7 +2368,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">volatile uint32_t flexPulseWidth = 0U</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">volatile</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a> flexPulseWidth = 0U</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -2385,7 +2385,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">volatile uint32_t flexStartTime = 0UL</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">volatile</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a> flexStartTime = 0UL</td>
         </tr>
       </table>
   </td>
@@ -2429,7 +2429,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">uint8_t iatCalibration_values[32]</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> iatCalibration_values[32]</td>
         </tr>
       </table>
   </td>
@@ -2451,7 +2451,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">map_algorithm_t mapAlgorithmState</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">map_algorithm_t</a> mapAlgorithmState</td>
         </tr>
       </table>
   </td>
@@ -2495,7 +2495,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">uint8_t o2Calibration_values[32]</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> o2Calibration_values[32]</td>
         </tr>
       </table>
   </td>
@@ -2517,7 +2517,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">uint8_t statusSensors = 0</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> statusSensors = 0</td>
         </tr>
       </table>
   </td>
@@ -2539,7 +2539,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">constexpr uint16_t VALID_MAP_MAX =1022U</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">constexpr</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> VALID_MAP_MAX =1022<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">U</a></td>
         </tr>
       </table>
   </td>
@@ -2561,7 +2561,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">constexpr uint16_t VALID_MAP_MIN =2U</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">constexpr</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> VALID_MAP_MIN =2<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">U</a></td>
         </tr>
       </table>
   </td>
@@ -2583,7 +2583,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">volatile uint8_t vssIndex = 0U</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">volatile</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> vssIndex = 0U</td>
         </tr>
       </table>
   </td>
@@ -2605,7 +2605,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">volatile uint32_t vssTimes[<a class="el" href="sensors_8h.html#ab3e37a136cdf9174ecfb254ff4c7f9a6">VSS_SAMPLES</a>] = {0}</td>
+          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">volatile</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a> vssTimes[<a class="el" href="sensors_8h.html#ab3e37a136cdf9174ecfb254ff4c7f9a6">VSS_SAMPLES</a>] = {0}</td>
         </tr>
       </table>
   </td>
