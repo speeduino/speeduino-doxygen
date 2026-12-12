@@ -72,7 +72,7 @@ var searchData=
   ['getsystemtemp_69',['getSystemTemp',['../board__definition_8h.html#a16d9661976d1370ded46920bf7cf53e7',1,'board_definition.h']]],
   ['gettablesize_70',['getTableSize',['../pages_8cpp.html#ac291dbed25e043179a4d25dd281649c1',1,'pages.cpp']]],
   ['gettotalinjectors_71',['getTotalInjectors',['../structnum__injector__t.html#a97f4cab6c31aec24239286fbac2269b5',1,'num_injector_t']]],
-  ['gettslogentry_72',['gettslogentry',['../logger_8cpp.html#a520ea4fe0027f278d3a03cf88b60796d',1,'getTSLogEntry(const statuses &amp;current, uint16_t byteNum):&#160;logger.cpp'],['../logger_8cpp.html#af1156ed72bfc08458ff2aa6ccdacb27c',1,'getTSLogEntry(uint16_t byteNum):&#160;logger.cpp'],['../logger_8h.html#af1156ed72bfc08458ff2aa6ccdacb27c',1,'getTSLogEntry(uint16_t byteNum):&#160;logger.cpp']]],
+  ['gettslogentry_72',['gettslogentry',['../logger_8cpp.html#a0d660e947fd38eca6a5a4d98d5161056',1,'getTSLogEntry(const statuses &amp;current, uint16_t byteNum):&#160;logger.cpp'],['../logger_8cpp.html#af1156ed72bfc08458ff2aa6ccdacb27c',1,'getTSLogEntry(uint16_t byteNum):&#160;logger.cpp'],['../logger_8h.html#af1156ed72bfc08458ff2aa6ccdacb27c',1,'getTSLogEntry(uint16_t byteNum):&#160;logger.cpp'],['../logger_8h.html#a0d660e947fd38eca6a5a4d98d5161056',1,'getTSLogEntry(const statuses &amp;current, uint16_t byteNum):&#160;logger.cpp']]],
   ['getturtanaspcbpinmapping_73',['getTurtanasPcbPinMapping',['../pin_mapping_8cpp.html#a4353961e9bafae8a9d12d52e37017746',1,'pinMapping.cpp']]],
   ['getua4cmapping_74',['getUA4CMapping',['../pin_mapping_8cpp.html#a02dd7d6c084806fad485425afb4b0ab4',1,'pinMapping.cpp']]],
   ['getv02shieldmapping_75',['getV02ShieldMapping',['../pin_mapping_8cpp.html#a609fd18bb62ef391b3c84b4a6f660f67',1,'pinMapping.cpp']]],
