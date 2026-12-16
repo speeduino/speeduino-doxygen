@@ -33,5 +33,6 @@ var searchData=
   ['lookuprunningsteps_30',['lookupRunningSteps',['../namespaceidle_controller_1_1stepper.html#a33986d76bad1dd1ca8f41c39ad26c710',1,'idleController::stepper']]],
   ['lookupspark2_31',['lookupSpark2',['../secondary_tables_8cpp.html#ae20ce008a6e4936b356978c22ea3df3d',1,'secondaryTables.cpp']]],
   ['lookupve2_32',['lookupVE2',['../secondary_tables_8cpp.html#a2970a2f27e9079e5a37f698f29edd701',1,'secondaryTables.cpp']]],
-  ['low_5fpass_5ffilter_33',['low_pass_filter',['../maths_8h.html#a42d820a247b720e6deb44d57fc2f6145',1,'LOW_PASS_FILTER(uint16_t input, uint8_t alpha, uint16_t prior):&#160;maths.h'],['../maths_8h.html#a6f9baa4883f7096d58378675a308e7b5',1,'LOW_PASS_FILTER(int16_t input, uint8_t alpha, int16_t prior):&#160;maths.h']]]
+  ['loseoptispark8sync_33',['loseOptispark8Sync',['../group__dec__optispark8.html#ga514aba81899d47896dbb1855dd1b0ef0',1,'decoders::optispark8']]],
+  ['low_5fpass_5ffilter_34',['low_pass_filter',['../maths_8h.html#a42d820a247b720e6deb44d57fc2f6145',1,'LOW_PASS_FILTER(uint16_t input, uint8_t alpha, uint16_t prior):&#160;maths.h'],['../maths_8h.html#a6f9baa4883f7096d58378675a308e7b5',1,'LOW_PASS_FILTER(int16_t input, uint8_t alpha, int16_t prior):&#160;maths.h']]]
 ];

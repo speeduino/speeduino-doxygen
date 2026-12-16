@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['page_20save_20load_0',['Page save &amp; load',['../group__storage-pages.html',1,'']]]
+  ['utility_20functions_0',['Storage utility functions',['../group__storage-utility.html',1,'']]]
 ];
