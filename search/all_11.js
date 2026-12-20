@@ -67,10 +67,9 @@ var searchData=
   ['nullcallback_64',['nullcallback',['../scheduler_8cpp.html#a8ff5e230478080dbc00c6f21596d5ab9',1,'nullCallback(void):&#160;scheduler.cpp'],['../scheduler_8h.html#a8ff5e230478080dbc00c6f21596d5ab9',1,'nullCallback(void):&#160;scheduler.cpp']]],
   ['nullengineisrunning_65',['nullEngineIsRunning',['../decoder__builder_8cpp.html#a7e0973edfe3da043b0da1e511fa31830',1,'decoder_builder.cpp']]],
   ['nullgetcrankangle_66',['nullGetCrankAngle',['../decoder__builder_8cpp.html#a052c06187e6d2e0fbda03a3005e06f8f',1,'decoder_builder.cpp']]],
-  ['nullgetfeatures_67',['nullGetFeatures',['../decoder__builder_8cpp.html#a870ce5bd5768bbc29af36606c6afd79d',1,'decoder_builder.cpp']]],
-  ['nullgetrevolutiontime_68',['nullGetRevolutionTime',['../decoder__builder_8cpp.html#a03f0b03266beba71745b354419716cfb',1,'decoder_builder.cpp']]],
-  ['nullgetstatus_69',['nullGetStatus',['../decoder__builder_8cpp.html#ab88da84a5579b9e279766079dd4c2265',1,'decoder_builder.cpp']]],
-  ['nulltriggerhandler_70',['nullTriggerHandler',['../decoder__builder_8cpp.html#a99de80f2e1dfc81a876eb810bbca7a5a',1,'decoder_builder.cpp']]],
-  ['num_5finjector_5ft_71',['num_injector_t',['../structnum__injector__t.html',1,'']]],
-  ['numerator_5f_72',['numerator_',['../class_fast_fraction.html#a9af6c16aa9891541ed4bc05478a1474d',1,'FastFraction']]]
+  ['nullgetrevolutiontime_67',['nullGetRevolutionTime',['../decoder__builder_8cpp.html#a03f0b03266beba71745b354419716cfb',1,'decoder_builder.cpp']]],
+  ['nullgetstatus_68',['nullGetStatus',['../decoder__builder_8cpp.html#ab88da84a5579b9e279766079dd4c2265',1,'decoder_builder.cpp']]],
+  ['nulltriggerhandler_69',['nullTriggerHandler',['../decoder__builder_8cpp.html#a99de80f2e1dfc81a876eb810bbca7a5a',1,'decoder_builder.cpp']]],
+  ['num_5finjector_5ft_70',['num_injector_t',['../structnum__injector__t.html',1,'']]],
+  ['numerator_5f_71',['numerator_',['../class_fast_fraction.html#a9af6c16aa9891541ed4bc05478a1474d',1,'FastFraction']]]
 ];

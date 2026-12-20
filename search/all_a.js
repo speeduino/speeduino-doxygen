@@ -38,7 +38,7 @@ var searchData=
   ['geteepromstorageapi_35',['getEEPROMStorageApi',['../board__eeprom__adapter_8hpp.html#a705cd3c11c7deae76ce10f1941dd47cc',1,'board_eeprom_adapter.hpp']]],
   ['getentityvalue_36',['getentityvalue',['../pages_8h.html#ac79623d02868250aca9b3fbf6bb945f9',1,'getEntityValue(const entity_t &amp;entity, uint16_t offset):&#160;pages.cpp'],['../pages_8cpp.html#afc8ffbb79165fa797e3a63eb5f1c7af6',1,'getEntityValue(const entity_t &amp;entity, uint16_t entityOffset):&#160;pages.cpp']]],
   ['getevenfireangle_37',['getEvenFireAngle',['../scheduler__fuel__controller_8cpp.html#a0d04640cc43702aabdeec40ed10c81c1',1,'scheduler_fuel_controller.cpp']]],
-  ['getfeatures_38',['getFeatures',['../structdecoder__t.html#a3ced8077c2319e91f9af9cf98aaee6cc',1,'decoder_t']]],
+  ['getfeatures_38',['getFeatures',['../structdecoder__t.html#ab3728919e259d7719fe52ea873c2dc35',1,'decoder_t']]],
   ['getflexcorrection_39',['getFlexCorrection',['../boost_controller_8cpp.html#ac52d21e96cf82f38ba5b8905b5acec86',1,'boostController.cpp']]],
   ['getfuelpressure_40',['getFuelPressure',['../sensors_8cpp.html#a8804e7a5b441937b034d6fb953c96e7b',1,'sensors.cpp']]],
   ['getgear_41',['getGear',['../sensors_8cpp.html#afa9cda951e4db3aa4dca2df7cc1ddd62',1,'sensors.cpp']]],
