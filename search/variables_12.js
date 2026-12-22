@@ -22,7 +22,7 @@ var searchData=
   ['secl_19',['secl',['../structstatuses.html#a739c35982fbfc585684cb2daa53d1575',1,'statuses']]],
   ['seclx10_20',['seclx10',['../globals_8h.html#a2df8f59c1b2fbf25df88f6e72f4ae5b6',1,'seclx10:&#160;globals.cpp'],['../globals_8cpp.html#a2df8f59c1b2fbf25df88f6e72f4ae5b6',1,'seclx10:&#160;globals.cpp']]],
   ['secondary_21',['secondary',['../structnum__injector__t.html#a3640da70d4936016bdaa12c02885dbdf',1,'num_injector_t::secondary'],['../structpulse_widths.html#a5047b2e159c5df56eb720af6093fb7c6',1,'pulseWidths::secondary'],['../structdecoder__t.html#aa84e80561f5a7b335b52f3d96d198875',1,'decoder_t::secondary']]],
-  ['secondarydescriptors_22',['secondaryDescriptors',['../ts_output_channels_8cpp.html#a8d601245a29f6b629ea3037a63dd2594',1,'tsOutputChannels.cpp']]],
+  ['secondary_5flog_5fentry_5fsize_22',['SECONDARY_LOG_ENTRY_SIZE',['../logger_8h.html#a01b85b6947befd56ad292e782b2caafa',1,'logger.h']]],
   ['secondaryserialprotocol_23',['secondarySerialProtocol',['../structconfig9.html#a84249b31381d412aa67e378e62ed04de',1,'config9']]],
   ['secondarytoothcount_24',['secondaryToothCount',['../structdecoders_1_1shared_1_1state__t.html#a13d76854211a22316e1f42d020b4bf07',1,'decoders::shared::state_t']]],
   ['secondcomptype_25',['secondCompType',['../structcmp_operation.html#afbac1bfa2d5005d2c0f2e1f27807aa3d',1,'cmpOperation']]],

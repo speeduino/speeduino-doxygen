@@ -24,14 +24,12 @@ var searchData=
   ['can_5fvag_5fvss_21',['CAN_VAG_VSS',['../comms___c_a_n_8h.html#a2607d5bc1d34e0d9ed7bf54fb407d1a8',1,'comms_CAN.h']]],
   ['can_5fwbo_5faem_22',['CAN_WBO_AEM',['../comms___c_a_n_8h.html#adfe8f2bca4ddcd8df186f57117a6e894',1,'comms_CAN.h']]],
   ['can_5fwbo_5frusefi_23',['CAN_WBO_RUSEFI',['../comms___c_a_n_8h.html#a64c84e4d15ad7a6e47fe06de93ef72a8',1,'comms_CAN.h']]],
-  ['canin_5fall_5f16_24',['CANIN_ALL_16',['../ts_output_channels_8cpp.html#a4758cbeeae23a06f6763e5277c4e3763',1,'tsOutputChannels.cpp']]],
-  ['canin_5fpair_25',['CANIN_PAIR',['../ts_output_channels_8cpp.html#a510697c28faba17b714f18cf2dd34e46',1,'tsOutputChannels.cpp']]],
-  ['clt_5fread_5ftimer_5fbit_26',['CLT_READ_TIMER_BIT',['../sensors_8h.html#aed026f872c4d2fa3a0c71c6aebe3414a',1,'sensors.h']]],
-  ['concat_27',['CONCAT',['../preprocessor_8h.html#a0feb7e0b940efad526132db03f9febf9',1,'preprocessor.h']]],
-  ['core_5favr_28',['CORE_AVR',['../board__avr2560_8h.html#a49802cd90f893ede9109361bc5a523e8',1,'board_avr2560.h']]],
-  ['core_5fstm32_29',['CORE_STM32',['../board__stm32__official_8h.html#a7877e7056d1ffdf4927424f7bc2c83ed',1,'board_stm32_official.h']]],
-  ['core_5fteensy35_30',['CORE_TEENSY35',['../board__teensy35_8h.html#a518e4909c28382fdef8df8cd02d3fd87',1,'board_teensy35.h']]],
-  ['core_5fteensy41_31',['CORE_TEENSY41',['../board__teensy41_8h.html#a551e5124e6ff1f504f733839df44c1fc',1,'board_teensy41.h']]],
-  ['crank_5frun_5fhyster_32',['CRANK_RUN_HYSTER',['../speeduino_8ino.html#a6dbfca2e3413e1880ac4ea9cef316a4b',1,'speeduino.ino']]],
-  ['current_5fdata_5fversion_33',['CURRENT_DATA_VERSION',['../updates_8cpp.html#a3e241f6a9fc66e45880cb69062ded84e',1,'updates.cpp']]]
+  ['clt_5fread_5ftimer_5fbit_24',['CLT_READ_TIMER_BIT',['../sensors_8h.html#aed026f872c4d2fa3a0c71c6aebe3414a',1,'sensors.h']]],
+  ['concat_25',['CONCAT',['../preprocessor_8h.html#a0feb7e0b940efad526132db03f9febf9',1,'preprocessor.h']]],
+  ['core_5favr_26',['CORE_AVR',['../board__avr2560_8h.html#a49802cd90f893ede9109361bc5a523e8',1,'board_avr2560.h']]],
+  ['core_5fstm32_27',['CORE_STM32',['../board__stm32__official_8h.html#a7877e7056d1ffdf4927424f7bc2c83ed',1,'board_stm32_official.h']]],
+  ['core_5fteensy35_28',['CORE_TEENSY35',['../board__teensy35_8h.html#a518e4909c28382fdef8df8cd02d3fd87',1,'board_teensy35.h']]],
+  ['core_5fteensy41_29',['CORE_TEENSY41',['../board__teensy41_8h.html#a551e5124e6ff1f504f733839df44c1fc',1,'board_teensy41.h']]],
+  ['crank_5frun_5fhyster_30',['CRANK_RUN_HYSTER',['../speeduino_8ino.html#a6dbfca2e3413e1880ac4ea9cef316a4b',1,'speeduino.ino']]],
+  ['current_5fdata_5fversion_31',['CURRENT_DATA_VERSION',['../updates_8cpp.html#a3e241f6a9fc66e45880cb69062ded84e',1,'updates.cpp']]]
 ];

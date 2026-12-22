@@ -226,7 +226,6 @@ var menudata={children:[
 {text:"d",url:"globals_type.html#index_d"},
 {text:"f",url:"globals_type.html#index_f"},
 {text:"i",url:"globals_type.html#index_i"},
-{text:"p",url:"globals_type.html#index_p"},
 {text:"q",url:"globals_type.html#index_q"},
 {text:"s",url:"globals_type.html#index_s"},
 {text:"t",url:"globals_type.html#index_t"},

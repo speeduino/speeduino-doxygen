@@ -16,7 +16,5 @@ var searchData=
   ['trackedoutputpin_2eh_13',['trackedOutputPin.h',['../tracked_output_pin_8h.html',1,'']]],
   ['tscommandcontroller_2ecpp_14',['tsCommandController.cpp',['../ts_command_controller_8cpp.html',1,'']]],
   ['tscommandcontroller_2eh_15',['tsCommandController.h',['../ts_command_controller_8h.html',1,'']]],
-  ['tsoutputchannels_2ecpp_16',['tsOutputChannels.cpp',['../ts_output_channels_8cpp.html',1,'']]],
-  ['tsoutputchannels_2eh_17',['tsOutputChannels.h',['../ts_output_channels_8h.html',1,'']]],
-  ['tuple_2eh_18',['tuple.h',['../tuple_8h.html',1,'']]]
+  ['tuple_2eh_16',['tuple.h',['../tuple_8h.html',1,'']]]
 ];
