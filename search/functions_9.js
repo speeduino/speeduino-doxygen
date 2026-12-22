@@ -72,7 +72,7 @@ var searchData=
   ['interpolate_5f3d_5fvalue_69',['interpolate_3d_value',['../table3d__interpolate_8cpp.html#a730b53e007a7b10fb71b9239bb15ff0e',1,'table3d_interpolate.cpp']]],
   ['interrupt_5ft_70',['interrupt_t',['../structinterrupt__t.html#a75d33f4a45386d0885af75c9a4f4e06d',1,'interrupt_t::interrupt_t(callback_t _callback, uint8_t _edge)'],['../structinterrupt__t.html#aa210462f5016a28663ab5c68c558cef2',1,'interrupt_t::interrupt_t()=default']]],
   ['invalidate_5fcache_71',['invalidate_cache',['../table3d__interpolate_8h.html#aeff6c17210b06e779b7ed2c461ec114a',1,'table3d_interpolate.h']]],
-  ['is2byteentry_72',['is2byteentry',['../logger_8cpp.html#ad5815fac5301ceb5eef90fad69925d08',1,'is2ByteEntry(uint8_t key):&#160;logger.cpp'],['../logger_8h.html#ad5815fac5301ceb5eef90fad69925d08',1,'is2ByteEntry(uint8_t key):&#160;logger.cpp']]],
+  ['is2byteentry_72',['is2byteentry',['../ts_output_channels_8cpp.html#a4501081dcd2f89ace09ff573dc5684c5',1,'is2ByteEntry(uint8_t logIndex):&#160;tsOutputChannels.cpp'],['../ts_output_channels_8h.html#a4501081dcd2f89ace09ff573dc5684c5',1,'is2ByteEntry(uint8_t logIndex):&#160;tsOutputChannels.cpp']]],
   ['is70degtooth_73',['is70DegTooth',['../namespacedecoders_1_1fourg63.html#a6cd7d8c880f2840ea40b8a9788c0103f',1,'decoders::fourg63']]],
   ['is720_74',['is720',['../scheduler__ignition__controller_8cpp.html#ab2afedf3d93834c7ba7a2b71cf3f0819',1,'scheduler_ignition_controller.cpp']]],
   ['isaccelenrichmenton_75',['isAccelEnrichmentOn',['../corrections_8cpp.html#a4f145e11ab9dbbdd3535fa05ce4b75f9',1,'corrections.cpp']]],

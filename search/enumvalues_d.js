@@ -1,15 +1,9 @@
 var searchData=
 [
-  ['serial_5fcommand_5finprogress_5flegacy_0',['SERIAL_COMMAND_INPROGRESS_LEGACY',['../comms__legacy_8h.html#a71c113451bfafdaf5fcabcd807acd480a89a48035bae62bdf5a89b5e02f327881',1,'comms_legacy.h']]],
-  ['serial_5finactive_1',['SERIAL_INACTIVE',['../comms__legacy_8h.html#a71c113451bfafdaf5fcabcd807acd480a43e607a515eadac7c75a3d3ac006cc1f',1,'comms_legacy.h']]],
-  ['serial_5freceive_5finprogress_2',['SERIAL_RECEIVE_INPROGRESS',['../comms__legacy_8h.html#a71c113451bfafdaf5fcabcd807acd480ace65c4b933d97b08c439e07711f52ea2',1,'comms_legacy.h']]],
-  ['serial_5ftransmit_5fcomposite_5finprogress_3',['SERIAL_TRANSMIT_COMPOSITE_INPROGRESS',['../comms__legacy_8h.html#a71c113451bfafdaf5fcabcd807acd480adce43f78b7dd65c8a53165f2fffe85ac',1,'comms_legacy.h']]],
-  ['serial_5ftransmit_5fcomposite_5finprogress_5flegacy_4',['SERIAL_TRANSMIT_COMPOSITE_INPROGRESS_LEGACY',['../comms__legacy_8h.html#a71c113451bfafdaf5fcabcd807acd480aa8f7e351fcec0656fbd6776cd3d18941',1,'comms_legacy.h']]],
-  ['serial_5ftransmit_5finprogress_5',['SERIAL_TRANSMIT_INPROGRESS',['../comms__legacy_8h.html#a71c113451bfafdaf5fcabcd807acd480ad1a536fa6b129cb10c109acc90299877',1,'comms_legacy.h']]],
-  ['serial_5ftransmit_5finprogress_5flegacy_6',['SERIAL_TRANSMIT_INPROGRESS_LEGACY',['../comms__legacy_8h.html#a71c113451bfafdaf5fcabcd807acd480a06816a04bc11bfd7b965bb3ee195a782',1,'comms_legacy.h']]],
-  ['serial_5ftransmit_5ftooth_5finprogress_7',['SERIAL_TRANSMIT_TOOTH_INPROGRESS',['../comms__legacy_8h.html#a71c113451bfafdaf5fcabcd807acd480a78038572c3563d5363fd6089d67ba25c',1,'comms_legacy.h']]],
-  ['serial_5ftransmit_5ftooth_5finprogress_5flegacy_8',['SERIAL_TRANSMIT_TOOTH_INPROGRESS_LEGACY',['../comms__legacy_8h.html#a71c113451bfafdaf5fcabcd807acd480a5b78d53126366957b619b42f7e928a5c',1,'comms_legacy.h']]],
-  ['serialcommand_9',['SerialCommand',['../reset_control_8h.html#adb2d2ac342d8c046fd408d3410c29d7baec7027204621523091f263218aff5c2b',1,'resetControl.h']]],
-  ['stepping_10',['STEPPING',['../namespaceidle_controller_1_1detail.html#a296c02c17edd7793c72bf786c0239953a8c3cecf3f482ecc74902ce11978b465b',1,'idleController::detail']]],
-  ['stopped_11',['Stopped',['../statuses_8h.html#a088dad44f112c22d71816376baa237d2ac23e2b09ebe6bf4cb5e2a9abe85c0be2',1,'statuses.h']]]
+  ['partial_0',['Partial',['../decoder__t_8h.html#a0f8625c80686484ef32a81c6bc1420d9a44ffd38a6dea695cbe2b34efdcc6cf27',1,'decoder_t.h']]],
+  ['pending_1',['PENDING',['../scheduler_8h.html#ae47578e47c890aeec4d5ba7fdfc68e54a1869818fd53ff519eb8e429301bdff73',1,'scheduler.h']]],
+  ['percent_2',['Percent',['../boost_controller_8cpp.html#a5f1105784f54dd7325f1d3ebf4c3cbffaadaaee4b22041c27198d410c68d952c9',1,'boostController.cpp']]],
+  ['preventalways_3',['PreventAlways',['../reset_control_8h.html#adb2d2ac342d8c046fd408d3410c29d7ba01d2e15f2b3db15660186f19b89c9273',1,'resetControl.h']]],
+  ['preventwhenrunning_4',['PreventWhenRunning',['../reset_control_8h.html#adb2d2ac342d8c046fd408d3410c29d7ba8dd891a3fd33cea5125355881a9cd436',1,'resetControl.h']]],
+  ['prog_5fio_5fstatus_5',['PROG_IO_STATUS',['../ts_output_channels_8cpp.html#ae8831cd946eda0904d50ee8b2a434d29a6cce677f02d32e805138460b27d18906',1,'tsOutputChannels.cpp']]]
 ];

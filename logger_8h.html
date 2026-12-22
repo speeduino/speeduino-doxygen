@@ -75,35 +75,18 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
-<a href="#func-members">Functions</a> &#124;
-<a href="#var-members">Variables</a>  </div>
+<a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">logger.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
 <p>File for generating log files and meta data.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &quot;<a class="el" href="statuses_8h_source.html">statuses.h</a>&quot;</code><br />
-</div>
+
 <p><a href="logger_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:af1156ed72bfc08458ff2aa6ccdacb27c" id="r_af1156ed72bfc08458ff2aa6ccdacb27c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="logger_8h.html#af1156ed72bfc08458ff2aa6ccdacb27c">getTSLogEntry</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">byteNum</a>)</td></tr>
-<tr class="memdesc:af1156ed72bfc08458ff2aa6ccdacb27c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a numbered byte-field (partial field in case of multi-byte fields) from "current status" structure in the format expected by TunerStudio.  <br /></td></tr>
-<tr class="separator:af1156ed72bfc08458ff2aa6ccdacb27c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0d660e947fd38eca6a5a4d98d5161056" id="r_a0d660e947fd38eca6a5a4d98d5161056"><td class="memItemLeft" align="right" valign="top"><a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="logger_8h.html#a0d660e947fd38eca6a5a4d98d5161056">getTSLogEntry</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;<a class="el" href="scheduler__fuel__controller_8cpp.html#a106d27640980c78e8757d0952db96e9f">current</a>, <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">byteNum</a>)</td></tr>
-<tr class="separator:a0d660e947fd38eca6a5a4d98d5161056"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8c8cf5536fa7b0175d0d939fbae9a63e" id="r_a8c8cf5536fa7b0175d0d939fbae9a63e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="logger_8h.html#a8c8cf5536fa7b0175d0d939fbae9a63e">getReadableLogEntry</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">logIndex</a>)</td></tr>
-<tr class="memdesc:a8c8cf5536fa7b0175d0d939fbae9a63e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Similar to the <a class="el" href="logger_8cpp.html#a0d660e947fd38eca6a5a4d98d5161056">getTSLogEntry</a> function, however this returns a full, unadjusted (ie human readable) log entry value.  <br /></td></tr>
-<tr class="separator:a8c8cf5536fa7b0175d0d939fbae9a63e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aca70278673197e923a2aadf3b1ef45ae" id="r_aca70278673197e923a2aadf3b1ef45ae"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">float</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="logger_8h.html#aca70278673197e923a2aadf3b1ef45ae">getReadableFloatLogEntry</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">logIndex</a>)</td></tr>
-<tr class="memdesc:aca70278673197e923a2aadf3b1ef45ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">An expansion to the <a class="el" href="logger_8cpp.html#aca4df35473642195f3dfddc1fd2a3055">getReadableLogEntry</a> function for systems that have an FPU. It will provide a floating point value for any parameter that this is appropriate for, otherwise will return the result of <a class="el" href="logger_8cpp.html#aca4df35473642195f3dfddc1fd2a3055">getReadableLogEntry</a>.  <br /></td></tr>
-<tr class="separator:aca70278673197e923a2aadf3b1ef45ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a637720998932598c11cacd6efc8e4d20" id="r_a637720998932598c11cacd6efc8e4d20"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="logger_8h.html#a637720998932598c11cacd6efc8e4d20">getLegacySecondarySerialLogEntry</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">byteNum</a>)</td></tr>
-<tr class="separator:a637720998932598c11cacd6efc8e4d20"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad5815fac5301ceb5eef90fad69925d08" id="r_ad5815fac5301ceb5eef90fad69925d08"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="logger_8h.html#ad5815fac5301ceb5eef90fad69925d08">is2ByteEntry</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">key</a>)</td></tr>
-<tr class="separator:ad5815fac5301ceb5eef90fad69925d08"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9ff3b0edd3e4df982c0abb6ef2ef5ed1" id="r_a9ff3b0edd3e4df982c0abb6ef2ef5ed1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="logger_8h.html#a9ff3b0edd3e4df982c0abb6ef2ef5ed1">startToothLogger</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a9ff3b0edd3e4df982c0abb6ef2ef5ed1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a67587e42c239165f9603cfbc79259220" id="r_a67587e42c239165f9603cfbc79259220"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="logger_8h.html#a67587e42c239165f9603cfbc79259220">stopToothLogger</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
@@ -120,179 +103,12 @@ Functions</h2></td></tr>
 <tr class="separator:a1e572e9d173ce9132dd7700fd07e9a97"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6f35759d3231876d135762a453ca3492" id="r_a6f35759d3231876d135762a453ca3492"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="logger_8h.html#a6f35759d3231876d135762a453ca3492">stopCompositeLoggerCams</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="separator:a6f35759d3231876d135762a453ca3492"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
-Variables</h2></td></tr>
-<tr class="memitem:a45662a6c69363a76593f7c2ff62498ea" id="r_a45662a6c69363a76593f7c2ff62498ea"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">constexpr</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="logger_8h.html#a45662a6c69363a76593f7c2ff62498ea">LOG_ENTRY_SIZE</a> = 139</td></tr>
-<tr class="separator:a45662a6c69363a76593f7c2ff62498ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a115de1a2d321477feb0cacb1e5a0f359" id="r_a115de1a2d321477feb0cacb1e5a0f359"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">constexpr</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="logger_8h.html#a115de1a2d321477feb0cacb1e5a0f359">READABLE_LOG_ENTRY_SIZE</a> = 98</td></tr>
-<tr class="separator:a115de1a2d321477feb0cacb1e5a0f359"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a01b85b6947befd56ad292e782b2caafa" id="r_a01b85b6947befd56ad292e782b2caafa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">constexpr</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="logger_8h.html#a01b85b6947befd56ad292e782b2caafa">SECONDARY_LOG_ENTRY_SIZE</a> = 122</td></tr>
-<tr class="separator:a01b85b6947befd56ad292e782b2caafa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>File for generating log files and meta data. </p>
 <dl class="section author"><dt>Author</dt><dd>Josh Stewart</dd></dl>
 <p>This file contains functions for creating a log file for use with by TunerStudio directly or to be written to an SD card </p>
 </div><h2 class="groupheader">Function Documentation</h2>
-<a id="a637720998932598c11cacd6efc8e4d20" name="a637720998932598c11cacd6efc8e4d20"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a637720998932598c11cacd6efc8e4d20">&#9670;&#160;</a></span>getLegacySecondarySerialLogEntry()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> getLegacySecondarySerialLogEntry </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
-          <td class="paramname"><em>byteNum</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aca70278673197e923a2aadf3b1ef45ae" name="aca70278673197e923a2aadf3b1ef45ae"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aca70278673197e923a2aadf3b1ef45ae">&#9670;&#160;</a></span>getReadableFloatLogEntry()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">float</a> getReadableFloatLogEntry </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
-          <td class="paramname"><em>logIndex</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>An expansion to the <a class="el" href="logger_8cpp.html#aca4df35473642195f3dfddc1fd2a3055">getReadableLogEntry</a> function for systems that have an FPU. It will provide a floating point value for any parameter that this is appropriate for, otherwise will return the result of <a class="el" href="logger_8cpp.html#aca4df35473642195f3dfddc1fd2a3055">getReadableLogEntry</a>. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">logIndex</td><td>- The log index required. Note that this is NOT the byte number, but the index in the log </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>float value of the requested log entry. </dd></dl>
-
-</div>
-</div>
-<a id="a8c8cf5536fa7b0175d0d939fbae9a63e" name="a8c8cf5536fa7b0175d0d939fbae9a63e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8c8cf5536fa7b0175d0d939fbae9a63e">&#9670;&#160;</a></span>getReadableLogEntry()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">int16_t</a> getReadableLogEntry </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
-          <td class="paramname"><em>logIndex</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Similar to the <a class="el" href="logger_8cpp.html#a0d660e947fd38eca6a5a4d98d5161056">getTSLogEntry</a> function, however this returns a full, unadjusted (ie human readable) log entry value. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">logIndex</td><td>- The log index required. Note that this is NOT the byte number, but the index in the log </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Raw, unadjusted value of the log entry. No offset or multiply is applied like it is with the TS log </dd></dl>
-
-</div>
-</div>
-<a id="a0d660e947fd38eca6a5a4d98d5161056" name="a0d660e947fd38eca6a5a4d98d5161056"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0d660e947fd38eca6a5a4d98d5161056">&#9670;&#160;</a></span>getTSLogEntry() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a> getTSLogEntry </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">const</a> <a class="el" href="structstatuses.html">statuses</a> &amp;&#160;</td>
-          <td class="paramname"><em>current</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
-          <td class="paramname"><em>byteNum</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="af1156ed72bfc08458ff2aa6ccdacb27c" name="af1156ed72bfc08458ff2aa6ccdacb27c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af1156ed72bfc08458ff2aa6ccdacb27c">&#9670;&#160;</a></span>getTSLogEntry() <span class="overload">[2/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="config__pages_8h.html#a3eca60932ee4119828944ccd69a6272b">byte</a> getTSLogEntry </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td>
-          <td class="paramname"><em>byteNum</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Returns a numbered byte-field (partial field in case of multi-byte fields) from "current status" structure in the format expected by TunerStudio. </p>
-<p>Notes on fields:</p><ul>
-<li>Numbered field will be fields from <a class="el" href="globals_8cpp.html#a1f40d45116b758fe0b792db21f3cecea">currentStatus</a>, but not at all in the internal order of strct (e.g. field RPM value, number 14 will be 2nd field in struct)</li>
-<li>The fields stored in multi-byte types will be accessed lowbyte and highbyte separately (e.g. PW1 will be broken into numbered byte-fields 75,76)</li>
-<li>Values have the value offsets and shifts expected by TunerStudio. They will not all be a 'human readable value' <dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">byteNum</td><td>- byte-Field number. This is not the entry number (As some entries have multiple byets), but the byte number that is needed </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>Field value in 1 byte size struct fields or 1 byte partial value (chunk) on multibyte fields. </dd></dl>
-</li>
-</ul>
-
-</div>
-</div>
-<a id="ad5815fac5301ceb5eef90fad69925d08" name="ad5815fac5301ceb5eef90fad69925d08"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad5815fac5301ceb5eef90fad69925d08">&#9670;&#160;</a></span>is2ByteEntry()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> is2ByteEntry </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td>
-          <td class="paramname"><em>key</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Searches the log 2 byte array to determine whether a given index is a regular single byte or a 2 byte field Uses a boundless binary search for improved performance, but requires the fsIntIndex to remain in order</p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">key</td><td>- Index in the log array to check </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>True if the index is a 2 byte log field. False if it is a single byte </dd></dl>
-
-</div>
-</div>
 <a id="af6a58d18b0809bf21a829fc5357232ba" name="af6a58d18b0809bf21a829fc5357232ba"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af6a58d18b0809bf21a829fc5357232ba">&#9670;&#160;</a></span>startCompositeLogger()</h2>
 
@@ -434,75 +250,6 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
-</div>
-</div>
-<h2 class="groupheader">Variable Documentation</h2>
-<a id="a45662a6c69363a76593f7c2ff62498ea" name="a45662a6c69363a76593f7c2ff62498ea"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a45662a6c69363a76593f7c2ff62498ea">&#9670;&#160;</a></span>LOG_ENTRY_SIZE</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">constexpr</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> LOG_ENTRY_SIZE = 139</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">constexpr</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>The size of the live data packet. This MUST match ochBlockSize setting in the ini file </p>
-
-</div>
-</div>
-<a id="a115de1a2d321477feb0cacb1e5a0f359" name="a115de1a2d321477feb0cacb1e5a0f359"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a115de1a2d321477feb0cacb1e5a0f359">&#9670;&#160;</a></span>READABLE_LOG_ENTRY_SIZE</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">constexpr</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> READABLE_LOG_ENTRY_SIZE = 98</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">constexpr</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a01b85b6947befd56ad292e782b2caafa" name="a01b85b6947befd56ad292e782b2caafa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a01b85b6947befd56ad292e782b2caafa">&#9670;&#160;</a></span>SECONDARY_LOG_ENTRY_SIZE</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">constexpr</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> SECONDARY_LOG_ENTRY_SIZE = 122</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">constexpr</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>The size of the live data packet. This MUST match ochBlockSize setting in the ini file </p>
 
 </div>
 </div>

@@ -96,7 +96,7 @@ var searchData=
   ['ignalgorithm_93',['ignAlgorithm',['../structconfig2.html#a36e1630ffb54b16484e0b926473b7d3a',1,'config2']]],
   ['ignbypassenabled_94',['ignBypassEnabled',['../structconfig4.html#aada63ea6e3bebe47b084513fb86eed59',1,'config4']]],
   ['ignbypasshilo_95',['ignBypassHiLo',['../structconfig4.html#a0c80971114f86a089f8879edfecbb95b',1,'config4']]],
-  ['ignbypasspin_96',['ignbypasspin',['../structconfig4.html#af8617103843ea36e52a3562a081af19c',1,'config4::ignBypassPin'],['../structign_bypass_controller_1_1details_1_1state__t.html#a5586af722a7137001336c92ec618a775',1,'ignBypassController::details::state_t::ignBypassPin']]],
+  ['ignbypasspin_96',['ignbypasspin',['../structign_bypass_controller_1_1details_1_1state__t.html#a5586af722a7137001336c92ec618a775',1,'ignBypassController::details::state_t::ignBypassPin'],['../structconfig4.html#af8617103843ea36e52a3562a081af19c',1,'config4::ignBypassPin']]],
   ['igncranklock_97',['ignCranklock',['../structconfig4.html#af79479b41a71ae0e94744327e91fd4a2',1,'config4']]],
   ['ignition_5fadvance_5flarge_98',['IGNITION_ADVANCE_LARGE',['../units_8h.html#ab5db1350b542d3d19afb19f45f9b0a14',1,'units.h']]],
   ['ignition_5fadvance_5fsmall_99',['IGNITION_ADVANCE_SMALL',['../units_8h.html#a797cdee4fa8dfa68c94ad2b48972f6be',1,'units.h']]],
@@ -145,10 +145,11 @@ var searchData=
   ['isdeceleratingtps_142',['isDeceleratingTPS',['../structstatuses.html#a7c185e9c68af90c210299db33567fe28',1,'statuses']]],
   ['isdfcoactive_143',['isDFCOActive',['../structstatuses.html#afb5d560730cdeb16143e4f36ad9ed830',1,'statuses']]],
   ['isenginerunning_144',['isEngineRunning',['../structdecoder__t.html#a57a7fc25ed00281ac499c1e74417771e',1,'decoder_t']]],
-  ['isoutputactive_145',['isOutputActive',['../structprogrammable_i_o_control__details_1_1channel__state__t.html#a481c05c96db07293a36921c1bd3dff3c',1,'programmableIOControl_details::channel_state_t']]],
-  ['isoutputinverted_146',['isOutputInverted',['../structprogrammable_i_o_control__details_1_1channel__state__t.html#aad0d83398f2b7e2744c6b9bad9be4374',1,'programmableIOControl_details::channel_state_t']]],
-  ['isprimingcomplete_147',['isPrimingComplete',['../structfuel_pump_controller_1_1detail_1_1pump__state__t.html#aa9cccfd3bc920ac463205e619ff85652',1,'fuelPumpController::detail::pump_state_t']]],
-  ['isruleactive_148',['isRuleActive',['../structprogrammable_i_o_control__details_1_1channel__state__t.html#a52e80817955ed9e07ca2180eaffd2411',1,'programmableIOControl_details::channel_state_t']]],
-  ['istestmodeactive_149',['isTestModeActive',['../structstatuses.html#a74714e3154505d9731c7ba57ee43aeed',1,'statuses']]],
-  ['istoothlog1full_150',['isToothLog1Full',['../structstatuses.html#a89dc44b08d6fe5c81fc2546137ebe9be',1,'statuses']]]
+  ['ishighbyte_145',['isHighByte',['../struct_log_descriptor.html#ab207f03e2d841691c0b19510f372c18e',1,'LogDescriptor']]],
+  ['isoutputactive_146',['isOutputActive',['../structprogrammable_i_o_control__details_1_1channel__state__t.html#a481c05c96db07293a36921c1bd3dff3c',1,'programmableIOControl_details::channel_state_t']]],
+  ['isoutputinverted_147',['isOutputInverted',['../structprogrammable_i_o_control__details_1_1channel__state__t.html#aad0d83398f2b7e2744c6b9bad9be4374',1,'programmableIOControl_details::channel_state_t']]],
+  ['isprimingcomplete_148',['isPrimingComplete',['../structfuel_pump_controller_1_1detail_1_1pump__state__t.html#aa9cccfd3bc920ac463205e619ff85652',1,'fuelPumpController::detail::pump_state_t']]],
+  ['isruleactive_149',['isRuleActive',['../structprogrammable_i_o_control__details_1_1channel__state__t.html#a52e80817955ed9e07ca2180eaffd2411',1,'programmableIOControl_details::channel_state_t']]],
+  ['istestmodeactive_150',['isTestModeActive',['../structstatuses.html#a74714e3154505d9731c7ba57ee43aeed',1,'statuses']]],
+  ['istoothlog1full_151',['isToothLog1Full',['../structstatuses.html#a89dc44b08d6fe5c81fc2546137ebe9be',1,'statuses']]]
 ];

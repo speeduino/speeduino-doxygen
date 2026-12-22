@@ -29,7 +29,7 @@ var searchData=
   ['lnchsoftlim_26',['lnchSoftLim',['../structconfig6.html#a259ddd33863fc62b1b10dca3d277f2ec',1,'config6']]],
   ['load_27',['Load',['../group__table__3d.html#gaee00fdc948f0555fbe3276253bfe7ede',1,'table3d.h']]],
   ['location_28',['location',['../structpage__iterator__t.html#a43dec492d949d2dde890121b97dce38c',1,'page_iterator_t']]],
-  ['log_5fentry_5fsize_29',['LOG_ENTRY_SIZE',['../logger_8h.html#a45662a6c69363a76593f7c2ff62498ea',1,'logger.h']]],
+  ['logindex_29',['logIndex',['../struct_log_descriptor.html#a981ad95bd5fde41c5199ec4ae321eeb9',1,'LogDescriptor']]],
   ['logitemstransmitted_30',['logitemstransmitted',['../comms__legacy_8cpp.html#af8250e027017a92f65685274ee28ea83',1,'logItemsTransmitted:&#160;comms_legacy.cpp'],['../comms__legacy_8h.html#af8250e027017a92f65685274ee28ea83',1,'logItemsTransmitted:&#160;comms_legacy.cpp']]],
   ['loop100ms_31',['loop100ms',['../timers_8cpp.html#abee157bd72540348338826e26f4ff526',1,'timers.cpp']]],
   ['loop20ms_32',['loop20ms',['../timers_8cpp.html#a8921b94a2892230b5fb9a16cfd62b1e1',1,'timers.cpp']]],
