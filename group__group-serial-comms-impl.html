@@ -105,9 +105,6 @@ Functions</h2></td></tr>
 <tr class="memitem:ga866a9daf01d91311cdcac3f8a0b08973" id="r_ga866a9daf01d91311cdcac3f8a0b08973"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__group-serial-comms-impl.html#ga866a9daf01d91311cdcac3f8a0b08973">setStorageWriteTimeout</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">delay_uS</a>)</td></tr>
 <tr class="memdesc:ga866a9daf01d91311cdcac3f8a0b08973"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defer storage writes for <code>delay_uS</code> from now.  <br /></td></tr>
 <tr class="separator:ga866a9daf01d91311cdcac3f8a0b08973"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gac5cac0fcdb201602960f6610b20a1f92" id="r_gac5cac0fcdb201602960f6610b20a1f92"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__group-serial-comms-impl.html#gac5cac0fcdb201602960f6610b20a1f92">isRxTimeout</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
-<tr class="memdesc:gac5cac0fcdb201602960f6610b20a1f92"><td class="mdescLeft">&#160;</td><td class="mdescRight">Has the current receive operation timed out?  <br /></td></tr>
-<tr class="separator:gac5cac0fcdb201602960f6610b20a1f92"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga4e15d4999ce2ad98c05d781f033a91e3" id="r_ga4e15d4999ce2ad98c05d781f033a91e3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__group-serial-comms-impl.html#ga4e15d4999ce2ad98c05d781f033a91e3">flushRXbuffer</a> (<a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>)</td></tr>
 <tr class="memdesc:ga4e15d4999ce2ad98c05d781f033a91e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flush all remaining bytes from the rx serial buffer.  <br /></td></tr>
 <tr class="separator:ga4e15d4999ce2ad98c05d781f033a91e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -182,12 +179,6 @@ Variables</h2></td></tr>
 <tr class="memitem:ga1d7ac766b75420fe858818c48cd52917" id="r_ga1d7ac766b75420fe858818c48cd52917"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__group-serial-comms-impl.html#ga1d7ac766b75420fe858818c48cd52917">serialBytesRxTx</a> = 0</td></tr>
 <tr class="memdesc:ga1d7ac766b75420fe858818c48cd52917"><td class="mdescLeft">&#160;</td><td class="mdescRight">The number of bytes received or transmitted to date during nonblocking I/O.  <br /></td></tr>
 <tr class="separator:ga1d7ac766b75420fe858818c48cd52917"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:gac894de0c65b4d8313752eea14bd8bc90" id="r_gac894de0c65b4d8313752eea14bd8bc90"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">constexpr</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__group-serial-comms-impl.html#gac894de0c65b4d8313752eea14bd8bc90">SERIAL_TIMEOUT</a> = 400</td></tr>
-<tr class="memdesc:gac894de0c65b4d8313752eea14bd8bc90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Timeout threshold in milliseconds.  <br /></td></tr>
-<tr class="separator:gac894de0c65b4d8313752eea14bd8bc90"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ga7d83b4ba298eb9c18465f7cd2b5d4dbc" id="r_ga7d83b4ba298eb9c18465f7cd2b5d4dbc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__group-serial-comms-impl.html#ga7d83b4ba298eb9c18465f7cd2b5d4dbc">serialReceiveStartTime</a> = 0</td></tr>
-<tr class="memdesc:ga7d83b4ba298eb9c18465f7cd2b5d4dbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">The time in milliseconds at which the serial receive started. Used for calculating whether a timeout has occurred.  <br /></td></tr>
-<tr class="separator:ga7d83b4ba298eb9c18465f7cd2b5d4dbc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:gac772dbbd5148947d8cf56df07cb6ada7" id="r_gac772dbbd5148947d8cf56df07cb6ada7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">FastCRC32</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__group-serial-comms-impl.html#gac772dbbd5148947d8cf56df07cb6ada7">CRC32_serial</a></td></tr>
 <tr class="memdesc:gac772dbbd5148947d8cf56df07cb6ada7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Support accumulation of a CRC during non-blocking operations.  <br /></td></tr>
 <tr class="separator:gac772dbbd5148947d8cf56df07cb6ada7"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -381,27 +372,6 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-
-</div>
-</div>
-<a id="gac5cac0fcdb201602960f6610b20a1f92" name="gac5cac0fcdb201602960f6610b20a1f92"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac5cac0fcdb201602960f6610b20a1f92">&#9670;&#160;</a></span>isRxTimeout()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">bool</a> isRxTimeout </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">void</a>&#160;</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Has the current receive operation timed out? </p>
-<p>Checks whether the current serial command should be timed out. </p>
 
 </div>
 </div>
@@ -1328,30 +1298,6 @@ false if page cannot be updated </dd></dl>
 
 </div>
 </div>
-<a id="gac894de0c65b4d8313752eea14bd8bc90" name="gac894de0c65b4d8313752eea14bd8bc90"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac894de0c65b4d8313752eea14bd8bc90">&#9670;&#160;</a></span>SERIAL_TIMEOUT</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">constexpr</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint16_t</a> SERIAL_TIMEOUT = 400</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Timeout threshold in milliseconds. </p>
-
-</div>
-</div>
 <a id="ga1d7ac766b75420fe858818c48cd52917" name="ga1d7ac766b75420fe858818c48cd52917"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga1d7ac766b75420fe858818c48cd52917">&#9670;&#160;</a></span>serialBytesRxTx</h2>
 
@@ -1422,22 +1368,6 @@ false if page cannot be updated </dd></dl>
 </div><div class="memdoc">
 
 <p>How many bytes in serialPayload were received or sent *&zwj;/. </p>
-
-</div>
-</div>
-<a id="ga7d83b4ba298eb9c18465f7cd2b5d4dbc" name="ga7d83b4ba298eb9c18465f7cd2b5d4dbc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga7d83b4ba298eb9c18465f7cd2b5d4dbc">&#9670;&#160;</a></span>serialReceiveStartTime</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint32_t</a> serialReceiveStartTime = 0</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>The time in milliseconds at which the serial receive started. Used for calculating whether a timeout has occurred. </p>
 
 </div>
 </div>

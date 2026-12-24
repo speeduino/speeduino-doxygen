@@ -5,5 +5,6 @@ var searchData=
   ['hasintervalelapsed_2',['hasIntervalElapsed',['../elapsed__time_8h.html#affa826db48e50808397a2308507442c0',1,'elapsed_time.h']]],
   ['hasmaxlimit_3',['hasMaxLimit',['../structprogrammable_i_o_control__details_1_1processing__channel__t.html#ab63def1ac77b7c0b150c0cb05617662e',1,'programmableIOControl_details::processing_channel_t']]],
   ['hasnextschedule_4',['hasNextSchedule',['../schedule__state__machine_8cpp.html#a5cb5d0f708345a681c3bf7b0a01cf735',1,'schedule_state_machine.cpp']]],
-  ['haveswitchedtobatterypower_5',['haveSwitchedToBatteryPower',['../speeduino_8ino.html#acf75ddd1f94d2a2fa560b41d3b8dfad6',1,'speeduino.ino']]]
+  ['hasreceivetimedout_5',['hasreceivetimedout',['../timeout_8cpp.html#aaa71845e44e55d2fd2914e02a8648883',1,'hasReceiveTimedOut(void):&#160;timeout.cpp'],['../timeout_8h.html#aaa71845e44e55d2fd2914e02a8648883',1,'hasReceiveTimedOut(void):&#160;timeout.cpp']]],
+  ['haveswitchedtobatterypower_6',['haveSwitchedToBatteryPower',['../speeduino_8ino.html#acf75ddd1f94d2a2fa560b41d3b8dfad6',1,'speeduino.ino']]]
 ];
