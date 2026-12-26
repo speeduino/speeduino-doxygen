@@ -58,7 +58,7 @@ var searchData=
   ['nominmax_2eh_55',['nominmax.h',['../nominmax_8h.html',1,'']]],
   ['non360_2ecpp_56',['non360.cpp',['../non360_8cpp.html',1,'']]],
   ['non360_2eh_57',['non360.h',['../non360_8h.html',1,'']]],
-  ['none_58',['none',['../decoder__t_8h.html#a0f8625c80686484ef32a81c6bc1420d9a6adf97f83acf6453d4a6a4b1070f3754',1,'None:&#160;decoder_t.h'],['../statuses_8h.html#a63e3be764bc3d0098d9cb3b19aac60e8a6adf97f83acf6453d4a6a4b1070f3754',1,'None:&#160;statuses.h'],['../vvt_controller_8cpp.html#aa9d9172104fa84179adb8e6b08c23d85a6adf97f83acf6453d4a6a4b1070f3754',1,'None:&#160;vvtController.cpp']]],
+  ['none_58',['none',['../vvt_controller_8cpp.html#aa9d9172104fa84179adb8e6b08c23d85a6adf97f83acf6453d4a6a4b1070f3754',1,'None:&#160;vvtController.cpp'],['../statuses_8h.html#a63e3be764bc3d0098d9cb3b19aac60e8a6adf97f83acf6453d4a6a4b1070f3754',1,'None:&#160;statuses.h'],['../decoder_status_8h.html#a0f8625c80686484ef32a81c6bc1420d9a6adf97f83acf6453d4a6a4b1070f3754',1,'None:&#160;decoderStatus.h']]],
   ['normalize_59',['normalize',['../maths_8h.html#a14e743884494fc5d7ff9301b540d78f6',1,'maths.h']]],
   ['not_5fa_5fpin_60',['NOT_A_PIN',['../board__definition_8h.html#ac2746b46b109c3f51096be3a11cbc6fd',1,'board_definition.h']]],
   ['nsquirts_61',['nSquirts',['../structstatuses.html#a5adf9c377ae4368e2d60155e10721b9f',1,'statuses']]],
@@ -68,8 +68,7 @@ var searchData=
   ['nullengineisrunning_65',['nullEngineIsRunning',['../decoder__builder_8cpp.html#a7e0973edfe3da043b0da1e511fa31830',1,'decoder_builder.cpp']]],
   ['nullgetcrankangle_66',['nullGetCrankAngle',['../decoder__builder_8cpp.html#a052c06187e6d2e0fbda03a3005e06f8f',1,'decoder_builder.cpp']]],
   ['nullgetrevolutiontime_67',['nullGetRevolutionTime',['../decoder__builder_8cpp.html#a03f0b03266beba71745b354419716cfb',1,'decoder_builder.cpp']]],
-  ['nullgetstatus_68',['nullGetStatus',['../decoder__builder_8cpp.html#ab88da84a5579b9e279766079dd4c2265',1,'decoder_builder.cpp']]],
-  ['nulltriggerhandler_69',['nullTriggerHandler',['../decoder__builder_8cpp.html#a99de80f2e1dfc81a876eb810bbca7a5a',1,'decoder_builder.cpp']]],
-  ['num_5finjector_5ft_70',['num_injector_t',['../structnum__injector__t.html',1,'']]],
-  ['numerator_5f_71',['numerator_',['../class_fast_fraction.html#a9af6c16aa9891541ed4bc05478a1474d',1,'FastFraction']]]
+  ['nulltriggerhandler_68',['nullTriggerHandler',['../decoder__builder_8cpp.html#a99de80f2e1dfc81a876eb810bbca7a5a',1,'decoder_builder.cpp']]],
+  ['num_5finjector_5ft_69',['num_injector_t',['../structnum__injector__t.html',1,'']]],
+  ['numerator_5f_70',['numerator_',['../class_fast_fraction.html#a9af6c16aa9891541ed4bc05478a1474d',1,'FastFraction']]]
 ];

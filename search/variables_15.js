@@ -2,7 +2,7 @@ var searchData=
 [
   ['valid_5fmap_5fmax_0',['VALID_MAP_MAX',['../sensors_8cpp.html#ac596add24d3c38cec83182a133d80bd2',1,'sensors.cpp']]],
   ['valid_5fmap_5fmin_1',['VALID_MAP_MIN',['../sensors_8cpp.html#a9f6f3bdfffc96df3a541c9d485e9b364',1,'sensors.cpp']]],
-  ['validtrigger_2',['validTrigger',['../structdecoder__status__t.html#ae89f5ae068bfc2839c0d135098427622',1,'decoder_status_t']]],
+  ['validtrigger_2',['validTrigger',['../structdecoders_1_1shared_1_1state__t.html#ae0a1ef732daaf16b17315e3dc645b098',1,'decoders::shared::state_t']]],
   ['valueoffset_3',['valueOffset',['../comms__legacy_8cpp.html#afaac3668f47034ddb078ad650bd5fb6c',1,'comms_legacy.cpp']]],
   ['values_4',['values',['../structtable2_d.html#aa82812d37a94569aa19dd911c2d23bf9',1,'table2D']]],
   ['ve_5',['VE',['../structstatuses.html#a7b03d5829c0be6d5ea91c25cacb1d637',1,'statuses']]],

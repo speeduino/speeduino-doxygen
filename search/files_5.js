@@ -12,12 +12,13 @@ var searchData=
   ['decoder_5ft_2eh_9',['decoder_t.h',['../decoder__t_8h.html',1,'']]],
   ['decoders_2ecpp_10',['decoders.cpp',['../decoders_8cpp.html',1,'']]],
   ['decoders_2eh_11',['decoders.h',['../decoders_8h.html',1,'']]],
-  ['digitalpin_2ecpp_12',['digitalPin.cpp',['../digital_pin_8cpp.html',1,'']]],
-  ['digitalpin_2eh_13',['digitalPin.h',['../digital_pin_8h.html',1,'']]],
-  ['drz400_2ecpp_14',['drz400.cpp',['../drz400_8cpp.html',1,'']]],
-  ['drz400_2eh_15',['drz400.h',['../drz400_8h.html',1,'']]],
-  ['dualwheel_2ecpp_16',['dualWheel.cpp',['../dual_wheel_8cpp.html',1,'']]],
-  ['dualwheel_2eh_17',['dualWheel.h',['../dual_wheel_8h.html',1,'']]],
-  ['dwell_2ecpp_18',['dwell.cpp',['../dwell_8cpp.html',1,'']]],
-  ['dwell_2eh_19',['dwell.h',['../dwell_8h.html',1,'']]]
+  ['decoderstatus_2eh_12',['decoderStatus.h',['../decoder_status_8h.html',1,'']]],
+  ['digitalpin_2ecpp_13',['digitalPin.cpp',['../digital_pin_8cpp.html',1,'']]],
+  ['digitalpin_2eh_14',['digitalPin.h',['../digital_pin_8h.html',1,'']]],
+  ['drz400_2ecpp_15',['drz400.cpp',['../drz400_8cpp.html',1,'']]],
+  ['drz400_2eh_16',['drz400.h',['../drz400_8h.html',1,'']]],
+  ['dualwheel_2ecpp_17',['dualWheel.cpp',['../dual_wheel_8cpp.html',1,'']]],
+  ['dualwheel_2eh_18',['dualWheel.h',['../dual_wheel_8h.html',1,'']]],
+  ['dwell_2ecpp_19',['dwell.cpp',['../dwell_8cpp.html',1,'']]],
+  ['dwell_2eh_20',['dwell.h',['../dwell_8h.html',1,'']]]
 ];

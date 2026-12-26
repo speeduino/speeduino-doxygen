@@ -76,13 +76,13 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
-<a href="#enum-members">Enumerations</a> &#124;
 <a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">decoder_t.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &lt;stdint.h&gt;</code><br />
 <code>#include &quot;<a class="el" href="board_input_pin_8h_source.html">src/pins/boardInputPin.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="decoder_status_8h_source.html">src/decoders/shared/decoderStatus.h</a>&quot;</code><br />
 </div>
 <p><a href="decoder__t_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -91,63 +91,18 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structinterrupt__t.html">interrupt_t</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">This structure represents a trigger interrupt.  <a href="structinterrupt__t.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdecoder__status__t.html">decoder_status_t</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Current decoder status.  <a href="structdecoder__status__t.html#details">More...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdecoder__features__t.html">decoder_features_t</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structdecoder__t.html">decoder_t</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">This structure represents a decoder configuration.  <a href="structdecoder__t.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
-Enumerations</h2></td></tr>
-<tr class="memitem:a0f8625c80686484ef32a81c6bc1420d9" id="r_a0f8625c80686484ef32a81c6bc1420d9"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="decoder__t_8h.html#a0f8625c80686484ef32a81c6bc1420d9">SyncStatus</a> : uint8_t { <a class="el" href="decoder__t_8h.html#a0f8625c80686484ef32a81c6bc1420d9a6adf97f83acf6453d4a6a4b1070f3754">None</a>
-, <a class="el" href="decoder__t_8h.html#a0f8625c80686484ef32a81c6bc1420d9a44ffd38a6dea695cbe2b34efdcc6cf27">Partial</a>
-, <a class="el" href="decoder__t_8h.html#a0f8625c80686484ef32a81c6bc1420d9abbd47109890259c0127154db1af26c75">Full</a>
- }</td></tr>
-<tr class="memdesc:a0f8625c80686484ef32a81c6bc1420d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The decoder trigger status.  <a href="decoder__t_8h.html#a0f8625c80686484ef32a81c6bc1420d9">More...</a><br /></td></tr>
-<tr class="separator:a0f8625c80686484ef32a81c6bc1420d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:a814356964d44e44444e50b20504d3958" id="r_a814356964d44e44444e50b20504d3958"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">static</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">constexpr</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="decoder__t_8h.html#a814356964d44e44444e50b20504d3958">TRIGGER_EDGE_NONE</a> = 99</td></tr>
+<tr class="memitem:a814356964d44e44444e50b20504d3958" id="r_a814356964d44e44444e50b20504d3958"><td class="memItemLeft" align="right" valign="top"><a class="el" href="table3d__visitor_8h.html#adb7ab33258aa4c7d2f6d7363665266cc">static</a> <a class="el" href="table3d__visitor_8h.html#adb7ab33258aa4c7d2f6d7363665266cc">constexpr</a> <a class="el" href="table3d__visitor_8h.html#adb7ab33258aa4c7d2f6d7363665266cc">uint8_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="decoder__t_8h.html#a814356964d44e44444e50b20504d3958">TRIGGER_EDGE_NONE</a> = 99</td></tr>
 <tr class="memdesc:a814356964d44e44444e50b20504d3958"><td class="mdescLeft">&#160;</td><td class="mdescRight">This constant represents no trigger edge.  <br /></td></tr>
 <tr class="separator:a814356964d44e44444e50b20504d3958"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Enumeration Type Documentation</h2>
-<a id="a0f8625c80686484ef32a81c6bc1420d9" name="a0f8625c80686484ef32a81c6bc1420d9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0f8625c80686484ef32a81c6bc1420d9">&#9670;&#160;</a></span>SyncStatus</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">enum</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">class</a> <a class="el" href="decoder__t_8h.html#a0f8625c80686484ef32a81c6bc1420d9">SyncStatus</a> : <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>The decoder trigger status. </p>
-<table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a0f8625c80686484ef32a81c6bc1420d9a6adf97f83acf6453d4a6a4b1070f3754" name="a0f8625c80686484ef32a81c6bc1420d9a6adf97f83acf6453d4a6a4b1070f3754"></a>None&#160;</td><td class="fielddoc"><p>No trigger pulses are being received. Either loss of sync or engine has stopped </p>
-</td></tr>
-<tr><td class="fieldname"><a id="a0f8625c80686484ef32a81c6bc1420d9a44ffd38a6dea695cbe2b34efdcc6cf27" name="a0f8625c80686484ef32a81c6bc1420d9a44ffd38a6dea695cbe2b34efdcc6cf27"></a>Partial&#160;</td><td class="fielddoc"><p>Primary &amp; secondary triggers are configured, but we are only receiving pulses from the primary. <em>Not a valid state if no secondary trigger is configured</em> </p>
-</td></tr>
-<tr><td class="fieldname"><a id="a0f8625c80686484ef32a81c6bc1420d9abbd47109890259c0127154db1af26c75" name="a0f8625c80686484ef32a81c6bc1420d9abbd47109890259c0127154db1af26c75"></a>Full&#160;</td><td class="fielddoc"><p>We are receiving pulses from both primary &amp; secondary (where specified) triggers </p>
-</td></tr>
-</table>
-
-</div>
-</div>
 <h2 class="groupheader">Variable Documentation</h2>
 <a id="a814356964d44e44444e50b20504d3958" name="a814356964d44e44444e50b20504d3958"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a814356964d44e44444e50b20504d3958">&#9670;&#160;</a></span>TRIGGER_EDGE_NONE</h2>
@@ -159,7 +114,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">constexpr</a> <a class="el" href="group__group-serial-comms-impl.html#gaceea4a4b8c6f90cdc396b043773b709f">uint8_t</a> TRIGGER_EDGE_NONE = 99</td>
+          <td class="memname"><a class="el" href="table3d__visitor_8h.html#adb7ab33258aa4c7d2f6d7363665266cc">constexpr</a> <a class="el" href="table3d__visitor_8h.html#adb7ab33258aa4c7d2f6d7363665266cc">uint8_t</a> TRIGGER_EDGE_NONE = 99</td>
         </tr>
       </table>
   </td>

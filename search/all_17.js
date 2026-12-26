@@ -118,7 +118,7 @@ var searchData=
   ['tooth_5flog_5fsize_115',['TOOTH_LOG_SIZE',['../globals_8h.html#a2fb32ae1c484e50c47958e33aae83de6',1,'globals.h']]],
   ['tooth_5fspeed_5fsample_5ft_116',['tooth_speed_sample_t',['../structdecoders_1_1shared_1_1tooth__speed__sample__t.html',1,'decoders::shared']]],
   ['toothangle_117',['toothAngle',['../structdecoders_1_1shared_1_1tooth__speed__sample__t.html#ad59881fe524ddb1b3b2ccb0bcd29f52d',1,'decoders::shared::tooth_speed_sample_t']]],
-  ['toothangleiscorrect_118',['toothAngleIsCorrect',['../structdecoder__status__t.html#a7f52582946ec2994204d39fb95e607ae',1,'decoder_status_t']]],
+  ['toothangleisvalid_118',['toothAngleIsValid',['../structdecoders_1_1shared_1_1state__t.html#acf8101dbef83935d99302b03b9c0131e',1,'decoders::shared::state_t']]],
   ['toothangles_119',['toothAngles',['../structdecoders_1_1shared_1_1state__t.html#a7ed7cdede28d51005517ae10d5c990be',1,'decoders::shared::state_t']]],
   ['toothcurrentcount_120',['toothCurrentCount',['../structdecoders_1_1shared_1_1state__t.html#a94ba1c09ee43f1748319a7498fcdfc06',1,'decoders::shared::state_t']]],
   ['toothhistory_121',['toothhistory',['../globals_8cpp.html#ae318bdb2748c60648db286a74c9caa19',1,'toothHistory:&#160;globals.cpp'],['../globals_8h.html#ae318bdb2748c60648db286a74c9caa19',1,'toothHistory:&#160;globals.cpp']]],

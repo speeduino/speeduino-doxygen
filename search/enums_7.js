@@ -5,5 +5,5 @@ var searchData=
   ['sensorcalibrationtable_2',['SensorCalibrationTable',['../group__storage-calibration-tables.html#gadc154ffce99bb9ec1202cfbb7d51ed10',1,'storage.h']]],
   ['serialstatus_3',['SerialStatus',['../comms__legacy_8h.html#a71c113451bfafdaf5fcabcd807acd480',1,'comms_legacy.h']]],
   ['stepperstatus_4',['StepperStatus',['../namespaceidle_controller_1_1detail.html#a296c02c17edd7793c72bf786c0239953',1,'idleController::detail']]],
-  ['syncstatus_5',['SyncStatus',['../decoder__t_8h.html#a0f8625c80686484ef32a81c6bc1420d9',1,'decoder_t.h']]]
+  ['syncstatus_5',['SyncStatus',['../decoder_status_8h.html#a0f8625c80686484ef32a81c6bc1420d9',1,'decoderStatus.h']]]
 ];

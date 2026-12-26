@@ -48,7 +48,7 @@ var searchData=
   ['serial_5frc_5frealtime_45',['SERIAL_RC_REALTIME',['../group__group-serial-return-codes.html#gaf7611c874b9d97a81031e22d1881f7bc',1,'comms.cpp']]],
   ['serial_5frc_5ftimeout_46',['SERIAL_RC_TIMEOUT',['../group__group-serial-return-codes.html#gad5103b707ea3dd56586d15e9b1646a8f',1,'comms.cpp']]],
   ['serial_5frc_5fukwn_5ferr_47',['SERIAL_RC_UKWN_ERR',['../group__group-serial-return-codes.html#ga5697ec36ec8bc3cc18ff57d812078800',1,'comms.cpp']]],
-  ['serialbytesrxtx_48',['serialBytesRxTx',['../group__group-serial-comms-impl.html#ga1d7ac766b75420fe858818c48cd52917',1,'comms.cpp']]],
+  ['serialbytesrxtx_48',['serialBytesRxTx',['../group__group-serial-comms-impl.html#ga7e9537026910a3a9fd0a3e710bd69a64',1,'comms.cpp']]],
   ['serialpayload_49',['serialPayload',['../group__group-serial-comms-impl.html#gadeba8b1d4b4d2cba7023fb387a3c067d',1,'comms.cpp']]],
   ['serialpayloadlength_50',['serialPayloadLength',['../group__group-serial-comms-impl.html#gae6a46ee24ca592c2736d7f5b6451925b',1,'comms.cpp']]],
   ['serialreceivestarttime_51',['serialReceiveStartTime',['../timeout_8cpp.html#ac2321bda09dece975363501f5ff9b422',1,'timeout.cpp']]],
@@ -118,6 +118,6 @@ var searchData=
   ['supportspertoothignition_115',['supportsPerToothIgnition',['../structdecoder__features__t.html#a59017213c03e87e87c6bcc281a99cd3c',1,'decoder_features_t']]],
   ['supportssequential_116',['supportsSequential',['../structdecoder__features__t.html#a8af3d205c00648a3aad6f8b3a6e5d2b1',1,'decoder_features_t']]],
   ['synclosscounter_117',['syncLossCounter',['../structstatuses.html#a089853ac4d94717cad239a069557e9d5',1,'statuses']]],
-  ['syncstatus_118',['syncstatus',['../structdecoder__status__t.html#a74d1cc17fed0a24e964baa12d811d6d0',1,'decoder_status_t::syncStatus'],['../structdecoders_1_1shared_1_1tooth__speed__sample__t.html#aef013908126037b43f87071395d3db5c',1,'decoders::shared::tooth_speed_sample_t::syncStatus']]],
+  ['syncstatus_118',['syncstatus',['../structdecoders_1_1shared_1_1state__t.html#a39ce698c93979269e2b33c7312a2778b',1,'decoders::shared::state_t::syncStatus'],['../structdecoders_1_1shared_1_1tooth__speed__sample__t.html#aef013908126037b43f87071395d3db5c',1,'decoders::shared::tooth_speed_sample_t::syncStatus']]],
   ['systemtemp_119',['systemTemp',['../structstatuses.html#abaa6e07aa4eccdddd3a931a0a08eb266',1,'statuses']]]
 ];

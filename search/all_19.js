@@ -8,7 +8,7 @@ var searchData=
   ['validateinjlayout_5',['validateInjLayout',['../scheduler__fuel__controller_8cpp.html#abb7fe921e8b4529cb14867c42cef3320',1,'scheduler_fuel_controller.cpp']]],
   ['validatepin_6',['validatePin',['../namespaceprogrammable_i_o_control__details.html#a44da3b8e7288632c687d263744d9b6aa',1,'programmableIOControl_details']]],
   ['validatesparkmode_7',['validateSparkMode',['../scheduler__ignition__controller_8cpp.html#ac8b46561393f297f0aa06d043f6c064d',1,'scheduler_ignition_controller.cpp']]],
-  ['validtrigger_8',['validTrigger',['../structdecoder__status__t.html#ae89f5ae068bfc2839c0d135098427622',1,'decoder_status_t']]],
+  ['validtrigger_8',['validTrigger',['../structdecoders_1_1shared_1_1state__t.html#ae0a1ef732daaf16b17315e3dc645b098',1,'decoders::shared::state_t']]],
   ['valueoffset_9',['valueOffset',['../comms__legacy_8cpp.html#afaac3668f47034ddb078ad650bd5fb6c',1,'comms_legacy.cpp']]],
   ['values_10',['values',['../structtable2_d.html#aa82812d37a94569aa19dd911c2d23bf9',1,'table2D']]],
   ['ve_11',['VE',['../structstatuses.html#a7b03d5829c0be6d5ea91c25cacb1d637',1,'statuses']]],

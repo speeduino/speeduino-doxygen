@@ -15,6 +15,5 @@ var searchData=
   ['nullengineisrunning_12',['nullEngineIsRunning',['../decoder__builder_8cpp.html#a7e0973edfe3da043b0da1e511fa31830',1,'decoder_builder.cpp']]],
   ['nullgetcrankangle_13',['nullGetCrankAngle',['../decoder__builder_8cpp.html#a052c06187e6d2e0fbda03a3005e06f8f',1,'decoder_builder.cpp']]],
   ['nullgetrevolutiontime_14',['nullGetRevolutionTime',['../decoder__builder_8cpp.html#a03f0b03266beba71745b354419716cfb',1,'decoder_builder.cpp']]],
-  ['nullgetstatus_15',['nullGetStatus',['../decoder__builder_8cpp.html#ab88da84a5579b9e279766079dd4c2265',1,'decoder_builder.cpp']]],
-  ['nulltriggerhandler_16',['nullTriggerHandler',['../decoder__builder_8cpp.html#a99de80f2e1dfc81a876eb810bbca7a5a',1,'decoder_builder.cpp']]]
+  ['nulltriggerhandler_15',['nullTriggerHandler',['../decoder__builder_8cpp.html#a99de80f2e1dfc81a876eb810bbca7a5a',1,'decoder_builder.cpp']]]
 ];
